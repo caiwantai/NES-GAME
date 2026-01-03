@@ -32,10 +32,12 @@ class ListPage extends Component {
         if (isChineseA && !isChineseB) return -1;
         if (!isChineseA && isChineseB) return 1;
 
-        return nameA.localeCompare(nameB, 'zh-CN');
+        return nameA.localeCompare(nameB, "zh-CN");
       });
 
-    const totalPages = Math.ceil(filteredGames.length / this.state.itemsPerPage);
+    const totalPages = Math.ceil(
+      filteredGames.length / this.state.itemsPerPage,
+    );
     const indexOfLastGame = this.state.currentPage * this.state.itemsPerPage;
     const indexOfFirstGame = indexOfLastGame - this.state.itemsPerPage;
     const currentGames = filteredGames.slice(indexOfFirstGame, indexOfLastGame);
@@ -82,12 +84,15 @@ class ListPage extends Component {
                   <nav aria-label="游戏分页">
                     <ul className="pagination justify-content-center">
                       <li
-                        className={`page-item ${this.state.currentPage === 1 ? "disabled" : ""
-                          }`}
+                        className={`page-item ${
+                          this.state.currentPage === 1 ? "disabled" : ""
+                        }`}
                       >
                         <button
                           className="page-link"
-                          onClick={() => this.handlePageChange(this.state.currentPage - 1)}
+                          onClick={() =>
+                            this.handlePageChange(this.state.currentPage - 1)
+                          }
                           disabled={this.state.currentPage === 1}
                         >
                           上一页
@@ -105,12 +110,17 @@ class ListPage extends Component {
                           return (
                             <li
                               key={pageNumber}
-                              className={`page-item ${this.state.currentPage === pageNumber ? "active" : ""
-                                }`}
+                              className={`page-item ${
+                                this.state.currentPage === pageNumber
+                                  ? "active"
+                                  : ""
+                              }`}
                             >
                               <button
                                 className="page-link"
-                                onClick={() => this.handlePageChange(pageNumber)}
+                                onClick={() =>
+                                  this.handlePageChange(pageNumber)
+                                }
                               >
                                 {pageNumber}
                               </button>
@@ -121,12 +131,17 @@ class ListPage extends Component {
                       })}
 
                       <li
-                        className={`page-item ${this.state.currentPage === totalPages ? "disabled" : ""
-                          }`}
+                        className={`page-item ${
+                          this.state.currentPage === totalPages
+                            ? "disabled"
+                            : ""
+                        }`}
                       >
                         <button
                           className="page-link"
-                          onClick={() => this.handlePageChange(this.state.currentPage + 1)}
+                          onClick={() =>
+                            this.handlePageChange(this.state.currentPage + 1)
+                          }
                           disabled={this.state.currentPage === totalPages}
                         >
                           下一页
@@ -135,7 +150,8 @@ class ListPage extends Component {
                     </ul>
                   </nav>
                   <div className="pagination-info text-center text-muted">
-                    第 {this.state.currentPage} 页，共 {totalPages} 页，总计 {filteredGames.length} 个游戏
+                    第 {this.state.currentPage} 页，共 {totalPages} 页，总计{" "}
+                    {filteredGames.length} 个游戏
                   </div>
                 </div>
               )}

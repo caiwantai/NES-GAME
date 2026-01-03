@@ -88,7 +88,9 @@ class RunPage extends Component {
               <div className="error-message">
                 <h3>游戏加载失败</h3>
                 <p>{this.state.error}</p>
-                <p className="text-muted">请检查游戏文件是否存在，或返回主页选择其他游戏</p>
+                <p className="text-muted">
+                  请检查游戏文件是否存在，或返回主页选择其他游戏
+                </p>
               </div>
             </div>
           ) : this.state.loading ? (
@@ -221,8 +223,9 @@ class RunPage extends Component {
 
   layout = () => {
     let navbarHeight = parseFloat(window.getComputedStyle(this.navbar).height);
-    this.screenContainer.style.height = `${window.innerHeight - navbarHeight
-      }px`;
+    this.screenContainer.style.height = `${
+      window.innerHeight - navbarHeight
+    }px`;
     if (this.emulator) {
       this.emulator.fitInParent();
     }
