@@ -1,0 +1,85 @@
+.ListPage {
+  padding-bottom: 1.5rem !important;
+}
+
+.ListPage .search-box input {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+}
+
+.ListPage .search-box input:focus {
+  background-color: #2a2a2a;
+  border-color: #007bff;
+  color: #fff;
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.ListPage .search-box input::placeholder {
+  color: #888;
+}
+
+.ListPage .pagination-container {
+  margin-top: 2rem;
+}
+
+.ListPage .pagination .page-item .page-link {
+  background-color: #1a1a1a;
+  border-color: #333;
+  color: #fff;
+  padding: 0.5rem 0.75rem;
+  margin: 0 0.1rem;
+}
+
+.ListPage .pagination .page-item .page-link:hover {
+  background-color: #2a2a2a;
+  border-color: #007bff;
+  color: #fff;
+}
+
+.ListPage .pagination .page-item.active .page-link {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: #fff;
+}
+
+.ListPage .pagination .page-item.disabled .page-link {
+  background-color: #1a1a1a;
+  border-color: #333;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.ListPage .pagination-info {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+}
+
+.ListPage .list-group-item {
+  position: relative;
+  display: block;
+  padding: 0.75rem 1.25rem;
+  background-color: #000;
+  border: 1px solid #dee2e6;
+}
+
+.ListPage .list-group-item .delete {
+  color: red;
+  margin-left: 0.8em;
+  font-size: 1.5em;
+  line-height: 1em;
+  position: relative;
+  top: 2px;
+}
+
+.ListPage .list-group-item .delete:hover {
+  color: darkred;
+}
+
+.drop-zone {
+  height: 100%;
+}

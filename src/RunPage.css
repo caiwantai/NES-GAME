@@ -1,0 +1,38 @@
+.RunPage {
+  overflow: hidden;
+}
+
+.RunPage .screen-container {
+  text-align: center;
+}
+
+.RunPage .error-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background-color: #1a1a1a;
+}
+
+.RunPage .error-message {
+  max-width: 600px;
+  padding: 2rem;
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.RunPage .error-message h3 {
+  color: #ff6b6b;
+  margin-bottom: 1rem;
+}
+
+.RunPage .error-message p {
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+}
+
+.RunPage .error-message .text-muted {
+  color: #888;
+  font-size: 0.9rem;
+}
