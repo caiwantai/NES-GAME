@@ -1,19 +1,27 @@
 import React, { Component } from "react";
 import "./ListPage.css";
 import { ListGroup } from "reactstrap";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import config from "./config";
 
 import RomLibrary from "./RomLibrary";
 
+function withNavigation(Component) {
+  return (props) => <Component {...props} navigate={useNavigate()} location={useLocation()} />;
+}
+
 class ListPage extends Component {
   constructor(props) {
     super(props);
+    const searchParams = new URLSearchParams(this.props.location.search);
+    const searchTerm = searchParams.get("search") || "";
+    const currentPage = parseInt(searchParams.get("page")) || 1;
+
     this.state = {
       romLibrary: RomLibrary.load(),
-      searchTerm: "",
-      currentPage: 1,
-      itemsPerPage: 15,
+      searchTerm: searchTerm,
+      currentPage: currentPage,
+      itemsPerPage: 10,
     };
   }
   render() {
@@ -23,6 +31,13 @@ class ListPage extends Component {
         return gameName.includes(this.state.searchTerm.toLowerCase());
       })
       .sort((a, b) => {
+        const sortOrderA = config.ROMS[a]["sortOrder"] || 9999;
+        const sortOrderB = config.ROMS[b]["sortOrder"] || 9999;
+
+        if (sortOrderA !== sortOrderB) {
+          return sortOrderA - sortOrderB;
+        }
+
         const nameA = config.ROMS[a]["name"];
         const nameB = config.ROMS[b]["name"];
 
@@ -60,7 +75,7 @@ class ListPage extends Component {
                 <input
                   type="text"
                   className="form-control"
-                  placeholder="搜索游戏..."
+                  placeholder={`搜索游戏... (共${filteredGames.length}个游戏)`}
                   value={this.state.searchTerm}
                   onChange={this.handleSearchChange}
                 />
@@ -70,7 +85,7 @@ class ListPage extends Component {
                 {currentGames.map((key) => (
                   <Link
                     key={key}
-                    to={"/run/" + encodeURIComponent(key)}
+                    to={`/run/${encodeURIComponent(key)}?search=${encodeURIComponent(this.state.searchTerm)}&page=${this.state.currentPage}`}
                     className="list-group-item"
                   >
                     {config.ROMS[key]["name"]}
@@ -84,9 +99,8 @@ class ListPage extends Component {
                   <nav aria-label="游戏分页">
                     <ul className="pagination justify-content-center">
                       <li
-                        className={`page-item ${
-                          this.state.currentPage === 1 ? "disabled" : ""
-                        }`}
+                        className={`page-item ${this.state.currentPage === 1 ? "disabled" : ""
+                          }`}
                       >
                         <button
                           className="page-link"
@@ -110,11 +124,10 @@ class ListPage extends Component {
                           return (
                             <li
                               key={pageNumber}
-                              className={`page-item ${
-                                this.state.currentPage === pageNumber
-                                  ? "active"
-                                  : ""
-                              }`}
+                              className={`page-item ${this.state.currentPage === pageNumber
+                                ? "active"
+                                : ""
+                                }`}
                             >
                               <button
                                 className="page-link"
@@ -131,11 +144,10 @@ class ListPage extends Component {
                       })}
 
                       <li
-                        className={`page-item ${
-                          this.state.currentPage === totalPages
-                            ? "disabled"
-                            : ""
-                        }`}
+                        className={`page-item ${this.state.currentPage === totalPages
+                          ? "disabled"
+                          : ""
+                          }`}
                       >
                         <button
                           className="page-link"
@@ -185,6 +197,16 @@ class ListPage extends Component {
                   </ListGroup>
                 </div>
               ) : null}
+              <footer className="text-center mt-1 pt-2">
+                <a
+                  className="author-text"
+                  href="https://gitee.com/caiwantai"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  created by: caiwantai
+                </a>
+              </footer>
             </div>
           </div>
         </div>
@@ -207,12 +229,24 @@ class ListPage extends Component {
   };
 
   handleSearchChange = (e) => {
-    this.setState({ searchTerm: e.target.value, currentPage: 1 });
+    const searchTerm = e.target.value;
+    const currentPage = 1;
+    this.setState({ searchTerm, currentPage });
+    this.updateURL(searchTerm, currentPage);
   };
 
   handlePageChange = (pageNumber) => {
     this.setState({ currentPage: pageNumber });
+    this.updateURL(this.state.searchTerm, pageNumber);
     window.scrollTo(0, 0);
+  };
+
+  updateURL = (searchTerm, currentPage) => {
+    const params = new URLSearchParams();
+    if (searchTerm) params.set("search", searchTerm);
+    if (currentPage > 1) params.set("page", currentPage);
+    const queryString = params.toString();
+    this.props.navigate(queryString ? `?${queryString}` : "/");
   };
 
   handleDrop = (e) => {
@@ -229,4 +263,4 @@ class ListPage extends Component {
   };
 }
 
-export default ListPage;
+export default withNavigation(ListPage);

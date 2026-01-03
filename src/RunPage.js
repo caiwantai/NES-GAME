@@ -35,6 +35,14 @@ class RunPage extends Component {
   }
 
   render() {
+    const searchParams = new URLSearchParams(this.props.location.search);
+    const search = searchParams.get("search") || "";
+    const page = searchParams.get("page") || "";
+
+    const backLink = search || page
+      ? `/?search=${encodeURIComponent(search)}${page ? `&page=${page}` : ""}`
+      : "/";
+
     return (
       <div className="RunPage">
         <nav
@@ -45,7 +53,7 @@ class RunPage extends Component {
         >
           <ul className="navbar-nav" style={{ width: "200px" }}>
             <li className="navitem">
-              <Link to="/" className="nav-link">
+              <Link to={backLink} className="nav-link">
                 &lsaquo; 返回主页
               </Link>
             </li>
@@ -223,9 +231,8 @@ class RunPage extends Component {
 
   layout = () => {
     let navbarHeight = parseFloat(window.getComputedStyle(this.navbar).height);
-    this.screenContainer.style.height = `${
-      window.innerHeight - navbarHeight
-    }px`;
+    this.screenContainer.style.height = `${window.innerHeight - navbarHeight
+      }px`;
     if (this.emulator) {
       this.emulator.fitInParent();
     }

@@ -3,6 +3,7 @@ import React from "react";
 const config = {
   ROMS: {
     1: {
+      sortOrder: 1001,
       name: "89 Dennou Kyuusei Uranai （J）",
       url: "/roms/平台游戏/'89 Dennou Kyuusei Uranai (J).nes",
       category: "平台游戏",
@@ -11,6 +12,7 @@ const config = {
       players: "2",
     },
     2: {
+      sortOrder: 1,
       name: "兔子超级玛丽",
       url: "/roms/平台游戏/0000兔子超级玛丽.nes",
       category: "平台游戏",
@@ -19,6 +21,7 @@ const config = {
       players: "1",
     },
     3: {
+      sortOrder: 1003,
       name: "彩虹岛",
       url: "/roms/平台游戏/0000彩虹岛.nes",
       category: "平台游戏",
@@ -27,6 +30,7 @@ const config = {
       players: "1",
     },
     4: {
+      sortOrder: 1004,
       name: "彩虹岛2-遮阳伞之星",
       url: "/roms/平台游戏/0000彩虹岛2-遮阳伞之星.nes",
       category: "平台游戏",
@@ -35,6 +39,7 @@ const config = {
       players: "1",
     },
     5: {
+      sortOrder: 1005,
       name: "摩艾君",
       url: "/roms/平台游戏/0000摩艾君.nes",
       category: "平台游戏",
@@ -43,6 +48,7 @@ const config = {
       players: "1",
     },
     6: {
+      sortOrder: 1006,
       name: "救火英雄",
       url: "/roms/动作游戏/0000救火英雄.nes",
       category: "动作游戏",
@@ -51,6 +57,7 @@ const config = {
       players: "1",
     },
     7: {
+      sortOrder: 2,
       name: "水管工马里奥",
       url: "/roms/平台游戏/0000水管工马里奥.nes",
       category: "平台游戏",
@@ -59,6 +66,7 @@ const config = {
       players: "1",
     },
     8: {
+      sortOrder: 3,
       name: "玛丽医生",
       url: "/roms/益智游戏/0000玛丽医生.nes",
       category: "益智游戏",
@@ -67,6 +75,7 @@ const config = {
       players: "2",
     },
     9: {
+      sortOrder: 1009,
       name: "艾摩君（加强版）",
       url: "/roms/平台游戏/0000艾摩君(加强版).nes",
       category: "平台游戏",
@@ -75,6 +84,7 @@ const config = {
       players: "1",
     },
     10: {
+      sortOrder: 4,
       name: "超级玛丽",
       url: "/roms/平台游戏/0000超级玛丽.nes",
       category: "平台游戏",
@@ -83,6 +93,7 @@ const config = {
       players: "1",
     },
     11: {
+      sortOrder: 5,
       name: "超级玛丽2",
       url: "/roms/平台游戏/0000超级玛丽2.nes",
       category: "平台游戏",
@@ -91,6 +102,7 @@ const config = {
       players: "1",
     },
     12: {
+      sortOrder: 6,
       name: "超级玛丽2无敌版",
       url: "/roms/平台游戏/0000超级玛丽2无敌版.nes",
       category: "平台游戏",
@@ -99,6 +111,7 @@ const config = {
       players: "1",
     },
     13: {
+      sortOrder: 7,
       name: "超级玛丽3",
       url: "/roms/平台游戏/0000超级玛丽3.nes",
       category: "平台游戏",
@@ -107,6 +120,7 @@ const config = {
       players: "1",
     },
     14: {
+      sortOrder: 8,
       name: "超级玛丽3无敌狐狸尾巴",
       url: "/roms/平台游戏/0000超级玛丽3无敌狐狸尾巴.nes",
       category: "平台游戏",
@@ -115,6 +129,7 @@ const config = {
       players: "1",
     },
     15: {
+      sortOrder: 9,
       name: "超级玛丽与麦当劳",
       url: "/roms/平台游戏/0000超级玛丽与麦当劳.nes",
       category: "平台游戏",
@@ -123,6 +138,7 @@ const config = {
       players: "1",
     },
     16: {
+      sortOrder: 10,
       name: "超级玛丽变态版",
       url: "/roms/平台游戏/0000超级玛丽变态版 .nes",
       category: "平台游戏",
@@ -131,6 +147,7 @@ const config = {
       players: "1",
     },
     17: {
+      sortOrder: 11,
       name: "超级玛丽奥世界",
       url: "/roms/平台游戏/0000超级玛丽奥世界.nes",
       category: "平台游戏",
@@ -139,6 +156,7 @@ const config = {
       players: "1",
     },
     18: {
+      sortOrder: 12,
       name: "超级玛丽的使命",
       url: "/roms/平台游戏/0000超级玛丽的使命.nes",
       category: "平台游戏",
@@ -147,6 +165,7 @@ const config = {
       players: "1",
     },
     19: {
+      sortOrder: 13,
       name: "超级玛丽隐身版",
       url: "/roms/平台游戏/0000超级玛丽隐身版.nes",
       category: "平台游戏",
@@ -155,6 +174,7 @@ const config = {
       players: "1",
     },
     20: {
+      sortOrder: 1020,
       name: "邦尼兔趣味屋",
       url: "/roms/平台游戏/0000邦尼兔趣味屋.nes",
       category: "平台游戏",
@@ -163,6 +183,7 @@ const config = {
       players: "2",
     },
     21: {
+      sortOrder: 1021,
       name: "鲁邦三世",
       url: "/roms/平台游戏/0000鲁邦三世.nes",
       category: "平台游戏",
@@ -171,6 +192,7 @@ const config = {
       players: "2",
     },
     22: {
+      sortOrder: 1022,
       name: "魂斗罗1",
       url: "/roms/射击游戏/0001魂斗罗1.nes",
       category: "射击游戏",
@@ -179,6 +201,7 @@ const config = {
       players: "2",
     },
     23: {
+      sortOrder: 1023,
       name: "魂斗罗2 中文",
       url: "/roms/射击游戏/0002魂斗罗2 中文.nes",
       category: "射击游戏",
@@ -187,6 +210,7 @@ const config = {
       players: "2",
     },
     24: {
+      sortOrder: 1024,
       name: "魂斗罗2散弹30命",
       url: "/roms/射击游戏/0002魂斗罗2散弹30命.nes",
       category: "射击游戏",
@@ -195,6 +219,7 @@ const config = {
       players: "2",
     },
     25: {
+      sortOrder: 1025,
       name: "魂斗罗3 中文",
       url: "/roms/射击游戏/0003魂斗罗3 中文.nes",
       category: "射击游戏",
@@ -203,6 +228,7 @@ const config = {
       players: "2",
     },
     26: {
+      sortOrder: 1026,
       name: "魂斗罗5（中文）",
       url: "/roms/平台游戏/0004魂斗罗5(中文).nes",
       category: "平台游戏",
@@ -211,6 +237,7 @@ const config = {
       players: "2",
     },
     27: {
+      sortOrder: 1027,
       name: "魂斗罗6中文",
       url: "/roms/平台游戏/0005魂斗罗6中文.nes",
       category: "平台游戏",
@@ -219,6 +246,7 @@ const config = {
       players: "2",
     },
     28: {
+      sortOrder: 1028,
       name: "魂斗罗7",
       url: "/roms/平台游戏/0006魂斗罗7 .nes",
       category: "平台游戏",
@@ -227,6 +255,7 @@ const config = {
       players: "2",
     },
     30: {
+      sortOrder: 1029,
       name: "魂斗罗S枪30条命版",
       url: "/roms/平台游戏/0008魂斗罗S枪30条命版.nes",
       category: "平台游戏",
@@ -235,6 +264,7 @@ const config = {
       players: "2",
     },
     31: {
+      sortOrder: 1030,
       name: "魂斗罗-93超级魂",
       url: "/roms/平台游戏/0009魂斗罗-93超级魂.nes",
       category: "平台游戏",
@@ -243,6 +273,7 @@ const config = {
       players: "2",
     },
     32: {
+      sortOrder: 1031,
       name: "赤影战士（水上魂斗罗）",
       url: "/roms/动作游戏/0010赤影战士(水上魂斗罗).nes",
       category: "动作游戏",
@@ -251,6 +282,7 @@ const config = {
       players: "2",
     },
     34: {
+      sortOrder: 1032,
       name: "魂斗罗（死后加命版）",
       url: "/roms/平台游戏/0012魂斗罗(死后加命版).nes",
       category: "平台游戏",
@@ -259,6 +291,7 @@ const config = {
       players: "2",
     },
     35: {
+      sortOrder: 1033,
       name: "魂斗罗变态版2",
       url: "/roms/平台游戏/0013 魂斗罗变态版2.nes",
       category: "平台游戏",
@@ -267,6 +300,7 @@ const config = {
       players: "2",
     },
     36: {
+      sortOrder: 1034,
       name: "魂斗罗改版）by悠然小赐",
       url: "/roms/平台游戏/0014魂斗罗改版)by悠然小赐.nes",
       category: "平台游戏",
@@ -275,6 +309,7 @@ const config = {
       players: "2",
     },
     37: {
+      sortOrder: 1035,
       name: "魂斗罗加难版 v1.1[Trax20100608]",
       url: "/roms/平台游戏/0015魂斗罗加难版 v1.1[Trax20100608].nes",
       category: "平台游戏",
@@ -283,6 +318,7 @@ const config = {
       players: "2",
     },
     38: {
+      sortOrder: 1036,
       name: "魂斗罗加难版 v1.4",
       url: "/roms/平台游戏/0016魂斗罗加难版 v1.4.nes",
       category: "平台游戏",
@@ -291,6 +327,7 @@ const config = {
       players: "2",
     },
     39: {
+      sortOrder: 1037,
       name: "魂斗罗金身无敌版",
       url: "/roms/平台游戏/0017魂斗罗金身无敌版.nes",
       category: "平台游戏",
@@ -299,6 +336,7 @@ const config = {
       players: "2",
     },
     40: {
+      sortOrder: 1038,
       name: "水上魂斗罗：赤影战士（无敌版）",
       url: "/roms/动作游戏/0018水上魂斗罗：赤影战士（无敌版）.nes",
       category: "动作游戏",
@@ -307,6 +345,7 @@ const config = {
       players: "2",
     },
     41: {
+      sortOrder: 1039,
       name: "赤影战士（水上魂斗罗）",
       url: "/roms/动作游戏/0018赤影战士(水上魂斗罗).nes",
       category: "动作游戏",
@@ -315,6 +354,7 @@ const config = {
       players: "2",
     },
     42: {
+      sortOrder: 1040,
       name: "赤影战士龙珠版",
       url: "/roms/动作游戏/0018赤影战士龙珠版.nes",
       category: "动作游戏",
@@ -323,6 +363,7 @@ const config = {
       players: "2",
     },
     44: {
+      sortOrder: 1041,
       name: "兔宝宝大冒险1",
       url: "/roms/平台游戏/0020兔宝宝大冒险1.nes",
       category: "平台游戏",
@@ -331,6 +372,7 @@ const config = {
       players: "1",
     },
     45: {
+      sortOrder: 1042,
       name: "兔宝宝大冒险2",
       url: "/roms/平台游戏/0021兔宝宝大冒险2.nes",
       category: "平台游戏",
@@ -339,6 +381,7 @@ const config = {
       players: "1",
     },
     46: {
+      sortOrder: 1043,
       name: "兔宝宝大冒险1无敌版",
       url: "/roms/平台游戏/0022兔宝宝大冒险1无敌版.nes",
       category: "平台游戏",
@@ -347,6 +390,7 @@ const config = {
       players: "1",
     },
     47: {
+      sortOrder: 1044,
       name: "忍者龙剑传1",
       url: "/roms/动作游戏/0023忍者龙剑传1.nes",
       category: "动作游戏",
@@ -355,6 +399,7 @@ const config = {
       players: "1",
     },
     48: {
+      sortOrder: 1045,
       name: "忍者龙剑传2",
       url: "/roms/动作游戏/0024忍者龙剑传2.nes",
       category: "动作游戏",
@@ -363,6 +408,7 @@ const config = {
       players: "1",
     },
     49: {
+      sortOrder: 1046,
       name: "忍者龙剑传3",
       url: "/roms/动作游戏/0025忍者龙剑传3.nes",
       category: "动作游戏",
@@ -371,6 +417,7 @@ const config = {
       players: "1",
     },
     50: {
+      sortOrder: 1047,
       name: "忍者龙剑传4",
       url: "/roms/平台游戏/0026忍者龙剑传4.nes",
       category: "平台游戏",
@@ -379,6 +426,7 @@ const config = {
       players: "2",
     },
     51: {
+      sortOrder: 1048,
       name: "忍者龙剑传1 无敌版",
       url: "/roms/动作游戏/0027忍者龙剑传1 无敌版.nes",
       category: "动作游戏",
@@ -387,6 +435,7 @@ const config = {
       players: "1",
     },
     52: {
+      sortOrder: 1049,
       name: "忍者龙剑传2 无敌版",
       url: "/roms/动作游戏/0028忍者龙剑传2 无敌版.nes",
       category: "动作游戏",
@@ -395,6 +444,7 @@ const config = {
       players: "1",
     },
     53: {
+      sortOrder: 1050,
       name: "忍者龙剑传3无敌版",
       url: "/roms/动作游戏/0029忍者龙剑传3无敌版.nes",
       category: "动作游戏",
@@ -403,6 +453,7 @@ const config = {
       players: "1",
     },
     54: {
+      sortOrder: 1051,
       name: "忍者龙剑传1代加强版",
       url: "/roms/动作游戏/0030忍者龙剑传1代加强版.nes",
       category: "动作游戏",
@@ -411,6 +462,7 @@ const config = {
       players: "1",
     },
     55: {
+      sortOrder: 1052,
       name: "忍者龙剑传2代加强版",
       url: "/roms/动作游戏/0031忍者龙剑传2代加强版.nes",
       category: "动作游戏",
@@ -419,6 +471,7 @@ const config = {
       players: "1",
     },
     56: {
+      sortOrder: 1053,
       name: "忍者龙剑传3代加强版",
       url: "/roms/动作游戏/0032忍者龙剑传3代加强版.nes",
       category: "动作游戏",
@@ -427,6 +480,7 @@ const config = {
       players: "1",
     },
     58: {
+      sortOrder: 1054,
       name: "双截龙2（中文）",
       url: "/roms/格斗游戏/0034双截龙2(中文).nes",
       category: "格斗游戏",
@@ -435,6 +489,7 @@ const config = {
       players: "2",
     },
     59: {
+      sortOrder: 1055,
       name: "双截龙3（中文）",
       url: "/roms/格斗游戏/0035双截龙3(中文).nes",
       category: "格斗游戏",
@@ -443,6 +498,7 @@ const config = {
       players: "2",
     },
     60: {
+      sortOrder: 1056,
       name: "双截龙4",
       url: "/roms/平台游戏/0036双截龙4.nes",
       category: "平台游戏",
@@ -451,6 +507,7 @@ const config = {
       players: "2",
     },
     61: {
+      sortOrder: 1057,
       name: "双截龙2最终boss版",
       url: "/roms/格斗游戏/0037双截龙2最终boss版.nes",
       category: "格斗游戏",
@@ -459,6 +516,7 @@ const config = {
       players: "2",
     },
     62: {
+      sortOrder: 1058,
       name: "双截龙3-无敌版",
       url: "/roms/格斗游戏/0038双截龙3-无敌版.nes",
       category: "格斗游戏",
@@ -467,6 +525,7 @@ const config = {
       players: "2",
     },
     63: {
+      sortOrder: 1059,
       name: "忍者蛙1战斗蛙",
       url: "/roms/动作游戏/0039忍者蛙1战斗蛙.nes",
       category: "动作游戏",
@@ -475,6 +534,7 @@ const config = {
       players: "2",
     },
     64: {
+      sortOrder: 1060,
       name: "忍者蛙和双截龙",
       url: "/roms/格斗游戏/0039忍者蛙和双截龙.nes",
       category: "格斗游戏",
@@ -483,6 +543,7 @@ const config = {
       players: "2",
     },
     65: {
+      sortOrder: 1061,
       name: "忍者蛙和双截龙 无敌版",
       url: "/roms/格斗游戏/0040忍者蛙和双截龙 无敌版.nes",
       category: "格斗游戏",
@@ -491,6 +552,7 @@ const config = {
       players: "2",
     },
     66: {
+      sortOrder: 1062,
       name: "机械战警",
       url: "/roms/动作游戏/0041机械战警.nes",
       category: "动作游戏",
@@ -499,6 +561,7 @@ const config = {
       players: "1",
     },
     67: {
+      sortOrder: 1063,
       name: "机械战警2",
       url: "/roms/动作游戏/0042机械战警2.nes",
       category: "动作游戏",
@@ -507,6 +570,7 @@ const config = {
       players: "1",
     },
     68: {
+      sortOrder: 1064,
       name: "机械战警3",
       url: "/roms/动作游戏/0043机械战警3.nes",
       category: "动作游戏",
@@ -515,6 +579,7 @@ const config = {
       players: "1",
     },
     69: {
+      sortOrder: 1065,
       name: "机械战警HACK（时间生命不减修正）_by_疾风之狼",
       url: "/roms/动作游戏/0044机械战警HACK(时间生命不减修正)_by_疾风之狼.nes",
       category: "动作游戏",
@@ -523,6 +588,7 @@ const config = {
       players: "1",
     },
     70: {
+      sortOrder: 1066,
       name: "机械战警2 半透明无敌版半透明无敌版 by 疾风之狼",
       url: "/roms/动作游戏/0045机械战警2 半透明无敌版半透明无敌版 by 疾风之狼.nes",
       category: "动作游戏",
@@ -531,6 +597,7 @@ const config = {
       players: "1",
     },
     71: {
+      sortOrder: 1067,
       name: "机械战警3美版（体力不减,小粽子hack）",
       url: "/roms/动作游戏/0046机械战警3美版(体力不减,小粽子hack).nes",
       category: "动作游戏",
@@ -539,6 +606,7 @@ const config = {
       players: "1",
     },
     72: {
+      sortOrder: 1068,
       name: "机械战警对魔鬼终结者",
       url: "/roms/动作游戏/0047机械战警对魔鬼终结者.nes",
       category: "动作游戏",
@@ -547,6 +615,7 @@ const config = {
       players: "1",
     },
     73: {
+      sortOrder: 1069,
       name: "高桥名人的冒险岛（中文）",
       url: "/roms/平台游戏/0048高桥名人的冒险岛(中文).nes",
       category: "平台游戏",
@@ -555,6 +624,7 @@ const config = {
       players: "1",
     },
     76: {
+      sortOrder: 1070,
       name: "冒险岛3中文版",
       url: "/roms/平台游戏/0050冒险岛3中文版.nes",
       category: "平台游戏",
@@ -563,6 +633,7 @@ const config = {
       players: "1",
     },
     77: {
+      sortOrder: 1071,
       name: "高桥名人的冒险岛4",
       url: "/roms/平台游戏/0051高桥名人的冒险岛4.nes",
       category: "平台游戏",
@@ -571,6 +642,7 @@ const config = {
       players: "1",
     },
     78: {
+      sortOrder: 1072,
       name: "冒险岛无敌版（HACK）",
       url: "/roms/平台游戏/0052冒险岛无敌版(HACK).nes",
       category: "平台游戏",
@@ -579,6 +651,7 @@ const config = {
       players: "2",
     },
     79: {
+      sortOrder: 1073,
       name: "冒险岛4（无敌版）",
       url: "/roms/平台游戏/0053冒险岛4(无敌版).nes",
       category: "平台游戏",
@@ -587,6 +660,7 @@ const config = {
       players: "2",
     },
     80: {
+      sortOrder: 1074,
       name: "冒险岛4（血不减hack by 小粽子）",
       url: "/roms/平台游戏/0054冒险岛4(血不减hack by 小粽子).nes",
       category: "平台游戏",
@@ -595,6 +669,7 @@ const config = {
       players: "2",
     },
     81: {
+      sortOrder: 1075,
       name: "冒险岛外传-高桥名人的智力挑战",
       url: "/roms/平台游戏/0055冒险岛外传-高桥名人的智力挑战.nes",
       category: "平台游戏",
@@ -603,6 +678,7 @@ const config = {
       players: "2",
     },
     82: {
+      sortOrder: 1076,
       name: "松鼠大战1",
       url: "/roms/动作游戏/0056松鼠大战1.nes",
       category: "动作游戏",
@@ -611,6 +687,7 @@ const config = {
       players: "2",
     },
     83: {
+      sortOrder: 1077,
       name: "松鼠大战2",
       url: "/roms/动作游戏/0057松鼠大战2.nes",
       category: "动作游戏",
@@ -619,6 +696,7 @@ const config = {
       players: "2",
     },
     84: {
+      sortOrder: 1078,
       name: "松鼠大战3",
       url: "/roms/平台游戏/0058松鼠大战3.nes",
       category: "平台游戏",
@@ -627,6 +705,7 @@ const config = {
       players: "2",
     },
     85: {
+      sortOrder: 1079,
       name: "松鼠大战加难版",
       url: "/roms/平台游戏/0059松鼠大战加难版.nes",
       category: "平台游戏",
@@ -635,6 +714,7 @@ const config = {
       players: "2",
     },
     86: {
+      sortOrder: 1080,
       name: "松鼠大战2无敌版",
       url: "/roms/动作游戏/0060松鼠大战2无敌版.nes",
       category: "动作游戏",
@@ -643,6 +723,7 @@ const config = {
       players: "2",
     },
     87: {
+      sortOrder: 1081,
       name: "松鼠大战1（无敌版）",
       url: "/roms/动作游戏/0061松鼠大战1(无敌版).nes",
       category: "动作游戏",
@@ -651,6 +732,7 @@ const config = {
       players: "2",
     },
     88: {
+      sortOrder: 1082,
       name: "热血传说中文版",
       url: "/roms/动作游戏/0062热血传说中文版.nes",
       category: "动作游戏",
@@ -659,6 +741,7 @@ const config = {
       players: "2",
     },
     89: {
+      sortOrder: 1083,
       name: "热血高校",
       url: "/roms/动作游戏/0062热血高校.nes",
       category: "动作游戏",
@@ -667,6 +750,7 @@ const config = {
       players: "2",
     },
     90: {
+      sortOrder: 1084,
       name: "热血格斗",
       url: "/roms/格斗游戏/0063热血格斗.nes",
       category: "格斗游戏",
@@ -675,6 +759,7 @@ const config = {
       players: "2",
     },
     91: {
+      sortOrder: 1085,
       name: "热血物语中文版",
       url: "/roms/动作游戏/0063热血物语中文版.nes",
       category: "动作游戏",
@@ -683,6 +768,7 @@ const config = {
       players: "2",
     },
     92: {
+      sortOrder: 1086,
       name: "热血进行曲中文版",
       url: "/roms/体育游戏/0064热血进行曲中文版.nes",
       category: "体育游戏",
@@ -691,6 +777,7 @@ const config = {
       players: "4",
     },
     93: {
+      sortOrder: 1087,
       name: "热血篮球（中文）",
       url: "/roms/体育游戏/0065热血篮球(中文).nes",
       category: "体育游戏",
@@ -699,6 +786,7 @@ const config = {
       players: "2",
     },
     94: {
+      sortOrder: 1088,
       name: "热血曲棍球",
       url: "/roms/体育游戏/0066热血曲棍球.nes",
       category: "体育游戏",
@@ -707,6 +795,7 @@ const config = {
       players: "2",
     },
     95: {
+      sortOrder: 1089,
       name: "热血时代剧",
       url: "/roms/动作游戏/0067热血时代剧.nes",
       category: "动作游戏",
@@ -715,6 +804,7 @@ const config = {
       players: "2",
     },
     97: {
+      sortOrder: 1090,
       name: "热血硬派（美版）",
       url: "/roms/动作游戏/0069热血硬派(美版).nes",
       category: "动作游戏",
@@ -723,6 +813,7 @@ const config = {
       players: "1",
     },
     98: {
+      sortOrder: 1091,
       name: "热血足球2（热血联盟足球）（J）",
       url: "/roms/体育游戏/0070热血足球2(热血联盟足球)(J).nes",
       category: "体育游戏",
@@ -731,6 +822,7 @@ const config = {
       players: "2",
     },
     99: {
+      sortOrder: 1092,
       name: "热血足球3（热血联盟足球改版）",
       url: "/roms/平台游戏/0071热血足球3(热血联盟足球改版).nes",
       category: "平台游戏",
@@ -739,6 +831,7 @@ const config = {
       players: "2",
     },
     100: {
+      sortOrder: 1093,
       name: "忍者神龟1",
       url: "/roms/动作游戏/0072忍者神龟1.nes",
       category: "动作游戏",
@@ -747,6 +840,7 @@ const config = {
       players: "2",
     },
     101: {
+      sortOrder: 1094,
       name: "忍者神龟2",
       url: "/roms/动作游戏/0073忍者神龟2.nes",
       category: "动作游戏",
@@ -755,6 +849,7 @@ const config = {
       players: "2",
     },
     102: {
+      sortOrder: 1095,
       name: "忍者神龟3",
       url: "/roms/动作游戏/0074忍者神龟3.nes",
       category: "动作游戏",
@@ -763,6 +858,7 @@ const config = {
       players: "2",
     },
     103: {
+      sortOrder: 1096,
       name: "忍者龟格斗",
       url: "/roms/格斗游戏/0075忍者龟格斗.nes",
       category: "格斗游戏",
@@ -771,6 +867,7 @@ const config = {
       players: "2",
     },
     104: {
+      sortOrder: 1097,
       name: "忍者神龟1-无敌版",
       url: "/roms/动作游戏/0076忍者神龟1-无敌版.nes",
       category: "动作游戏",
@@ -779,6 +876,7 @@ const config = {
       players: "2",
     },
     105: {
+      sortOrder: 1098,
       name: "忍者神龟2（无限命）",
       url: "/roms/动作游戏/0077忍者神龟2(无限命).nes",
       category: "动作游戏",
@@ -787,6 +885,7 @@ const config = {
       players: "2",
     },
     106: {
+      sortOrder: 1099,
       name: "忍者神龟3（无限人）",
       url: "/roms/动作游戏/0078忍者神龟3(无限人).nes",
       category: "动作游戏",
@@ -795,6 +894,7 @@ const config = {
       players: "2",
     },
     107: {
+      sortOrder: 1100,
       name: "SD街头快打中文（快打旋风中文）",
       url: "/roms/平台游戏/0079SD街头快打中文(快打旋风中文).nes",
       category: "平台游戏",
@@ -803,6 +903,7 @@ const config = {
       players: "2",
     },
     108: {
+      sortOrder: 1101,
       name: "三目童子（中文）",
       url: "/roms/动作游戏/0080三目童子(中文).nes",
       category: "动作游戏",
@@ -811,6 +912,7 @@ const config = {
       players: "1",
     },
     109: {
+      sortOrder: 1102,
       name: "三目童子 无限命、武器齐全",
       url: "/roms/动作游戏/0081三目童子 无限命、武器齐全.nes",
       category: "动作游戏",
@@ -819,6 +921,7 @@ const config = {
       players: "1",
     },
     111: {
+      sortOrder: 1103,
       name: "雪人兄弟 超强版",
       url: "/roms/动作游戏/0083雪人兄弟 超强版.nes",
       category: "动作游戏",
@@ -827,6 +930,7 @@ const config = {
       players: "2",
     },
     112: {
+      sortOrder: 1104,
       name: "雪人兄弟 无敌模式",
       url: "/roms/动作游戏/0084雪人兄弟 无敌模式.nes",
       category: "动作游戏",
@@ -835,6 +939,7 @@ const config = {
       players: "2",
     },
     113: {
+      sortOrder: 1105,
       name: "泡泡龙",
       url: "/roms/益智游戏/0085泡泡龙.nes",
       category: "益智游戏",
@@ -843,6 +948,7 @@ const config = {
       players: "2",
     },
     114: {
+      sortOrder: 1106,
       name: "泡泡龙2",
       url: "/roms/益智游戏/0086泡泡龙2.nes",
       category: "益智游戏",
@@ -851,6 +957,7 @@ const config = {
       players: "2",
     },
     115: {
+      sortOrder: 1107,
       name: "古巴战士（革命英雄）",
       url: "/roms/射击游戏/0087古巴战士(革命英雄).nes",
       category: "射击游戏",
@@ -859,6 +966,7 @@ const config = {
       players: "2",
     },
     116: {
+      sortOrder: 1108,
       name: "古巴战士无闪烁不死ＨＡＣＫ",
       url: "/roms/射击游戏/0088古巴战士无闪烁不死ＨＡＣＫ.nes",
       category: "射击游戏",
@@ -867,6 +975,7 @@ const config = {
       players: "2",
     },
     117: {
+      sortOrder: 1109,
       name: "人间兵器 [星空汉化]",
       url: "/roms/动作游戏/0089人间兵器 [星空汉化].nes",
       category: "动作游戏",
@@ -875,6 +984,7 @@ const config = {
       players: "1",
     },
     118: {
+      sortOrder: 1110,
       name: "人间兵器（手枪、机枪子弹,人数,生命不减）",
       url: "/roms/动作游戏/0090人间兵器(手枪、机枪子弹,人数,生命不减) .nes",
       category: "动作游戏",
@@ -883,6 +993,7 @@ const config = {
       players: "1",
     },
     119: {
+      sortOrder: 1111,
       name: "绿色兵团",
       url: "/roms/动作游戏/0091绿色兵团.nes",
       category: "动作游戏",
@@ -891,6 +1002,7 @@ const config = {
       players: "2",
     },
     120: {
+      sortOrder: 1112,
       name: "绿色兵团超难版",
       url: "/roms/动作游戏/0092绿色兵团超难版.nes",
       category: "动作游戏",
@@ -899,6 +1011,7 @@ const config = {
       players: "2",
     },
     121: {
+      sortOrder: 1113,
       name: "绿色兵团无限人",
       url: "/roms/动作游戏/0093绿色兵团无限人.nes",
       category: "动作游戏",
@@ -907,6 +1020,7 @@ const config = {
       players: "2",
     },
     122: {
+      sortOrder: 1114,
       name: "绿色兵团金身无敌版",
       url: "/roms/动作游戏/0094绿色兵团金身无敌版.nes",
       category: "动作游戏",
@@ -915,6 +1029,7 @@ const config = {
       players: "2",
     },
     123: {
+      sortOrder: 1115,
       name: "赤色要塞",
       url: "/roms/射击游戏/0095赤色要塞.nes",
       category: "射击游戏",
@@ -923,6 +1038,7 @@ const config = {
       players: "2",
     },
     124: {
+      sortOrder: 1116,
       name: "赤色要塞加强版",
       url: "/roms/射击游戏/0096赤色要塞加强版.nes",
       category: "射击游戏",
@@ -931,6 +1047,7 @@ const config = {
       players: "2",
     },
     126: {
+      sortOrder: 1117,
       name: "赤色要塞无敌版",
       url: "/roms/射击游戏/0098赤色要塞无敌版.nes",
       category: "射击游戏",
@@ -939,6 +1056,7 @@ const config = {
       players: "2",
     },
     127: {
+      sortOrder: 1118,
       name: "影子传说",
       url: "/roms/动作游戏/0099影子传说.nes",
       category: "动作游戏",
@@ -947,6 +1065,7 @@ const config = {
       players: "1",
     },
     128: {
+      sortOrder: 1119,
       name: "影子传说无敌版",
       url: "/roms/动作游戏/0100影子传说无敌版.nes",
       category: "动作游戏",
@@ -955,6 +1074,7 @@ const config = {
       players: "1",
     },
     130: {
+      sortOrder: 1120,
       name: "兵蜂2",
       url: "/roms/射击游戏/0102兵蜂2.nes",
       category: "射击游戏",
@@ -963,6 +1083,7 @@ const config = {
       players: "2",
     },
     131: {
+      sortOrder: 1121,
       name: "兵蜂3（美版）",
       url: "/roms/射击游戏/0103兵蜂3(美版).nes",
       category: "射击游戏",
@@ -971,6 +1092,7 @@ const config = {
       players: "2",
     },
     132: {
+      sortOrder: 1122,
       name: "兵蜂无限命",
       url: "/roms/射击游戏/0104兵蜂无限命.nes",
       category: "射击游戏",
@@ -979,6 +1101,7 @@ const config = {
       players: "2",
     },
     133: {
+      sortOrder: 1123,
       name: "兵蜂II无限命",
       url: "/roms/射击游戏/0105兵蜂II无限命.nes",
       category: "射击游戏",
@@ -987,6 +1110,7 @@ const config = {
       players: "2",
     },
     134: {
+      sortOrder: 1124,
       name: "兵蜂III无限命",
       url: "/roms/射击游戏/0106兵蜂III无限命.nes",
       category: "射击游戏",
@@ -995,6 +1119,7 @@ const config = {
       players: "2",
     },
     135: {
+      sortOrder: 1125,
       name: "青蛙大冒险美版（大眼蛙大冒险美版）",
       url: "/roms/平台游戏/0107青蛙大冒险美版(大眼蛙大冒险美版).nes",
       category: "平台游戏",
@@ -1003,6 +1128,7 @@ const config = {
       players: "1",
     },
     136: {
+      sortOrder: 1126,
       name: "青蛙大冒险美版2（大眼蛙大冒险美版2）",
       url: "/roms/平台游戏/0108青蛙大冒险美版2(大眼蛙大冒险美版2).nes",
       category: "平台游戏",
@@ -1011,6 +1137,7 @@ const config = {
       players: "1",
     },
     137: {
+      sortOrder: 1127,
       name: "沙罗曼蛇",
       url: "/roms/射击游戏/0109沙罗曼蛇.nes",
       category: "射击游戏",
@@ -1019,6 +1146,7 @@ const config = {
       players: "2",
     },
     138: {
+      sortOrder: 1128,
       name: "沙罗曼蛇2",
       url: "/roms/射击游戏/0110沙罗曼蛇2.nes",
       category: "射击游戏",
@@ -1027,6 +1155,7 @@ const config = {
       players: "2",
     },
     139: {
+      sortOrder: 1129,
       name: "沙罗曼蛇1加强版",
       url: "/roms/射击游戏/0111沙罗曼蛇1加强版.nes",
       category: "射击游戏",
@@ -1035,6 +1164,7 @@ const config = {
       players: "2",
     },
     140: {
+      sortOrder: 1130,
       name: "沙罗曼蛇99命机版",
       url: "/roms/射击游戏/0112沙罗曼蛇99命机版.nes",
       category: "射击游戏",
@@ -1043,6 +1173,7 @@ const config = {
       players: "2",
     },
     141: {
+      sortOrder: 1131,
       name: "小蜜蜂",
       url: "/roms/射击游戏/0113小蜜蜂.nes",
       category: "射击游戏",
@@ -1051,6 +1182,7 @@ const config = {
       players: "2",
     },
     143: {
+      sortOrder: 1132,
       name: "唐老鸭梦冒险",
       url: "/roms/平台游戏/0115唐老鸭梦冒险.nes",
       category: "平台游戏",
@@ -1059,6 +1191,7 @@ const config = {
       players: "1",
     },
     144: {
+      sortOrder: 1133,
       name: "唐老鸭梦冒险2",
       url: "/roms/平台游戏/0116唐老鸭梦冒险2.nes",
       category: "平台游戏",
@@ -1067,6 +1200,7 @@ const config = {
       players: "1",
     },
     145: {
+      sortOrder: 1134,
       name: "唐老鸭梦冒险（血时间命无限）",
       url: "/roms/平台游戏/0117唐老鸭梦冒险(血时间命无限).nes",
       category: "平台游戏",
@@ -1075,6 +1209,7 @@ const config = {
       players: "1",
     },
     146: {
+      sortOrder: 1135,
       name: "唐老鸭2 无敌模式",
       url: "/roms/平台游戏/0118唐老鸭2 无敌模式.nes",
       category: "平台游戏",
@@ -1083,6 +1218,7 @@ const config = {
       players: "2",
     },
     147: {
+      sortOrder: 1136,
       name: "飞机1942",
       url: "/roms/射击游戏/0119飞机1942.nes",
       category: "射击游戏",
@@ -1091,6 +1227,7 @@ const config = {
       players: "2",
     },
     148: {
+      sortOrder: 1137,
       name: "飞机1943",
       url: "/roms/射击游戏/0120飞机1943.nes",
       category: "射击游戏",
@@ -1099,6 +1236,7 @@ const config = {
       players: "2",
     },
     150: {
+      sortOrder: 1138,
       name: "飞机1945",
       url: "/roms/射击游戏/0122飞机1945.nes",
       category: "射击游戏",
@@ -1107,6 +1245,7 @@ const config = {
       players: "2",
     },
     151: {
+      sortOrder: 1139,
       name: "飞机1942无敌版",
       url: "/roms/射击游戏/0123飞机1942无敌版.nes",
       category: "射击游戏",
@@ -1115,6 +1254,7 @@ const config = {
       players: "2",
     },
     152: {
+      sortOrder: 1140,
       name: "飞机1943超级无敌版",
       url: "/roms/射击游戏/0124飞机1943超级无敌版.nes",
       category: "射击游戏",
@@ -1123,6 +1263,7 @@ const config = {
       players: "2",
     },
     153: {
+      sortOrder: 1141,
       name: "飞机1944超级无敌版",
       url: "/roms/射击游戏/0125飞机1944超级无敌版.nes",
       category: "射击游戏",
@@ -1131,6 +1272,7 @@ const config = {
       players: "2",
     },
     154: {
+      sortOrder: 1142,
       name: "飞机1945（炸弹＋人数无限）",
       url: "/roms/射击游戏/0126飞机1945（炸弹＋人数无限）.nes",
       category: "射击游戏",
@@ -1139,6 +1281,7 @@ const config = {
       players: "2",
     },
     155: {
+      sortOrder: 1143,
       name: "B计划",
       url: "/roms/射击游戏/0127B计划.nes",
       category: "射击游戏",
@@ -1147,6 +1290,7 @@ const config = {
       players: "1",
     },
     156: {
+      sortOrder: 1144,
       name: "B计划无敌版",
       url: "/roms/射击游戏/0128B计划无敌版.nes",
       category: "射击游戏",
@@ -1155,6 +1299,7 @@ const config = {
       players: "1",
     },
     158: {
+      sortOrder: 1145,
       name: "帝国战机无敌",
       url: "/roms/射击游戏/0130帝国战机无敌.nes",
       category: "射击游戏",
@@ -1163,6 +1308,7 @@ const config = {
       players: "2",
     },
     159: {
+      sortOrder: 1146,
       name: "红巾特攻队（中文）",
       url: "/roms/射击游戏/0131红巾特攻队(中文).nes",
       category: "射击游戏",
@@ -1171,6 +1317,7 @@ const config = {
       players: "2",
     },
     160: {
+      sortOrder: 1147,
       name: "中东战争 [星空汉化]",
       url: "/roms/射击游戏/0132中东战争 [星空汉化].nes",
       category: "射击游戏",
@@ -1179,6 +1326,7 @@ const config = {
       players: "2",
     },
     161: {
+      sortOrder: 1148,
       name: "中东战争无敌版",
       url: "/roms/射击游戏/0133中东战争无敌版.nes",
       category: "射击游戏",
@@ -1187,6 +1335,7 @@ const config = {
       players: "2",
     },
     162: {
+      sortOrder: 1149,
       name: "UFO飞碟（中东战争美版）",
       url: "/roms/射击游戏/0134UFO飞碟(中东战争美版).nes",
       category: "射击游戏",
@@ -1195,6 +1344,7 @@ const config = {
       players: "2",
     },
     163: {
+      sortOrder: 1150,
       name: "X-War（中东战争 hack）",
       url: "/roms/射击游戏/0135X-War(中东战争 hack).nes",
       category: "射击游戏",
@@ -1203,6 +1353,7 @@ const config = {
       players: "2",
     },
     164: {
+      sortOrder: 1151,
       name: "秀水2号（中东战争）",
       url: "/roms/射击游戏/0136秀水2号(中东战争).nes",
       category: "射击游戏",
@@ -1211,6 +1362,7 @@ const config = {
       players: "2",
     },
     165: {
+      sortOrder: 1152,
       name: "90坦克",
       url: "/roms/动作游戏/0137-90坦克.nes",
       category: "动作游戏",
@@ -1219,6 +1371,7 @@ const config = {
       players: "2",
     },
     166: {
+      sortOrder: 1153,
       name: "坦克1990",
       url: "/roms/动作游戏/0138坦克1990.nes",
       category: "动作游戏",
@@ -1227,6 +1380,7 @@ const config = {
       players: "2",
     },
     167: {
+      sortOrder: 1154,
       name: "坦克大战1",
       url: "/roms/动作游戏/0139坦克大战1.nes",
       category: "动作游戏",
@@ -1235,6 +1389,7 @@ const config = {
       players: "2",
     },
     168: {
+      sortOrder: 1155,
       name: "大坦克（导弹坦克）（J）",
       url: "/roms/动作游戏/0140大坦克(导弹坦克)(J).nes",
       category: "动作游戏",
@@ -1243,6 +1398,7 @@ const config = {
       players: "2",
     },
     169: {
+      sortOrder: 1156,
       name: "坦克大战-无敌版",
       url: "/roms/平台游戏/0141坦克大战-无敌版.nes",
       category: "平台游戏",
@@ -1251,6 +1407,7 @@ const config = {
       players: "2",
     },
     170: {
+      sortOrder: 1157,
       name: "烟山90坦克",
       url: "/roms/动作游戏/0142烟山90坦克.nes",
       category: "动作游戏",
@@ -1259,6 +1416,7 @@ const config = {
       players: "2",
     },
     171: {
+      sortOrder: 1158,
       name: "四季坦克",
       url: "/roms/平台游戏/0143四季坦克.nes",
       category: "平台游戏",
@@ -1267,6 +1425,7 @@ const config = {
       players: "2",
     },
     172: {
+      sortOrder: 1159,
       name: "坦克大战90坦克-船-枪版",
       url: "/roms/动作游戏/0144坦克大战90坦克-船-枪版.nes",
       category: "动作游戏",
@@ -1275,6 +1434,7 @@ const config = {
       players: "2",
     },
     173: {
+      sortOrder: 1160,
       name: "坦克大战2008加速汉化版",
       url: "/roms/平台游戏/0145坦克大战2008加速汉化版.nes",
       category: "平台游戏",
@@ -1283,6 +1443,7 @@ const config = {
       players: "2",
     },
     174: {
+      sortOrder: 1161,
       name: "坦克大战加难版",
       url: "/roms/平台游戏/0146坦克大战加难版.nes",
       category: "平台游戏",
@@ -1291,6 +1452,7 @@ const config = {
       players: "2",
     },
     175: {
+      sortOrder: 1162,
       name: "坦克风云 [金明汉化]",
       url: "/roms/平台游戏/0147坦克风云 [金明汉化].nes",
       category: "平台游戏",
@@ -1299,6 +1461,7 @@ const config = {
       players: "2",
     },
     176: {
+      sortOrder: 1163,
       name: "坦克仔",
       url: "/roms/平台游戏/0148坦克仔.nes",
       category: "平台游戏",
@@ -1307,6 +1470,7 @@ const config = {
       players: "2",
     },
     177: {
+      sortOrder: 1164,
       name: "维护者坦克（U）",
       url: "/roms/平台游戏/0149维护者坦克(U).nes",
       category: "平台游戏",
@@ -1315,6 +1479,7 @@ const config = {
       players: "2",
     },
     178: {
+      sortOrder: 1165,
       name: "重装机兵版YS坦克",
       url: "/roms/平台游戏/0150重装机兵版YS坦克.nes",
       category: "平台游戏",
@@ -1323,6 +1488,7 @@ const config = {
       players: "2",
     },
     180: {
+      sortOrder: 1166,
       name: "洛克人2",
       url: "/roms/平台游戏/0152洛克人2.nes",
       category: "平台游戏",
@@ -1331,6 +1497,7 @@ const config = {
       players: "1",
     },
     181: {
+      sortOrder: 1167,
       name: "洛克人3",
       url: "/roms/平台游戏/0153洛克人3.nes",
       category: "平台游戏",
@@ -1339,6 +1506,7 @@ const config = {
       players: "1",
     },
     182: {
+      sortOrder: 1168,
       name: "洛克人4",
       url: "/roms/平台游戏/0154洛克人4.nes",
       category: "平台游戏",
@@ -1347,6 +1515,7 @@ const config = {
       players: "1",
     },
     183: {
+      sortOrder: 1169,
       name: "洛克人5",
       url: "/roms/平台游戏/0155洛克人5.nes",
       category: "平台游戏",
@@ -1355,6 +1524,7 @@ const config = {
       players: "1",
     },
     184: {
+      sortOrder: 1170,
       name: "洛克人6（中文）",
       url: "/roms/平台游戏/0156洛克人6(中文).nes",
       category: "平台游戏",
@@ -1363,6 +1533,7 @@ const config = {
       players: "1",
     },
     185: {
+      sortOrder: 1171,
       name: "洛克人7",
       url: "/roms/平台游戏/0157洛克人7.nes",
       category: "平台游戏",
@@ -1371,6 +1542,7 @@ const config = {
       players: "1",
     },
     187: {
+      sortOrder: 1172,
       name: "洛克人1（无敌版）",
       url: "/roms/平台游戏/0159洛克人1(无敌版).nes",
       category: "平台游戏",
@@ -1379,6 +1551,7 @@ const config = {
       players: "1",
     },
     188: {
+      sortOrder: 1173,
       name: "洛克人2无限人血",
       url: "/roms/平台游戏/0160洛克人2无限人血.nes",
       category: "平台游戏",
@@ -1387,6 +1560,7 @@ const config = {
       players: "1",
     },
     189: {
+      sortOrder: 1174,
       name: "洛克人3 （命无限）",
       url: "/roms/平台游戏/0161洛克人3 (命无限).nes",
       category: "平台游戏",
@@ -1395,6 +1569,7 @@ const config = {
       players: "1",
     },
     190: {
+      sortOrder: 1175,
       name: "洛克人4 无限血",
       url: "/roms/平台游戏/0162洛克人4 无限血 .nes",
       category: "平台游戏",
@@ -1403,6 +1578,7 @@ const config = {
       players: "1",
     },
     191: {
+      sortOrder: 1176,
       name: "洛克人5 无敌版",
       url: "/roms/平台游戏/0163洛克人5 无敌版.nes",
       category: "平台游戏",
@@ -1411,6 +1587,7 @@ const config = {
       players: "1",
     },
     192: {
+      sortOrder: 1177,
       name: "洛克人6 无敌版",
       url: "/roms/平台游戏/0164洛克人6 无敌版.nes",
       category: "平台游戏",
@@ -1419,6 +1596,7 @@ const config = {
       players: "1",
     },
     193: {
+      sortOrder: 1178,
       name: "恶魔城（中文）",
       url: "/roms/动作游戏/0165恶魔城(中文).nes",
       category: "动作游戏",
@@ -1427,6 +1605,7 @@ const config = {
       players: "1",
     },
     194: {
+      sortOrder: 1179,
       name: "恶魔城2",
       url: "/roms/动作游戏/0166恶魔城2.nes",
       category: "动作游戏",
@@ -1435,6 +1614,7 @@ const config = {
       players: "1",
     },
     195: {
+      sortOrder: 1180,
       name: "恶魔城3",
       url: "/roms/动作游戏/0167恶魔城3.nes",
       category: "动作游戏",
@@ -1443,6 +1623,7 @@ const config = {
       players: "1",
     },
     197: {
+      sortOrder: 1181,
       name: "恶魔城 2（无限血）",
       url: "/roms/动作游戏/0169恶魔城 2(无限血).nes",
       category: "动作游戏",
@@ -1451,6 +1632,7 @@ const config = {
       players: "1",
     },
     198: {
+      sortOrder: 1182,
       name: "恶魔城 3（无限血）",
       url: "/roms/动作游戏/0170恶魔城 3(无限血).nes",
       category: "动作游戏",
@@ -1459,6 +1641,7 @@ const config = {
       players: "1",
     },
     199: {
+      sortOrder: 1183,
       name: "恶魔城1（人物骷髅版）",
       url: "/roms/动作游戏/0171恶魔城1（人物骷髅版）.nes",
       category: "动作游戏",
@@ -1467,6 +1650,7 @@ const config = {
       players: "1",
     },
     200: {
+      sortOrder: 1184,
       name: "恶魔城外传-王子传奇（德拉克拉君）",
       url: "/roms/动作游戏/0172恶魔城外传-王子传奇(德拉克拉君).nes",
       category: "动作游戏",
@@ -1475,6 +1659,7 @@ const config = {
       players: "1",
     },
     201: {
+      sortOrder: 1185,
       name: "超时空要塞",
       url: "/roms/射击游戏/0173超时空要塞.nes",
       category: "射击游戏",
@@ -1483,6 +1668,7 @@ const config = {
       players: "1",
     },
     202: {
+      sortOrder: 1186,
       name: "超时空要塞无敌版",
       url: "/roms/射击游戏/0174超时空要塞无敌版.nes",
       category: "射击游戏",
@@ -1491,6 +1677,7 @@ const config = {
       players: "1",
     },
     204: {
+      sortOrder: 1187,
       name: "蝙蝠侠1代",
       url: "/roms/动作游戏/0175蝙蝠侠1代.nes",
       category: "动作游戏",
@@ -1499,6 +1686,7 @@ const config = {
       players: "1",
     },
     205: {
+      sortOrder: 1188,
       name: "蝙蝠侠2",
       url: "/roms/动作游戏/0176蝙蝠侠2.nes",
       category: "动作游戏",
@@ -1507,6 +1695,7 @@ const config = {
       players: "1",
     },
     207: {
+      sortOrder: 1189,
       name: "蝙蝠侠（命数不减，体力不减，开始武器数量99不减）",
       url: "/roms/平台游戏/0178蝙蝠侠(命数不减，体力不减，开始武器数量99不减).nes",
       category: "平台游戏",
@@ -1515,6 +1704,7 @@ const config = {
       players: "2",
     },
     208: {
+      sortOrder: 1190,
       name: "蝙蝠侠2无敌模式",
       url: "/roms/动作游戏/0179蝙蝠侠2无敌模式.nes",
       category: "动作游戏",
@@ -1523,6 +1713,7 @@ const config = {
       players: "1",
     },
     209: {
+      sortOrder: 1191,
       name: "蝙蝠侠无敌版",
       url: "/roms/平台游戏/0180蝙蝠侠无敌版.nes",
       category: "平台游戏",
@@ -1531,6 +1722,7 @@ const config = {
       players: "2",
     },
     210: {
+      sortOrder: 1192,
       name: "蝙蝠侠-魔法总动员",
       url: "/roms/平台游戏/0181蝙蝠侠-魔法总动员.nes",
       category: "平台游戏",
@@ -1539,6 +1731,7 @@ const config = {
       players: "2",
     },
     211: {
+      sortOrder: 1193,
       name: "成龙踢馆",
       url: "/roms/格斗游戏/0182成龙踢馆.nes",
       category: "格斗游戏",
@@ -1547,6 +1740,7 @@ const config = {
       players: "1",
     },
     212: {
+      sortOrder: 1194,
       name: "成龙踢馆1代无限命",
       url: "/roms/格斗游戏/0183成龙踢馆1代无限命.nes",
       category: "格斗游戏",
@@ -1555,6 +1749,7 @@ const config = {
       players: "1",
     },
     213: {
+      sortOrder: 1195,
       name: "成龙踢馆2（J）",
       url: "/roms/格斗游戏/0184成龙踢馆2(J).nes",
       category: "格斗游戏",
@@ -1563,6 +1758,7 @@ const config = {
       players: "1",
     },
     214: {
+      sortOrder: 1196,
       name: "成龙踢馆2代无敌模式",
       url: "/roms/格斗游戏/0185成龙踢馆2代无敌模式.nes",
       category: "格斗游戏",
@@ -1571,6 +1767,7 @@ const config = {
       players: "1",
     },
     215: {
+      sortOrder: 1197,
       name: "功夫",
       url: "/roms/格斗游戏/0186功夫.nes",
       category: "格斗游戏",
@@ -1579,6 +1776,7 @@ const config = {
       players: "2",
     },
     216: {
+      sortOrder: 1198,
       name: "功夫猫党（忍者猫）（J）",
       url: "/roms/格斗游戏/0187功夫猫党(忍者猫)(J).nes",
       category: "格斗游戏",
@@ -1587,6 +1785,7 @@ const config = {
       players: "2",
     },
     217: {
+      sortOrder: 1199,
       name: "街头霸王",
       url: "/roms/格斗游戏/0188街头霸王.nes",
       category: "格斗游戏",
@@ -1595,6 +1794,7 @@ const config = {
       players: "2",
     },
     218: {
+      sortOrder: 1200,
       name: "街头霸王II",
       url: "/roms/格斗游戏/0189街头霸王II.nes",
       category: "格斗游戏",
@@ -1603,6 +1803,7 @@ const config = {
       players: "2",
     },
     219: {
+      sortOrder: 1201,
       name: "街头霸王III",
       url: "/roms/格斗游戏/0190街头霸王III.nes",
       category: "格斗游戏",
@@ -1611,6 +1812,7 @@ const config = {
       players: "2",
     },
     220: {
+      sortOrder: 1202,
       name: "九人街霸（中文）",
       url: "/roms/格斗游戏/0191九人街霸(中文).nes",
       category: "格斗游戏",
@@ -1619,6 +1821,7 @@ const config = {
       players: "2",
     },
     221: {
+      sortOrder: 1203,
       name: "六人街霸 中文版",
       url: "/roms/格斗游戏/0192六人街霸 中文版.nes",
       category: "格斗游戏",
@@ -1627,6 +1830,7 @@ const config = {
       players: "2",
     },
     222: {
+      sortOrder: 1204,
       name: "筋肉人摔角大赛",
       url: "/roms/格斗游戏/0193筋肉人摔角大赛.nes",
       category: "格斗游戏",
@@ -1635,6 +1839,7 @@ const config = {
       players: "2",
     },
     223: {
+      sortOrder: 1205,
       name: "炸弹人",
       url: "/roms/益智游戏/0194炸弹人.nes",
       category: "益智游戏",
@@ -1643,6 +1848,7 @@ const config = {
       players: "2",
     },
     225: {
+      sortOrder: 1206,
       name: "炸弹人1代 无限命、无限时",
       url: "/roms/益智游戏/0196炸弹人1代 无限命、无限时.nes",
       category: "益智游戏",
@@ -1651,6 +1857,7 @@ const config = {
       players: "2",
     },
     226: {
+      sortOrder: 1207,
       name: "炸弹人2代 无限命、无限时",
       url: "/roms/益智游戏/0197炸弹人2代 无限命、无限时.nes",
       category: "益智游戏",
@@ -1659,6 +1866,7 @@ const config = {
       players: "2",
     },
     227: {
+      sortOrder: 1208,
       name: "炸弹人不死",
       url: "/roms/益智游戏/0198炸弹人不死.nes",
       category: "益智游戏",
@@ -1667,6 +1875,7 @@ const config = {
       players: "2",
     },
     228: {
+      sortOrder: 1209,
       name: "金块（淘金者）",
       url: "/roms/益智游戏/0199金块(淘金者).nes",
       category: "益智游戏",
@@ -1675,6 +1884,7 @@ const config = {
       players: "1",
     },
     229: {
+      sortOrder: 1210,
       name: "金块美版（淘金者美版）",
       url: "/roms/益智游戏/0200金块美版(淘金者美版).nes",
       category: "益智游戏",
@@ -1683,6 +1893,7 @@ const config = {
       players: "1",
     },
     230: {
+      sortOrder: 1211,
       name: "金块中文（淘金者中文）",
       url: "/roms/益智游戏/0201金块中文(淘金者中文).nes",
       category: "益智游戏",
@@ -1691,6 +1902,7 @@ const config = {
       players: "1",
     },
     231: {
+      sortOrder: 1212,
       name: "七宝奇谋",
       url: "/roms/动作游戏/0202七宝奇谋.nes",
       category: "动作游戏",
@@ -1699,6 +1911,7 @@ const config = {
       players: "1",
     },
     232: {
+      sortOrder: 1213,
       name: "七宝奇谋2",
       url: "/roms/动作游戏/0203七宝奇谋2.nes",
       category: "动作游戏",
@@ -1707,6 +1920,7 @@ const config = {
       players: "1",
     },
     234: {
+      sortOrder: 1214,
       name: "七宝奇谋 2 无限命、无限钥匙、无限炸弹、无限弹弓",
       url: "/roms/动作游戏/0205七宝奇谋 2 无限命、无限钥匙、无限炸弹、无限弹弓.nes",
       category: "动作游戏",
@@ -1715,6 +1929,7 @@ const config = {
       players: "1",
     },
     236: {
+      sortOrder: 1215,
       name: "大金刚2",
       url: "/roms/平台游戏/0207大金刚2.nes",
       category: "平台游戏",
@@ -1723,6 +1938,7 @@ const config = {
       players: "1",
     },
     238: {
+      sortOrder: 1216,
       name: "超级大金刚2",
       url: "/roms/平台游戏/0209超级大金刚2.nes",
       category: "平台游戏",
@@ -1731,6 +1947,7 @@ const config = {
       players: "1",
     },
     239: {
+      sortOrder: 1217,
       name: "超级大金刚-香蕉船",
       url: "/roms/平台游戏/0210超级大金刚-香蕉船.nes",
       category: "平台游戏",
@@ -1739,6 +1956,7 @@ const config = {
       players: "1",
     },
     240: {
+      sortOrder: 1218,
       name: "荒野大镖客",
       url: "/roms/射击游戏/0211荒野大镖客.nes",
       category: "射击游戏",
@@ -1747,6 +1965,7 @@ const config = {
       players: "1",
     },
     241: {
+      sortOrder: 1219,
       name: "荒野大镖客中文无敌版",
       url: "/roms/射击游戏/0212荒野大镖客中文无敌版.nes",
       category: "射击游戏",
@@ -1755,6 +1974,7 @@ const config = {
       players: "1",
     },
     244: {
+      sortOrder: 1220,
       name: "马戏团",
       url: "/roms/平台游戏/0215马戏团.nes",
       category: "平台游戏",
@@ -1763,6 +1983,7 @@ const config = {
       players: "1",
     },
     245: {
+      sortOrder: 1221,
       name: "马戏团 无数人",
       url: "/roms/平台游戏/0216马戏团 无数人.nes",
       category: "平台游戏",
@@ -1771,6 +1992,7 @@ const config = {
       players: "1",
     },
     246: {
+      sortOrder: 1222,
       name: "猫捉老鼠",
       url: "/roms/动作游戏/0217猫捉老鼠.nes",
       category: "动作游戏",
@@ -1779,6 +2001,7 @@ const config = {
       players: "1",
     },
     247: {
+      sortOrder: 1223,
       name: "猫捉老鼠无限命",
       url: "/roms/动作游戏/0218猫捉老鼠无限命.nes",
       category: "动作游戏",
@@ -1787,6 +2010,7 @@ const config = {
       players: "1",
     },
     248: {
+      sortOrder: 1224,
       name: "电梯大战（电梯迷宫）",
       url: "/roms/动作游戏/0219电梯大战（电梯迷宫）.nes",
       category: "动作游戏",
@@ -1795,6 +2019,7 @@ const config = {
       players: "2",
     },
     249: {
+      sortOrder: 1225,
       name: "三只小猪（猪狼大战-猪小弟）",
       url: "/roms/动作游戏/0220三只小猪(猪狼大战-猪小弟).nes",
       category: "动作游戏",
@@ -1803,6 +2028,7 @@ const config = {
       players: "1",
     },
     250: {
+      sortOrder: 1226,
       name: "三只小猪（猪狼大战-猪小弟）无敌版",
       url: "/roms/动作游戏/0221三只小猪（猪狼大战-猪小弟）无敌版.nes",
       category: "动作游戏",
@@ -1811,6 +2037,7 @@ const config = {
       players: "1",
     },
     251: {
+      sortOrder: 1227,
       name: "敲冰块",
       url: "/roms/平台游戏/0222敲冰块.nes",
       category: "平台游戏",
@@ -1819,6 +2046,7 @@ const config = {
       players: "2",
     },
     253: {
+      sortOrder: 1228,
       name: "兔子等着瞧",
       url: "/roms/动作游戏/0224兔子等着瞧.nes",
       category: "动作游戏",
@@ -1827,6 +2055,7 @@ const config = {
       players: "1",
     },
     254: {
+      sortOrder: 1229,
       name: "超级黑色魔境",
       url: "/roms/动作游戏/0225超级黑色魔境.nes",
       category: "动作游戏",
@@ -1835,6 +2064,7 @@ const config = {
       players: "1",
     },
     255: {
+      sortOrder: 1230,
       name: "天使之翼（足球小将）",
       url: "/roms/体育游戏/0226天使之翼(足球小将).nes",
       category: "体育游戏",
@@ -1843,6 +2073,7 @@ const config = {
       players: "1",
     },
     256: {
+      sortOrder: 1231,
       name: "天使之翼2（足球小将2）",
       url: "/roms/体育游戏/0227天使之翼2(足球小将2).nes",
       category: "体育游戏",
@@ -1851,6 +2082,7 @@ const config = {
       players: "1",
     },
     257: {
+      sortOrder: 1232,
       name: "暴击战士87（Hector87）",
       url: "/roms/动作游戏/0228暴击战士87（Hector87）.nes",
       category: "动作游戏",
@@ -1859,6 +2091,7 @@ const config = {
       players: "1",
     },
     258: {
+      sortOrder: 1233,
       name: "能源战士（力量刀锋）",
       url: "/roms/动作游戏/0229能源战士(力量刀锋).nes",
       category: "动作游戏",
@@ -1867,6 +2100,7 @@ const config = {
       players: "1",
     },
     259: {
+      sortOrder: 1234,
       name: "能源战士2（力量刀锋2）",
       url: "/roms/动作游戏/0230能源战士2(力量刀锋2).nes",
       category: "动作游戏",
@@ -1875,6 +2109,7 @@ const config = {
       players: "1",
     },
     260: {
+      sortOrder: 1235,
       name: "能源战士2（无限HP+无限生命）",
       url: "/roms/动作游戏/0231能源战士2(无限HP+无限生命).nes",
       category: "动作游戏",
@@ -1883,6 +2118,7 @@ const config = {
       players: "1",
     },
     261: {
+      sortOrder: 1236,
       name: "能源战士无限血",
       url: "/roms/动作游戏/0232能源战士无限血.nes",
       category: "动作游戏",
@@ -1891,6 +2127,7 @@ const config = {
       players: "1",
     },
     262: {
+      sortOrder: 1237,
       name: "战斗直升机",
       url: "/roms/射击游戏/0233战斗直升机.nes",
       category: "射击游戏",
@@ -1899,6 +2136,7 @@ const config = {
       players: "1",
     },
     263: {
+      sortOrder: 1238,
       name: "斧王",
       url: "/roms/动作游戏/0234斧王.nes",
       category: "动作游戏",
@@ -1907,6 +2145,7 @@ const config = {
       players: "1",
     },
     264: {
+      sortOrder: 1239,
       name: "斧王加强版",
       url: "/roms/动作游戏/0235斧王加强版.nes",
       category: "动作游戏",
@@ -1915,6 +2154,7 @@ const config = {
       players: "1",
     },
     265: {
+      sortOrder: 1240,
       name: "恐龙战队",
       url: "/roms/动作游戏/0236恐龙战队.nes",
       category: "动作游戏",
@@ -1923,6 +2163,7 @@ const config = {
       players: "2",
     },
     266: {
+      sortOrder: 1241,
       name: "恐龙战队2（金刚战士2）",
       url: "/roms/动作游戏/0237恐龙战队2(金刚战士2).nes",
       category: "动作游戏",
@@ -1931,6 +2172,7 @@ const config = {
       players: "2",
     },
     267: {
+      sortOrder: 1242,
       name: "马路英雄（火箭车）",
       url: "/roms/赛车游戏/0238马路英雄（火箭车）.nes",
       category: "赛车游戏",
@@ -1939,6 +2181,7 @@ const config = {
       players: "1",
     },
     268: {
+      sortOrder: 1243,
       name: "打气球",
       url: "/roms/射击游戏/0239打气球.nes",
       category: "射击游戏",
@@ -1947,6 +2190,7 @@ const config = {
       players: "2",
     },
     269: {
+      sortOrder: 1244,
       name: "打气球  无敌版",
       url: "/roms/射击游戏/0240打气球  无敌版.nes",
       category: "射击游戏",
@@ -1955,6 +2199,7 @@ const config = {
       players: "2",
     },
     270: {
+      sortOrder: 1245,
       name: "大力水手",
       url: "/roms/平台游戏/0241大力水手.nes",
       category: "平台游戏",
@@ -1963,6 +2208,7 @@ const config = {
       players: "1",
     },
     271: {
+      sortOrder: 1246,
       name: "大力水手  无敌版",
       url: "/roms/平台游戏/0242大力水手  无敌版.nes",
       category: "平台游戏",
@@ -1971,6 +2217,7 @@ const config = {
       players: "1",
     },
     272: {
+      sortOrder: 1247,
       name: "怒1",
       url: "/roms/射击游戏/0243怒1.nes",
       category: "射击游戏",
@@ -1979,6 +2226,7 @@ const config = {
       players: "2",
     },
     274: {
+      sortOrder: 1248,
       name: "怒3",
       url: "/roms/射击游戏/0245怒3.nes",
       category: "射击游戏",
@@ -1987,6 +2235,7 @@ const config = {
       players: "2",
     },
     275: {
+      sortOrder: 1249,
       name: "怒1代百命、弹药无限",
       url: "/roms/射击游戏/0246怒1代百命、弹药无限.nes",
       category: "射击游戏",
@@ -1995,6 +2244,7 @@ const config = {
       players: "2",
     },
     276: {
+      sortOrder: 1250,
       name: "怒2代 无敌模式",
       url: "/roms/射击游戏/0247怒2代 无敌模式.nes",
       category: "射击游戏",
@@ -2003,6 +2253,7 @@ const config = {
       players: "2",
     },
     277: {
+      sortOrder: 1251,
       name: "怒 3 无敌版",
       url: "/roms/射击游戏/0248怒 3 无敌版.nes",
       category: "射击游戏",
@@ -2011,6 +2262,7 @@ const config = {
       players: "2",
     },
     278: {
+      sortOrder: 1252,
       name: "越野摩托",
       url: "/roms/赛车游戏/0249越野摩托 .nes",
       category: "赛车游戏",
@@ -2019,6 +2271,7 @@ const config = {
       players: "2",
     },
     279: {
+      sortOrder: 1253,
       name: "越野摩托 加强版",
       url: "/roms/赛车游戏/0250越野摩托 加强版.nes",
       category: "赛车游戏",
@@ -2027,6 +2280,7 @@ const config = {
       players: "2",
     },
     280: {
+      sortOrder: 1254,
       name: "第一滴血",
       url: "/roms/动作游戏/0251第一滴血.nes",
       category: "动作游戏",
@@ -2035,6 +2289,7 @@ const config = {
       players: "1",
     },
     282: {
+      sortOrder: 1255,
       name: "西游记",
       url: "/roms/动作游戏/0253西游记.nes",
       category: "动作游戏",
@@ -2043,6 +2298,7 @@ const config = {
       players: "1",
     },
     283: {
+      sortOrder: 1256,
       name: "西游记1 （金箍棒、无限金钱、无限瓶子）",
       url: "/roms/动作游戏/0254西游记1 (金箍棒、无限金钱、无限瓶子).nes",
       category: "动作游戏",
@@ -2051,6 +2307,7 @@ const config = {
       players: "1",
     },
     284: {
+      sortOrder: 1257,
       name: "西游记2",
       url: "/roms/动作游戏/0255西游记2.nes",
       category: "动作游戏",
@@ -2059,6 +2316,7 @@ const config = {
       players: "1",
     },
     285: {
+      sortOrder: 1258,
       name: "西游记2无敌",
       url: "/roms/动作游戏/0256西游记2无敌.nes",
       category: "动作游戏",
@@ -2067,6 +2325,7 @@ const config = {
       players: "1",
     },
     286: {
+      sortOrder: 1259,
       name: "西游记二代天上界的魔神",
       url: "/roms/动作游戏/0257西游记二代天上界的魔神.nes",
       category: "动作游戏",
@@ -2075,6 +2334,7 @@ const config = {
       players: "1",
     },
     287: {
+      sortOrder: 1260,
       name: "元祖西游记",
       url: "/roms/动作游戏/0258元祖西游记.nes",
       category: "动作游戏",
@@ -2083,6 +2343,7 @@ const config = {
       players: "1",
     },
     288: {
+      sortOrder: 1261,
       name: "真本西游记（中文）",
       url: "/roms/动作游戏/0259真本西游记(中文).nes",
       category: "动作游戏",
@@ -2091,6 +2352,7 @@ const config = {
       players: "1",
     },
     289: {
+      sortOrder: 1262,
       name: "老虎直升机",
       url: "/roms/射击游戏/0260老虎直升机.nes",
       category: "射击游戏",
@@ -2099,6 +2361,7 @@ const config = {
       players: "1",
     },
     290: {
+      sortOrder: 1263,
       name: "老虎直升机不死",
       url: "/roms/射击游戏/0261老虎直升机不死.nes",
       category: "射击游戏",
@@ -2107,6 +2370,7 @@ const config = {
       players: "1",
     },
     291: {
+      sortOrder: 1264,
       name: "挖金者1（淘金者）",
       url: "/roms/益智游戏/0262挖金者1（淘金者）.nes",
       category: "益智游戏",
@@ -2115,6 +2379,7 @@ const config = {
       players: "1",
     },
     292: {
+      sortOrder: 1265,
       name: "挖金子2（淘金者）",
       url: "/roms/益智游戏/0263挖金子2（淘金者）.nes",
       category: "益智游戏",
@@ -2123,6 +2388,7 @@ const config = {
       players: "1",
     },
     293: {
+      sortOrder: 1266,
       name: "街头战士2010（日版）",
       url: "/roms/动作游戏/0264街头战士2010(日版).nes",
       category: "动作游戏",
@@ -2131,6 +2397,7 @@ const config = {
       players: "1",
     },
     294: {
+      sortOrder: 1267,
       name: "街头战士 无敌模式",
       url: "/roms/动作游戏/0265街头战士 无敌模式.nes",
       category: "动作游戏",
@@ -2139,6 +2406,7 @@ const config = {
       players: "1",
     },
     295: {
+      sortOrder: 1268,
       name: "战斧",
       url: "/roms/动作游戏/0266战斧.nes",
       category: "动作游戏",
@@ -2147,6 +2415,7 @@ const config = {
       players: "2",
     },
     296: {
+      sortOrder: 1269,
       name: "战斧4（J）",
       url: "/roms/动作游戏/0267战斧4(J).nes",
       category: "动作游戏",
@@ -2155,6 +2424,7 @@ const config = {
       players: "2",
     },
     297: {
+      sortOrder: 1270,
       name: "究极虎",
       url: "/roms/射击游戏/0268究极虎.nes",
       category: "射击游戏",
@@ -2163,6 +2433,7 @@ const config = {
       players: "2",
     },
     298: {
+      sortOrder: 1271,
       name: "究极虎加强版",
       url: "/roms/射击游戏/0269究极虎加强版.nes",
       category: "射击游戏",
@@ -2171,6 +2442,7 @@ const config = {
       players: "2",
     },
     299: {
+      sortOrder: 1272,
       name: "X超人",
       url: "/roms/动作游戏/0270X超人.nes",
       category: "动作游戏",
@@ -2179,6 +2451,7 @@ const config = {
       players: "1",
     },
     300: {
+      sortOrder: 1273,
       name: "鼻涕超人",
       url: "/roms/动作游戏/0271鼻涕超人.nes",
       category: "动作游戏",
@@ -2187,6 +2460,7 @@ const config = {
       players: "1",
     },
     301: {
+      sortOrder: 1274,
       name: "超人迪瓦",
       url: "/roms/动作游戏/0272超人迪瓦.nes",
       category: "动作游戏",
@@ -2195,6 +2469,7 @@ const config = {
       players: "1",
     },
     302: {
+      sortOrder: 1275,
       name: "超人俱乐部-怪兽大决战（咸蛋超人俱乐部-怪兽大决战）",
       url: "/roms/动作游戏/0273超人俱乐部-怪兽大决战(咸蛋超人俱乐部-怪兽大决战).nes",
       category: "动作游戏",
@@ -2203,6 +2478,7 @@ const config = {
       players: "1",
     },
     304: {
+      sortOrder: 1276,
       name: "炸弹超人",
       url: "/roms/益智游戏/0275炸弹超人.nes",
       category: "益智游戏",
@@ -2211,6 +2487,7 @@ const config = {
       players: "2",
     },
     305: {
+      sortOrder: 1277,
       name: "炸弹超人2",
       url: "/roms/益智游戏/0276炸弹超人2 .nes",
       category: "益智游戏",
@@ -2219,6 +2496,7 @@ const config = {
       players: "2",
     },
     306: {
+      sortOrder: 1278,
       name: "俄罗斯方块_中文版",
       url: "/roms/益智游戏/0277俄罗斯方块_中文版.nes",
       category: "益智游戏",
@@ -2227,6 +2505,7 @@ const config = {
       players: "2",
     },
     307: {
+      sortOrder: 1279,
       name: "国际象棋大师",
       url: "/roms/棋类游戏/0278国际象棋大师.nes",
       category: "棋类游戏",
@@ -2235,6 +2514,7 @@ const config = {
       players: "1",
     },
     308: {
+      sortOrder: 1280,
       name: "大赛车",
       url: "/roms/赛车游戏/0279大赛车.nes",
       category: "赛车游戏",
@@ -2243,6 +2523,7 @@ const config = {
       players: "2",
     },
     309: {
+      sortOrder: 1281,
       name: "飞人战士",
       url: "/roms/动作游戏/0280飞人战士.nes",
       category: "动作游戏",
@@ -2251,6 +2532,7 @@ const config = {
       players: "1",
     },
     310: {
+      sortOrder: 1282,
       name: "海湾战争",
       url: "/roms/射击游戏/0281海湾战争.nes",
       category: "射击游戏",
@@ -2259,6 +2541,7 @@ const config = {
       players: "1",
     },
     311: {
+      sortOrder: 1283,
       name: "古巴革命",
       url: "/roms/射击游戏/0282古巴革命.nes",
       category: "射击游戏",
@@ -2267,6 +2550,7 @@ const config = {
       players: "2",
     },
     312: {
+      sortOrder: 1284,
       name: "恐龙战队2（金刚战士2）",
       url: "/roms/动作游戏/0283恐龙战队2(金刚战士2).nes",
       category: "动作游戏",
@@ -2275,6 +2559,7 @@ const config = {
       players: "2",
     },
     313: {
+      sortOrder: 1285,
       name: "猫和老鼠",
       url: "/roms/动作游戏/0284猫和老鼠.nes",
       category: "动作游戏",
@@ -2283,6 +2568,7 @@ const config = {
       players: "1",
     },
     314: {
+      sortOrder: 1286,
       name: "猫和老鼠3",
       url: "/roms/动作游戏/0285猫和老鼠3.nes",
       category: "动作游戏",
@@ -2291,6 +2577,7 @@ const config = {
       players: "1",
     },
     315: {
+      sortOrder: 1287,
       name: "超级奥林匹克日版（金牌奥运日版）",
       url: "/roms/体育游戏/0286超级奥林匹克日版(金牌奥运日版).nes",
       category: "体育游戏",
@@ -2299,6 +2586,7 @@ const config = {
       players: "4",
     },
     316: {
+      sortOrder: 1288,
       name: "水管之梦",
       url: "/roms/平台游戏/0287水管之梦.nes",
       category: "平台游戏",
@@ -2307,6 +2595,7 @@ const config = {
       players: "1",
     },
     317: {
+      sortOrder: 1289,
       name: "未来小子（中文）",
       url: "/roms/动作游戏/0288未来小子(中文).nes",
       category: "动作游戏",
@@ -2315,6 +2604,7 @@ const config = {
       players: "1",
     },
     318: {
+      sortOrder: 14,
       name: "电视玛丽",
       url: "/roms/平台游戏/0289电视玛丽.nes",
       category: "平台游戏",
@@ -2323,6 +2613,7 @@ const config = {
       players: "1",
     },
     320: {
+      sortOrder: 1291,
       name: "机动战士高达Z",
       url: "/roms/射击游戏/0291机动战士高达Z.nes",
       category: "射击游戏",
@@ -2331,6 +2622,7 @@ const config = {
       players: "1",
     },
     321: {
+      sortOrder: 1292,
       name: "女武士大冒险",
       url: "/roms/动作游戏/0292女武士大冒险.nes",
       category: "动作游戏",
@@ -2339,6 +2631,7 @@ const config = {
       players: "1",
     },
     322: {
+      sortOrder: 1293,
       name: "SD大相扑",
       url: "/roms/体育游戏/0293SD大相扑.nes",
       category: "体育游戏",
@@ -2347,6 +2640,7 @@ const config = {
       players: "2",
     },
     323: {
+      sortOrder: 1294,
       name: "大相扑2",
       url: "/roms/体育游戏/0294大相扑2.nes",
       category: "体育游戏",
@@ -2355,6 +2649,7 @@ const config = {
       players: "2",
     },
     324: {
+      sortOrder: 1295,
       name: "寺尾大相扑",
       url: "/roms/体育游戏/0295寺尾大相扑.nes",
       category: "体育游戏",
@@ -2363,6 +2658,7 @@ const config = {
       players: "2",
     },
     325: {
+      sortOrder: 1296,
       name: "AV麻将",
       url: "/roms/棋类游戏/0296AV麻将.nes",
       category: "棋类游戏",
@@ -2371,6 +2667,7 @@ const config = {
       players: "1",
     },
     326: {
+      sortOrder: 1297,
       name: "弹珠麻将",
       url: "/roms/棋类游戏/0297弹珠麻将.nes",
       category: "棋类游戏",
@@ -2379,6 +2676,7 @@ const config = {
       players: "1",
     },
     327: {
+      sortOrder: 1298,
       name: "东风麻将",
       url: "/roms/棋类游戏/0298东风麻将.nes",
       category: "棋类游戏",
@@ -2387,6 +2685,7 @@ const config = {
       players: "1",
     },
     328: {
+      sortOrder: 1299,
       name: "家庭麻将",
       url: "/roms/棋类游戏/0299家庭麻将.nes",
       category: "棋类游戏",
@@ -2395,6 +2694,7 @@ const config = {
       players: "1",
     },
     329: {
+      sortOrder: 1300,
       name: "家庭麻将2-上海之道",
       url: "/roms/棋类游戏/0300家庭麻将2-上海之道.nes",
       category: "棋类游戏",
@@ -2403,6 +2703,7 @@ const config = {
       players: "1",
     },
     330: {
+      sortOrder: 1301,
       name: "两人麻将",
       url: "/roms/棋类游戏/0301两人麻将.nes",
       category: "棋类游戏",
@@ -2411,6 +2712,7 @@ const config = {
       players: "1",
     },
     331: {
+      sortOrder: 1302,
       name: "麻将大会（J）",
       url: "/roms/棋类游戏/0302麻将大会(J).nes",
       category: "棋类游戏",
@@ -2419,6 +2721,7 @@ const config = {
       players: "1",
     },
     332: {
+      sortOrder: 1303,
       name: "麻将俱乐部",
       url: "/roms/棋类游戏/0303麻将俱乐部.nes",
       category: "棋类游戏",
@@ -2427,6 +2730,7 @@ const config = {
       players: "1",
     },
     333: {
+      sortOrder: 1304,
       name: "四川麻将",
       url: "/roms/棋类游戏/0304四川麻将.nes",
       category: "棋类游戏",
@@ -2435,6 +2739,7 @@ const config = {
       players: "1",
     },
     334: {
+      sortOrder: 1305,
       name: "台湾16张麻将",
       url: "/roms/棋类游戏/0305台湾16张麻将.nes",
       category: "棋类游戏",
@@ -2443,6 +2748,7 @@ const config = {
       players: "1",
     },
     335: {
+      sortOrder: 1306,
       name: "自我中心派麻将",
       url: "/roms/棋类游戏/0306自我中心派麻将.nes",
       category: "棋类游戏",
@@ -2451,6 +2757,7 @@ const config = {
       players: "1",
     },
     337: {
+      sortOrder: 1307,
       name: "冲击波",
       url: "/roms/射击游戏/0308冲击波.nes",
       category: "射击游戏",
@@ -2459,6 +2766,7 @@ const config = {
       players: "1",
     },
     338: {
+      sortOrder: 1308,
       name: "Q版排球（动物杯排球赛）",
       url: "/roms/体育游戏/0309Q版排球(动物杯排球赛).nes",
       category: "体育游戏",
@@ -2467,6 +2775,7 @@ const config = {
       players: "2",
     },
     339: {
+      sortOrder: 1309,
       name: "沙滩排球",
       url: "/roms/体育游戏/0310沙滩排球.nes",
       category: "体育游戏",
@@ -2475,6 +2784,7 @@ const config = {
       players: "2",
     },
     340: {
+      sortOrder: 1310,
       name: "国王骑士",
       url: "/roms/动作游戏/0315国王骑士.nes",
       category: "动作游戏",
@@ -2483,6 +2793,7 @@ const config = {
       players: "1",
     },
     341: {
+      sortOrder: 1311,
       name: "J联盟条码足球",
       url: "/roms/体育游戏/0318J联盟条码足球.nes",
       category: "体育游戏",
@@ -2491,6 +2802,7 @@ const config = {
       players: "2",
     },
     342: {
+      sortOrder: 1312,
       name: "NFL美式足球",
       url: "/roms/体育游戏/0319NFL美式足球.nes",
       category: "体育游戏",
@@ -2499,6 +2811,7 @@ const config = {
       players: "2",
     },
     343: {
+      sortOrder: 1313,
       name: "顶级足球员",
       url: "/roms/体育游戏/0321顶级足球员.nes",
       category: "体育游戏",
@@ -2507,6 +2820,7 @@ const config = {
       players: "2",
     },
     344: {
+      sortOrder: 1314,
       name: "疯狂美式足球",
       url: "/roms/体育游戏/0322疯狂美式足球.nes",
       category: "体育游戏",
@@ -2515,6 +2829,7 @@ const config = {
       players: "2",
     },
     345: {
+      sortOrder: 1315,
       name: "克纳米宣传足球",
       url: "/roms/体育游戏/0323克纳米宣传足球.nes",
       category: "体育游戏",
@@ -2523,6 +2838,7 @@ const config = {
       players: "2",
     },
     346: {
+      sortOrder: 1316,
       name: "变形金刚",
       url: "/roms/动作游戏/0332变形金刚.nes",
       category: "动作游戏",
@@ -2531,6 +2847,7 @@ const config = {
       players: "1",
     },
     347: {
+      sortOrder: 1317,
       name: "变形金刚2",
       url: "/roms/动作游戏/0333变形金刚2.nes",
       category: "动作游戏",
@@ -2539,6 +2856,7 @@ const config = {
       players: "1",
     },
     348: {
+      sortOrder: 1318,
       name: "保龄球大赛",
       url: "/roms/体育游戏/0335保龄球大赛.nes",
       category: "体育游戏",
@@ -2547,6 +2865,7 @@ const config = {
       players: "2",
     },
     349: {
+      sortOrder: 1319,
       name: "爆炸保龄球",
       url: "/roms/体育游戏/0337爆炸保龄球.nes",
       category: "体育游戏",
@@ -2555,6 +2874,7 @@ const config = {
       players: "2",
     },
     350: {
+      sortOrder: 1320,
       name: "滑板",
       url: "/roms/体育游戏/0345滑板.nes",
       category: "体育游戏",
@@ -2563,6 +2883,7 @@ const config = {
       players: "1",
     },
     351: {
+      sortOrder: 1321,
       name: "滑板2",
       url: "/roms/体育游戏/0346滑板2.nes",
       category: "体育游戏",
@@ -2571,6 +2892,7 @@ const config = {
       players: "1",
     },
     352: {
+      sortOrder: 1322,
       name: "阿拉丁",
       url: "/roms/平台游戏/0348阿拉丁.nes",
       category: "平台游戏",
@@ -2579,6 +2901,7 @@ const config = {
       players: "1",
     },
     353: {
+      sortOrder: 1323,
       name: "阿拉丁2",
       url: "/roms/平台游戏/0349阿拉丁2.nes",
       category: "平台游戏",
@@ -2587,6 +2910,7 @@ const config = {
       players: "1",
     },
     354: {
+      sortOrder: 1324,
       name: "阿拉丁3",
       url: "/roms/平台游戏/0350阿拉丁3.nes",
       category: "平台游戏",
@@ -2595,6 +2919,7 @@ const config = {
       players: "1",
     },
     356: {
+      sortOrder: 1325,
       name: "阿拉丁回归",
       url: "/roms/平台游戏/0352阿拉丁回归.nes",
       category: "平台游戏",
@@ -2603,6 +2928,7 @@ const config = {
       players: "1",
     },
     357: {
+      sortOrder: 1326,
       name: "超级阿拉丁",
       url: "/roms/平台游戏/0353超级阿拉丁.nes",
       category: "平台游戏",
@@ -2611,6 +2937,7 @@ const config = {
       players: "1",
     },
     358: {
+      sortOrder: 1327,
       name: "超级间谍猎人",
       url: "/roms/射击游戏/0354超级间谍猎人.nes",
       category: "射击游戏",
@@ -2619,6 +2946,7 @@ const config = {
       players: "1",
     },
     359: {
+      sortOrder: 1328,
       name: "超级间谍猎人 无敌模式",
       url: "/roms/射击游戏/0355超级间谍猎人 无敌模式.nes",
       category: "射击游戏",
@@ -2627,6 +2955,7 @@ const config = {
       players: "1",
     },
     360: {
+      sortOrder: 1329,
       name: "捉鬼敢死队2代无限命",
       url: "/roms/动作游戏/0356捉鬼敢死队2代无限命.nes",
       category: "动作游戏",
@@ -2635,6 +2964,7 @@ const config = {
       players: "1",
     },
     361: {
+      sortOrder: 1330,
       name: "新人类",
       url: "/roms/动作游戏/0357新人类.nes",
       category: "动作游戏",
@@ -2643,6 +2973,7 @@ const config = {
       players: "1",
     },
     362: {
+      sortOrder: 1331,
       name: "新人类无敌版本",
       url: "/roms/动作游戏/0358新人类无敌版本.nes",
       category: "动作游戏",
@@ -2651,6 +2982,7 @@ const config = {
       players: "1",
     },
     363: {
+      sortOrder: 1332,
       name: "新人类无数命 （J）",
       url: "/roms/动作游戏/0359新人类无数命 (J).nes",
       category: "动作游戏",
@@ -2659,6 +2991,7 @@ const config = {
       players: "1",
     },
     364: {
+      sortOrder: 1333,
       name: "公路追逐赛",
       url: "/roms/赛车游戏/0360公路追逐赛.nes",
       category: "赛车游戏",
@@ -2667,6 +3000,7 @@ const config = {
       players: "1",
     },
     365: {
+      sortOrder: 1334,
       name: "宾果",
       url: "/roms/益智游戏/0361宾果.nes",
       category: "益智游戏",
@@ -2675,6 +3009,7 @@ const config = {
       players: "2",
     },
     366: {
+      sortOrder: 1335,
       name: "迷宫组曲",
       url: "/roms/动作游戏/0362迷宫组曲.nes",
       category: "动作游戏",
@@ -2683,6 +3018,7 @@ const config = {
       players: "1",
     },
     367: {
+      sortOrder: 1336,
       name: "地底探险",
       url: "/roms/动作游戏/0363地底探险.nes",
       category: "动作游戏",
@@ -2691,6 +3027,7 @@ const config = {
       players: "1",
     },
     368: {
+      sortOrder: 1337,
       name: "北斗神拳",
       url: "/roms/格斗游戏/0364北斗神拳.nes",
       category: "格斗游戏",
@@ -2699,6 +3036,7 @@ const config = {
       players: "1",
     },
     371: {
+      sortOrder: 1338,
       name: "高尔夫球'92",
       url: "/roms/平台游戏/0368高尔夫球'92.nes",
       category: "平台游戏",
@@ -2707,6 +3045,7 @@ const config = {
       players: "2",
     },
     372: {
+      sortOrder: 1339,
       name: "高尔夫球公开赛",
       url: "/roms/体育游戏/0369高尔夫球公开赛.nes",
       category: "体育游戏",
@@ -2715,6 +3054,7 @@ const config = {
       players: "1",
     },
     373: {
+      sortOrder: 1340,
       name: "高尔夫球公开赛2",
       url: "/roms/体育游戏/0370高尔夫球公开赛2.nes",
       category: "体育游戏",
@@ -2723,6 +3063,7 @@ const config = {
       players: "1",
     },
     374: {
+      sortOrder: 1341,
       name: "高尔夫球锦标赛",
       url: "/roms/平台游戏/0371高尔夫球锦标赛.nes",
       category: "平台游戏",
@@ -2731,6 +3072,7 @@ const config = {
       players: "2",
     },
     376: {
+      sortOrder: 1342,
       name: "摩托车",
       url: "/roms/平台游戏/0378摩托车.nes",
       category: "平台游戏",
@@ -2739,6 +3081,7 @@ const config = {
       players: "2",
     },
     377: {
+      sortOrder: 1343,
       name: "魔法门",
       url: "/roms/平台游戏/0387魔法门.nes",
       category: "平台游戏",
@@ -2747,6 +3090,7 @@ const config = {
       players: "2",
     },
     378: {
+      sortOrder: 1344,
       name: "魔法门之英雄无敌",
       url: "/roms/平台游戏/0389魔法门之英雄无敌.nes",
       category: "平台游戏",
@@ -2755,6 +3099,7 @@ const config = {
       players: "2",
     },
     379: {
+      sortOrder: 1345,
       name: "四人麻将（J）",
       url: "/roms/棋类游戏/0395四人麻将(J).nes",
       category: "棋类游戏",
@@ -2763,6 +3108,7 @@ const config = {
       players: "1",
     },
     382: {
+      sortOrder: 1346,
       name: "龙战士",
       url: "/roms/平台游戏/0399龙战士.nes",
       category: "平台游戏",
@@ -2771,6 +3117,7 @@ const config = {
       players: "2",
     },
     383: {
+      sortOrder: 1347,
       name: "龙之战士",
       url: "/roms/平台游戏/0401龙之战士.nes",
       category: "平台游戏",
@@ -2779,6 +3126,7 @@ const config = {
       players: "2",
     },
     385: {
+      sortOrder: 1348,
       name: "翼人无限命",
       url: "/roms/平台游戏/0404翼人无限命.nes",
       category: "平台游戏",
@@ -2787,6 +3135,7 @@ const config = {
       players: "2",
     },
     386: {
+      sortOrder: 1349,
       name: "星之卡比（星之泉精灵物语）无限血（J）",
       url: "/roms/平台游戏/0406星之卡比(星之泉精灵物语)无限血(J).nes",
       category: "平台游戏",
@@ -2795,6 +3144,7 @@ const config = {
       players: "2",
     },
     387: {
+      sortOrder: 1350,
       name: "特救指令（美版）",
       url: "/roms/平台游戏/0407特救指令(美版).nes",
       category: "平台游戏",
@@ -2803,6 +3153,7 @@ const config = {
       players: "2",
     },
     388: {
+      sortOrder: 1351,
       name: "特救指令 超级变身版",
       url: "/roms/平台游戏/0408特救指令 超级变身版.nes",
       category: "平台游戏",
@@ -2811,6 +3162,7 @@ const config = {
       players: "2",
     },
     389: {
+      sortOrder: 1352,
       name: "特救指令无敌版",
       url: "/roms/平台游戏/0409特救指令无敌版.nes",
       category: "平台游戏",
@@ -2819,6 +3171,7 @@ const config = {
       players: "2",
     },
     390: {
+      sortOrder: 1353,
       name: "梦之勇士（睡梦英雄）",
       url: "/roms/平台游戏/0410梦之勇士(睡梦英雄).nes",
       category: "平台游戏",
@@ -2827,6 +3180,7 @@ const config = {
       players: "2",
     },
     391: {
+      sortOrder: 1354,
       name: "踢王",
       url: "/roms/平台游戏/0411踢王.nes",
       category: "平台游戏",
@@ -2835,6 +3189,7 @@ const config = {
       players: "2",
     },
     393: {
+      sortOrder: 1355,
       name: "踢王主角无敌HACK版",
       url: "/roms/平台游戏/0413踢王主角无敌HACK版.nes",
       category: "平台游戏",
@@ -2843,6 +3198,7 @@ const config = {
       players: "2",
     },
     394: {
+      sortOrder: 1356,
       name: "脱狱（中文）",
       url: "/roms/平台游戏/0414脱狱(中文).nes",
       category: "平台游戏",
@@ -2851,6 +3207,7 @@ const config = {
       players: "2",
     },
     395: {
+      sortOrder: 1357,
       name: "脱狱2",
       url: "/roms/平台游戏/0415脱狱2.nes",
       category: "平台游戏",
@@ -2859,6 +3216,7 @@ const config = {
       players: "2",
     },
     396: {
+      sortOrder: 1358,
       name: "脱狱换枪版",
       url: "/roms/平台游戏/0416脱狱换枪版.nes",
       category: "平台游戏",
@@ -2867,6 +3225,7 @@ const config = {
       players: "2",
     },
     397: {
+      sortOrder: 1359,
       name: "脱狱2 （无敌）",
       url: "/roms/平台游戏/0417脱狱2 (无敌).nes",
       category: "平台游戏",
@@ -2875,6 +3234,7 @@ const config = {
       players: "2",
     },
     398: {
+      sortOrder: 1360,
       name: "脱狱2加强版（上+START补命补人数）",
       url: "/roms/平台游戏/0418脱狱2加强版(上+START补命补人数).nes",
       category: "平台游戏",
@@ -2883,6 +3243,7 @@ const config = {
       players: "2",
     },
     400: {
+      sortOrder: 1361,
       name: "脱狱武器版",
       url: "/roms/平台游戏/0420脱狱武器版.nes",
       category: "平台游戏",
@@ -2891,6 +3252,7 @@ const config = {
       players: "2",
     },
     401: {
+      sortOrder: 1362,
       name: "摩登原始人",
       url: "/roms/平台游戏/0421摩登原始人.nes",
       category: "平台游戏",
@@ -2899,6 +3261,7 @@ const config = {
       players: "2",
     },
     402: {
+      sortOrder: 1363,
       name: "摩登原始人1代无敌模式",
       url: "/roms/平台游戏/0422摩登原始人1代无敌模式.nes",
       category: "平台游戏",
@@ -2907,6 +3270,7 @@ const config = {
       players: "2",
     },
     403: {
+      sortOrder: 1364,
       name: "摩登原始人2",
       url: "/roms/平台游戏/0423摩登原始人2.nes",
       category: "平台游戏",
@@ -2915,6 +3279,7 @@ const config = {
       players: "2",
     },
     404: {
+      sortOrder: 1365,
       name: "摩登原始人II加强版",
       url: "/roms/平台游戏/0424摩登原始人II加强版.nes",
       category: "平台游戏",
@@ -2923,6 +3288,7 @@ const config = {
       players: "2",
     },
     405: {
+      sortOrder: 1366,
       name: "鳄鱼先生",
       url: "/roms/平台游戏/0425鳄鱼先生.nes",
       category: "平台游戏",
@@ -2931,6 +3297,7 @@ const config = {
       players: "2",
     },
     406: {
+      sortOrder: 1367,
       name: "鳄鱼先生 无敌版",
       url: "/roms/平台游戏/0426鳄鱼先生 无敌版.nes",
       category: "平台游戏",
@@ -2939,6 +3306,7 @@ const config = {
       players: "2",
     },
     407: {
+      sortOrder: 1368,
       name: "银色上尉 （J）",
       url: "/roms/平台游戏/0428银色上尉 (J).nes",
       category: "平台游戏",
@@ -2947,6 +3315,7 @@ const config = {
       players: "2",
     },
     408: {
+      sortOrder: 1369,
       name: "烈火 无限人",
       url: "/roms/平台游戏/0429烈火 无限人.nes",
       category: "平台游戏",
@@ -2955,6 +3324,7 @@ const config = {
       players: "2",
     },
     409: {
+      sortOrder: 1370,
       name: "烈火'92（中文）",
       url: "/roms/平台游戏/0430烈火'92(中文).nes",
       category: "平台游戏",
@@ -2963,6 +3333,7 @@ const config = {
       players: "2",
     },
     411: {
+      sortOrder: 1371,
       name: "侏罗纪公园加强版",
       url: "/roms/平台游戏/0436侏罗纪公园加强版.nes",
       category: "平台游戏",
@@ -2971,6 +3342,7 @@ const config = {
       players: "2",
     },
     412: {
+      sortOrder: 1372,
       name: "顽皮狗",
       url: "/roms/平台游戏/0437顽皮狗.nes",
       category: "平台游戏",
@@ -2979,6 +3351,7 @@ const config = {
       players: "2",
     },
     413: {
+      sortOrder: 1373,
       name: "顽皮狗（人数不减）",
       url: "/roms/平台游戏/0438顽皮狗(人数不减).nes",
       category: "平台游戏",
@@ -2987,6 +3360,7 @@ const config = {
       players: "2",
     },
     414: {
+      sortOrder: 1374,
       name: "天才厨师",
       url: "/roms/平台游戏/0441天才厨师.nes",
       category: "平台游戏",
@@ -2995,6 +3369,7 @@ const config = {
       players: "2",
     },
     415: {
+      sortOrder: 1375,
       name: "天才厨师修改版",
       url: "/roms/平台游戏/0442天才厨师修改版.nes",
       category: "平台游戏",
@@ -3003,6 +3378,7 @@ const config = {
       players: "2",
     },
     416: {
+      sortOrder: 1376,
       name: "惩罚者HACK",
       url: "/roms/平台游戏/0443惩罚者HACK.nes",
       category: "平台游戏",
@@ -3011,6 +3387,7 @@ const config = {
       players: "2",
     },
     417: {
+      sortOrder: 1377,
       name: "惩罚者（无限体力,无限生命,无限手雷,无限子弹）",
       url: "/roms/平台游戏/0444惩罚者(无限体力,无限生命,无限手雷,无限子弹).nes",
       category: "平台游戏",
@@ -3019,6 +3396,7 @@ const config = {
       players: "2",
     },
     418: {
+      sortOrder: 1378,
       name: "火炮（美版）",
       url: "/roms/平台游戏/0445火炮(美版).nes",
       category: "平台游戏",
@@ -3027,6 +3405,7 @@ const config = {
       players: "2",
     },
     419: {
+      sortOrder: 1379,
       name: "火炮不减血版",
       url: "/roms/平台游戏/0446火炮不减血版.nes",
       category: "平台游戏",
@@ -3035,6 +3414,7 @@ const config = {
       players: "2",
     },
     420: {
+      sortOrder: 1380,
       name: "火炮 （无限命、无限时、无限子弹、无限手雷）",
       url: "/roms/平台游戏/0447火炮 (无限命、无限时、无限子弹、无限手雷).nes",
       category: "平台游戏",
@@ -3043,6 +3423,7 @@ const config = {
       players: "2",
     },
     421: {
+      sortOrder: 1381,
       name: "JUJU 传说",
       url: "/roms/平台游戏/0449JUJU 传说.nes",
       category: "平台游戏",
@@ -3051,6 +3432,7 @@ const config = {
       players: "2",
     },
     422: {
+      sortOrder: 1382,
       name: "香蕉王子大冒险 （JP）无限血",
       url: "/roms/平台游戏/0450香蕉王子大冒险 (JP)无限血.nes",
       category: "平台游戏",
@@ -3059,6 +3441,7 @@ const config = {
       players: "2",
     },
     424: {
+      sortOrder: 1383,
       name: "香蕉王子无敌HACK",
       url: "/roms/平台游戏/0452香蕉王子无敌HACK.nes",
       category: "平台游戏",
@@ -3067,6 +3450,7 @@ const config = {
       players: "2",
     },
     425: {
+      sortOrder: 1384,
       name: "咸蛋超人",
       url: "/roms/动作游戏/0453咸蛋超人.nes",
       category: "动作游戏",
@@ -3075,6 +3459,7 @@ const config = {
       players: "1",
     },
     427: {
+      sortOrder: 1385,
       name: "大力水手学英语",
       url: "/roms/平台游戏/0457大力水手学英语.nes",
       category: "平台游戏",
@@ -3083,6 +3468,7 @@ const config = {
       players: "1",
     },
     428: {
+      sortOrder: 1386,
       name: "拆屋工",
       url: "/roms/平台游戏/0458拆屋工.nes",
       category: "平台游戏",
@@ -3091,6 +3477,7 @@ const config = {
       players: "2",
     },
     429: {
+      sortOrder: 1387,
       name: "叮当无限命",
       url: "/roms/平台游戏/0459叮当无限命.nes",
       category: "平台游戏",
@@ -3099,6 +3486,7 @@ const config = {
       players: "2",
     },
     430: {
+      sortOrder: 1388,
       name: "机器猫小叮当",
       url: "/roms/平台游戏/0460机器猫小叮当.nes",
       category: "平台游戏",
@@ -3107,6 +3495,7 @@ const config = {
       players: "2",
     },
     431: {
+      sortOrder: 1389,
       name: "成龙踢馆（J）",
       url: "/roms/格斗游戏/0461成龙踢馆(J).nes",
       category: "格斗游戏",
@@ -3115,6 +3504,7 @@ const config = {
       players: "1",
     },
     432: {
+      sortOrder: 1390,
       name: "成龙踢馆1代无限命",
       url: "/roms/格斗游戏/0462成龙踢馆1代无限命.nes",
       category: "格斗游戏",
@@ -3123,6 +3513,7 @@ const config = {
       players: "1",
     },
     433: {
+      sortOrder: 1391,
       name: "成龙踢馆2（J）",
       url: "/roms/格斗游戏/0463成龙踢馆2(J).nes",
       category: "格斗游戏",
@@ -3131,6 +3522,7 @@ const config = {
       players: "1",
     },
     434: {
+      sortOrder: 1392,
       name: "成龙踢馆2代无敌模式",
       url: "/roms/格斗游戏/0464成龙踢馆2代无敌模式.nes",
       category: "格斗游戏",
@@ -3139,6 +3531,7 @@ const config = {
       players: "1",
     },
     435: {
+      sortOrder: 1393,
       name: "地下冒险",
       url: "/roms/平台游戏/0465地下冒险.nes",
       category: "平台游戏",
@@ -3147,6 +3540,7 @@ const config = {
       players: "2",
     },
     436: {
+      sortOrder: 1394,
       name: "地下冒险2-勇者挑战",
       url: "/roms/平台游戏/0466地下冒险2-勇者挑战.nes",
       category: "平台游戏",
@@ -3155,6 +3549,7 @@ const config = {
       players: "2",
     },
     437: {
+      sortOrder: 1395,
       name: "中国象棋",
       url: "/roms/平台游戏/0470中国象棋.nes",
       category: "平台游戏",
@@ -3163,6 +3558,7 @@ const config = {
       players: "2",
     },
     438: {
+      sortOrder: 1396,
       name: "红巾特工队",
       url: "/roms/平台游戏/0471红巾特工队.nes",
       category: "平台游戏",
@@ -3171,6 +3567,7 @@ const config = {
       players: "2",
     },
     440: {
+      sortOrder: 1397,
       name: "加纳战机无敌版",
       url: "/roms/平台游戏/0473加纳战机无敌版.nes",
       category: "平台游戏",
@@ -3179,6 +3576,7 @@ const config = {
       players: "2",
     },
     441: {
+      sortOrder: 1398,
       name: "100 Man $ Kid - Maboroshi No Teiou Hen （J）",
       url: "/roms/平台游戏/100 Man $ Kid - Maboroshi No Teiou Hen (J).nes",
       category: "平台游戏",
@@ -3187,6 +3585,7 @@ const config = {
       players: "2",
     },
     442: {
+      sortOrder: 1399,
       name: "哆啦Ａ夢_修改版",
       url: "/roms/平台游戏/110.哆啦Ａ夢_修改版.nes",
       category: "平台游戏",
@@ -3195,6 +3594,7 @@ const config = {
       players: "2",
     },
     443: {
+      sortOrder: 1400,
       name: "小魔怪二代-新种诞生（无限命、气球版）",
       url: "/roms/平台游戏/111.小魔怪二代-新种诞生(无限命、气球版).nes",
       category: "平台游戏",
@@ -3203,6 +3603,7 @@ const config = {
       players: "2",
     },
     444: {
+      sortOrder: 1401,
       name: "银河号（生命无限版）",
       url: "/roms/平台游戏/112.银河号(生命无限版).nes",
       category: "平台游戏",
@@ -3211,6 +3612,7 @@ const config = {
       players: "2",
     },
     445: {
+      sortOrder: 1402,
       name: "星际战士无敌版",
       url: "/roms/平台游戏/113.星际战士无敌版.nes",
       category: "平台游戏",
@@ -3219,6 +3621,7 @@ const config = {
       players: "2",
     },
     446: {
+      sortOrder: 1403,
       name: "兽王传 无敌版",
       url: "/roms/平台游戏/122.兽王传 无敌版.nes",
       category: "平台游戏",
@@ -3227,6 +3630,7 @@ const config = {
       players: "2",
     },
     447: {
+      sortOrder: 1404,
       name: "小美人鱼无敌版",
       url: "/roms/平台游戏/123.小美人鱼无敌版.nes",
       category: "平台游戏",
@@ -3235,6 +3639,7 @@ const config = {
       players: "2",
     },
     448: {
+      sortOrder: 1405,
       name: "双鹰无敌",
       url: "/roms/平台游戏/124.双鹰无敌.nes",
       category: "平台游戏",
@@ -3243,6 +3648,7 @@ const config = {
       players: "2",
     },
     449: {
+      sortOrder: 1406,
       name: "成龙之龙加强版",
       url: "/roms/平台游戏/125.成龙之龙加强版.nes",
       category: "平台游戏",
@@ -3251,6 +3657,7 @@ const config = {
       players: "2",
     },
     450: {
+      sortOrder: 1407,
       name: "暴坊天狗 无敌版",
       url: "/roms/平台游戏/126.暴坊天狗 无敌版.nes",
       category: "平台游戏",
@@ -3259,6 +3666,7 @@ const config = {
       players: "2",
     },
     451: {
+      sortOrder: 1408,
       name: "地狱极乐丸无敌",
       url: "/roms/平台游戏/127.地狱极乐丸无敌.nes",
       category: "平台游戏",
@@ -3267,6 +3675,7 @@ const config = {
       players: "2",
     },
     452: {
+      sortOrder: 1409,
       name: "CLU CLU LAND生命无限版",
       url: "/roms/平台游戏/134.CLU CLU LAND生命无限版.nes",
       category: "平台游戏",
@@ -3275,6 +3684,7 @@ const config = {
       players: "2",
     },
     453: {
+      sortOrder: 1410,
       name: "Mother超级版",
       url: "/roms/平台游戏/135.Mother超级版.nes",
       category: "平台游戏",
@@ -3283,6 +3693,7 @@ const config = {
       players: "2",
     },
     454: {
+      sortOrder: 1411,
       name: "打气球  无敌版",
       url: "/roms/平台游戏/145.打气球  无敌版.nes",
       category: "平台游戏",
@@ -3291,6 +3702,7 @@ const config = {
       players: "2",
     },
     455: {
+      sortOrder: 1412,
       name: "火焰纹章1超级版本",
       url: "/roms/平台游戏/152.火焰纹章1超级版本.nes",
       category: "平台游戏",
@@ -3299,6 +3711,7 @@ const config = {
       players: "2",
     },
     456: {
+      sortOrder: 1413,
       name: "火焰纹章外传超级版本",
       url: "/roms/平台游戏/153.火焰纹章外传超级版本.nes",
       category: "平台游戏",
@@ -3307,6 +3720,7 @@ const config = {
       players: "2",
     },
     457: {
+      sortOrder: 1414,
       name: "救火英雄天使重生版",
       url: "/roms/动作游戏/155.救火英雄天使重生版.nes",
       category: "动作游戏",
@@ -3315,6 +3729,7 @@ const config = {
       players: "1",
     },
     458: {
+      sortOrder: 1415,
       name: "火之鸟无敌版",
       url: "/roms/平台游戏/155.火之鸟无敌版.nes",
       category: "平台游戏",
@@ -3323,6 +3738,7 @@ const config = {
       players: "2",
     },
     459: {
+      sortOrder: 1416,
       name: "柯那米世界1僵尸版",
       url: "/roms/平台游戏/156.柯那米世界1僵尸版.nes",
       category: "平台游戏",
@@ -3331,6 +3747,7 @@ const config = {
       players: "2",
     },
     460: {
+      sortOrder: 1417,
       name: "柯那米世界 2无敌版",
       url: "/roms/平台游戏/157.柯那米世界 2无敌版.nes",
       category: "平台游戏",
@@ -3339,6 +3756,7 @@ const config = {
       players: "2",
     },
     461: {
+      sortOrder: 1418,
       name: "龙战士无敌",
       url: "/roms/平台游戏/159.龙战士无敌.nes",
       category: "平台游戏",
@@ -3347,6 +3765,7 @@ const config = {
       players: "2",
     },
     462: {
+      sortOrder: 1419,
       name: "16 Mahjang （need correct title）（Unl）",
       url: "/roms/平台游戏/16 Mahjang (need correct title)(Unl).nes",
       category: "平台游戏",
@@ -3355,6 +3774,7 @@ const config = {
       players: "2",
     },
     463: {
+      sortOrder: 1420,
       name: "马利3调宝版",
       url: "/roms/平台游戏/161.马利3调宝版.nes",
       category: "平台游戏",
@@ -3363,6 +3783,7 @@ const config = {
       players: "2",
     },
     464: {
+      sortOrder: 1421,
       name: "摩托 无敌版",
       url: "/roms/平台游戏/165.摩托 无敌版.nes",
       category: "平台游戏",
@@ -3371,6 +3792,7 @@ const config = {
       players: "2",
     },
     465: {
+      sortOrder: 1422,
       name: "鸟人战队无敌",
       url: "/roms/平台游戏/166.鸟人战队无敌.nes",
       category: "平台游戏",
@@ -3379,6 +3801,7 @@ const config = {
       players: "2",
     },
     466: {
+      sortOrder: 1423,
       name: "怒 3 无敌版",
       url: "/roms/射击游戏/167.怒 3 无敌版.nes",
       category: "射击游戏",
@@ -3387,6 +3810,7 @@ const config = {
       players: "2",
     },
     467: {
+      sortOrder: 1424,
       name: "女神转生超级版",
       url: "/roms/平台游戏/168.女神转生超级版.nes",
       category: "平台游戏",
@@ -3395,6 +3819,7 @@ const config = {
       players: "2",
     },
     468: {
+      sortOrder: 1425,
       name: "圣斗士星矢加强版",
       url: "/roms/平台游戏/170.圣斗士星矢加强版.nes",
       category: "平台游戏",
@@ -3403,6 +3828,7 @@ const config = {
       players: "2",
     },
     469: {
+      sortOrder: 1426,
       name: "圣铃传说无敌版",
       url: "/roms/平台游戏/172.圣铃传说无敌版.nes",
       category: "平台游戏",
@@ -3411,6 +3837,7 @@ const config = {
       players: "2",
     },
     470: {
+      sortOrder: 1427,
       name: "宇宙巡航机加强版",
       url: "/roms/平台游戏/175.宇宙巡航机加强版.nes",
       category: "平台游戏",
@@ -3419,6 +3846,7 @@ const config = {
       players: "2",
     },
     471: {
+      sortOrder: 1428,
       name: "伊苏1超级版",
       url: "/roms/平台游戏/179.伊苏1超级版.nes",
       category: "平台游戏",
@@ -3427,6 +3855,7 @@ const config = {
       players: "2",
     },
     472: {
+      sortOrder: 1429,
       name: "伊苏2超级版",
       url: "/roms/平台游戏/180.伊苏2超级版.nes",
       category: "平台游戏",
@@ -3435,6 +3864,7 @@ const config = {
       players: "2",
     },
     473: {
+      sortOrder: 1430,
       name: "越野摩托 加强版",
       url: "/roms/平台游戏/182.越野摩托 加强版.nes",
       category: "平台游戏",
@@ -3443,6 +3873,7 @@ const config = {
       players: "2",
     },
     474: {
+      sortOrder: 1431,
       name: "翼人无限命",
       url: "/roms/平台游戏/184.翼人无限命.nes",
       category: "平台游戏",
@@ -3451,6 +3882,7 @@ const config = {
       players: "2",
     },
     475: {
+      sortOrder: 1432,
       name: "追捕无限加速",
       url: "/roms/平台游戏/188.追捕无限加速.nes",
       category: "平台游戏",
@@ -3459,6 +3891,7 @@ const config = {
       players: "2",
     },
     476: {
+      sortOrder: 1433,
       name: "吃豆人数不减",
       url: "/roms/平台游戏/202.吃豆人数不减.nes",
       category: "平台游戏",
@@ -3467,6 +3900,7 @@ const config = {
       players: "2",
     },
     478: {
+      sortOrder: 1434,
       name: "眼镜蛇司令无敌版",
       url: "/roms/平台游戏/205.眼镜蛇司令无敌版.nes",
       category: "平台游戏",
@@ -3475,6 +3909,7 @@ const config = {
       players: "2",
     },
     479: {
+      sortOrder: 1435,
       name: "圣魔术师（血格、魔法值、人数不减）",
       url: "/roms/平台游戏/206.圣魔术师(血格、魔法值、人数不减).nes",
       category: "平台游戏",
@@ -3483,6 +3918,7 @@ const config = {
       players: "2",
     },
     481: {
+      sortOrder: 1436,
       name: "剑王（ 接续改为99次，HP不减，MP不减）",
       url: "/roms/平台游戏/209.剑王( 接续改为99次，HP不减，MP不减).nes",
       category: "平台游戏",
@@ -3491,6 +3927,7 @@ const config = {
       players: "2",
     },
     483: {
+      sortOrder: 1437,
       name: "食鬼小姐加强版",
       url: "/roms/平台游戏/214.食鬼小姐加强版.nes",
       category: "平台游戏",
@@ -3499,6 +3936,7 @@ const config = {
       players: "2",
     },
     484: {
+      sortOrder: 1438,
       name: "不动明王传无敌版",
       url: "/roms/平台游戏/215.不动明王传无敌版.nes",
       category: "平台游戏",
@@ -3507,6 +3945,7 @@ const config = {
       players: "2",
     },
     485: {
+      sortOrder: 1439,
       name: "北斗神拳2（无敌版）",
       url: "/roms/格斗游戏/216.北斗神拳2（无敌版）.nes",
       category: "格斗游戏",
@@ -3515,6 +3954,7 @@ const config = {
       players: "1",
     },
     487: {
+      sortOrder: 1440,
       name: "星球大战三部曲之星球大战-南梦宫版（人数不减，能量不减，和飞船无敌，保护不减）",
       url: "/roms/平台游戏/218.星球大战三部曲之星球大战-南梦宫版(人数不减，能量不减，和飞船无敌，保护不减).nes",
       category: "平台游戏",
@@ -3523,6 +3963,7 @@ const config = {
       players: "2",
     },
     488: {
+      sortOrder: 1441,
       name: "超级间谍赛车（密技无限使用版）",
       url: "/roms/平台游戏/219.超级间谍赛车(密技无限使用版).nes",
       category: "平台游戏",
@@ -3531,6 +3972,7 @@ const config = {
       players: "2",
     },
     489: {
+      sortOrder: 1442,
       name: "荆珂新传_HACK版",
       url: "/roms/平台游戏/223.荆珂新传_HACK版.nes",
       category: "平台游戏",
@@ -3539,6 +3981,7 @@ const config = {
       players: "2",
     },
     490: {
+      sortOrder: 1443,
       name: "封神榜（双火焰枪版）",
       url: "/roms/平台游戏/225.封神榜（双火焰枪版）.nes",
       category: "平台游戏",
@@ -3547,6 +3990,7 @@ const config = {
       players: "2",
     },
     491: {
+      sortOrder: 1444,
       name: "最终幻想3穿墙版",
       url: "/roms/平台游戏/227.最终幻想3穿墙版.nes",
       category: "平台游戏",
@@ -3555,6 +3999,7 @@ const config = {
       players: "2",
     },
     492: {
+      sortOrder: 1445,
       name: "最终幻想2-穿墙HACK版~",
       url: "/roms/平台游戏/228.最终幻想2-穿墙HACK版~.nes",
       category: "平台游戏",
@@ -3563,6 +4008,7 @@ const config = {
       players: "2",
     },
     493: {
+      sortOrder: 1446,
       name: "恐龙战队2（九人.不减血）",
       url: "/roms/动作游戏/229.恐龙战队2(九人.不减血).nes",
       category: "动作游戏",
@@ -3571,6 +4017,7 @@ const config = {
       players: "2",
     },
     494: {
+      sortOrder: 1447,
       name: "世嘉忍者（无限体力）",
       url: "/roms/平台游戏/230.世嘉忍者(无限体力).nes",
       category: "平台游戏",
@@ -3579,6 +4026,7 @@ const config = {
       players: "2",
     },
     495: {
+      sortOrder: 1448,
       name: "快杰洋枪3（命钥匙无限）",
       url: "/roms/平台游戏/231.快杰洋枪3(命钥匙无限).nes",
       category: "平台游戏",
@@ -3587,6 +4035,7 @@ const config = {
       players: "2",
     },
     496: {
+      sortOrder: 1449,
       name: "唐老鸭梦冒险（血时间命无限）",
       url: "/roms/平台游戏/232.唐老鸭梦冒险(血时间命无限).nes",
       category: "平台游戏",
@@ -3595,6 +4044,7 @@ const config = {
       players: "1",
     },
     497: {
+      sortOrder: 1450,
       name: "蒙面人复仇（无限生命,无限体力,无限时间）",
       url: "/roms/平台游戏/233.蒙面人复仇(无限生命,无限体力,无限时间).nes",
       category: "平台游戏",
@@ -3603,6 +4053,7 @@ const config = {
       players: "2",
     },
     498: {
+      sortOrder: 1451,
       name: "麦当劳世界命血不减",
       url: "/roms/平台游戏/234.麦当劳世界命血不减.nes",
       category: "平台游戏",
@@ -3611,6 +4062,7 @@ const config = {
       players: "2",
     },
     499: {
+      sortOrder: 1452,
       name: "森林好小子时间命不减",
       url: "/roms/平台游戏/238.森林好小子时间命不减.nes",
       category: "平台游戏",
@@ -3619,6 +4071,7 @@ const config = {
       players: "2",
     },
     500: {
+      sortOrder: 1453,
       name: "原人 无限命",
       url: "/roms/平台游戏/258.原人 无限命.nes",
       category: "平台游戏",
@@ -3627,6 +4080,7 @@ const config = {
       players: "2",
     },
     501: {
+      sortOrder: 1454,
       name: "宾尼兔2 无敌模式",
       url: "/roms/平台游戏/260.宾尼兔2 无敌模式.nes",
       category: "平台游戏",
@@ -3635,6 +4089,7 @@ const config = {
       players: "2",
     },
     502: {
+      sortOrder: 1455,
       name: "超级间谍猎人（无限命、最大体力、死亡不导致降级、副武器无限使用）",
       url: "/roms/射击游戏/261.超级间谍猎人(无限命、最大体力、死亡不导致降级、副武器无限使用).nes",
       category: "射击游戏",
@@ -3643,6 +4098,7 @@ const config = {
       players: "1",
     },
     503: {
+      sortOrder: 1456,
       name: "超级间谍猎人 无敌模式",
       url: "/roms/射击游戏/262.超级间谍猎人 无敌模式.nes",
       category: "射击游戏",
@@ -3651,6 +4107,7 @@ const config = {
       players: "1",
     },
     504: {
+      sortOrder: 1457,
       name: "斗者挽歌 无敌模式",
       url: "/roms/平台游戏/265.斗者挽歌 无敌模式.nes",
       category: "平台游戏",
@@ -3659,6 +4116,7 @@ const config = {
       players: "2",
     },
     505: {
+      sortOrder: 1458,
       name: "恶魔城外传  无敌模式",
       url: "/roms/动作游戏/266.恶魔城外传  无敌模式.nes",
       category: "动作游戏",
@@ -3667,6 +4125,7 @@ const config = {
       players: "1",
     },
     506: {
+      sortOrder: 1459,
       name: "工人战记1代 无限命、能量全满",
       url: "/roms/平台游戏/267.工人战记1代 无限命、能量全满.nes",
       category: "平台游戏",
@@ -3675,6 +4134,7 @@ const config = {
       players: "2",
     },
     507: {
+      sortOrder: 1460,
       name: "工人战记2代 无敌",
       url: "/roms/平台游戏/268.工人战记2代 无敌.nes",
       category: "平台游戏",
@@ -3683,6 +4143,7 @@ const config = {
       players: "2",
     },
     508: {
+      sortOrder: 1461,
       name: "鬼屋冒险 无敌模式",
       url: "/roms/平台游戏/269.鬼屋冒险 无敌模式.nes",
       category: "平台游戏",
@@ -3691,6 +4152,7 @@ const config = {
       players: "2",
     },
     509: {
+      sortOrder: 1462,
       name: "红猪 无限命",
       url: "/roms/平台游戏/270.红猪 无限命.nes",
       category: "平台游戏",
@@ -3699,6 +4161,7 @@ const config = {
       players: "2",
     },
     510: {
+      sortOrder: 1463,
       name: "红猪 无敌模式",
       url: "/roms/平台游戏/271.红猪 无敌模式.nes",
       category: "平台游戏",
@@ -3707,6 +4170,7 @@ const config = {
       players: "2",
     },
     511: {
+      sortOrder: 1464,
       name: "火炮 （无限命、无限时、无限子弹、无限手雷）",
       url: "/roms/射击游戏/272.火炮 (无限命、无限时、无限子弹、无限手雷).nes",
       category: "射击游戏",
@@ -3715,6 +4179,7 @@ const config = {
       players: "1",
     },
     512: {
+      sortOrder: 1465,
       name: "机器人战争（无限命、最强火力、最强体力）",
       url: "/roms/平台游戏/273.机器人战争(无限命、最强火力、最强体力).nes",
       category: "平台游戏",
@@ -3723,6 +4188,7 @@ const config = {
       players: "2",
     },
     513: {
+      sortOrder: 1466,
       name: "机器人战争  无敌模式",
       url: "/roms/平台游戏/274.机器人战争  无敌模式.nes",
       category: "平台游戏",
@@ -3731,6 +4197,7 @@ const config = {
       players: "2",
     },
     514: {
+      sortOrder: 1467,
       name: "极上沙罗曼蛇 死亡后原地复活",
       url: "/roms/射击游戏/275.极上沙罗曼蛇 死亡后原地复活.nes",
       category: "射击游戏",
@@ -3739,6 +4206,7 @@ const config = {
       players: "2",
     },
     515: {
+      sortOrder: 1468,
       name: "极上沙罗曼蛇 无限命、死亡后保留原武器、随机能量、附武器",
       url: "/roms/射击游戏/276.极上沙罗曼蛇 无限命、死亡后保留原武器、随机能量、附武器.nes",
       category: "射击游戏",
@@ -3747,6 +4215,7 @@ const config = {
       players: "2",
     },
     516: {
+      sortOrder: 1469,
       name: "假面忍者花  释放忍术时不消耗能量",
       url: "/roms/平台游戏/277.假面忍者花  释放忍术时不消耗能量.nes",
       category: "平台游戏",
@@ -3755,6 +4224,7 @@ const config = {
       players: "2",
     },
     517: {
+      sortOrder: 1470,
       name: "街头战士 无限命",
       url: "/roms/平台游戏/278.街头战士 无限命.nes",
       category: "平台游戏",
@@ -3763,6 +4233,7 @@ const config = {
       players: "2",
     },
     518: {
+      sortOrder: 1471,
       name: "街头战士 无敌模式",
       url: "/roms/平台游戏/279.街头战士 无敌模式.nes",
       category: "平台游戏",
@@ -3771,6 +4242,7 @@ const config = {
       players: "2",
     },
     519: {
+      sortOrder: 1472,
       name: "罗宾汉无敌模式",
       url: "/roms/平台游戏/280.罗宾汉无敌模式.nes",
       category: "平台游戏",
@@ -3779,6 +4251,7 @@ const config = {
       players: "2",
     },
     520: {
+      sortOrder: 1473,
       name: "摩登原始人1代无敌模式",
       url: "/roms/平台游戏/281.摩登原始人1代无敌模式.nes",
       category: "平台游戏",
@@ -3787,6 +4260,7 @@ const config = {
       players: "1",
     },
     521: {
+      sortOrder: 1474,
       name: "魔界村无敌模式",
       url: "/roms/平台游戏/282.魔界村无敌模式.nes",
       category: "平台游戏",
@@ -3795,6 +4269,7 @@ const config = {
       players: "2",
     },
     522: {
+      sortOrder: 1475,
       name: "唐老鸭2 无敌模式",
       url: "/roms/平台游戏/288.唐老鸭2 无敌模式.nes",
       category: "平台游戏",
@@ -3803,6 +4278,7 @@ const config = {
       players: "1",
     },
     523: {
+      sortOrder: 1476,
       name: "西游记1 （金箍棒、无限金钱、无限瓶子）",
       url: "/roms/动作游戏/290.西游记1 (金箍棒、无限金钱、无限瓶子).nes",
       category: "动作游戏",
@@ -3811,6 +4287,7 @@ const config = {
       players: "1",
     },
     524: {
+      sortOrder: 1477,
       name: "宇宙巡航机1（无限命、死亡后保留部分装备、快速升级、加强护盾）",
       url: "/roms/平台游戏/292.宇宙巡航机1(无限命、死亡后保留部分装备、快速升级、加强护盾).nes",
       category: "平台游戏",
@@ -3819,6 +4296,7 @@ const config = {
       players: "2",
     },
     525: {
+      sortOrder: 1478,
       name: "宇宙巡航机1 无敌",
       url: "/roms/平台游戏/293.宇宙巡航机1 无敌.nes",
       category: "平台游戏",
@@ -3827,6 +4305,7 @@ const config = {
       players: "2",
     },
     526: {
+      sortOrder: 1479,
       name: "宇宙巡航机2（无限命、快速升级、持久旋转、加强护盾）",
       url: "/roms/平台游戏/294.宇宙巡航机2(无限命、快速升级、持久旋转、加强护盾).nes",
       category: "平台游戏",
@@ -3835,6 +4314,7 @@ const config = {
       players: "2",
     },
     527: {
+      sortOrder: 1480,
       name: "宇宙巡航机2 无敌",
       url: "/roms/平台游戏/295.宇宙巡航机2 无敌.nes",
       category: "平台游戏",
@@ -3843,6 +4323,7 @@ const config = {
       players: "2",
     },
     528: {
+      sortOrder: 1481,
       name: "沼泽怪物 无敌模式",
       url: "/roms/平台游戏/298.沼泽怪物 无敌模式.nes",
       category: "平台游戏",
@@ -3851,6 +4332,7 @@ const config = {
       players: "2",
     },
     529: {
+      sortOrder: 1482,
       name: "重级作战（无限命、无限钥匙、无限弹药、死亡后保留武器）",
       url: "/roms/平台游戏/299.重级作战(无限命、无限钥匙、无限弹药、死亡后保留武器).nes",
       category: "平台游戏",
@@ -3859,6 +4341,7 @@ const config = {
       players: "2",
     },
     533: {
+      sortOrder: 1483,
       name: "5",
       url: "/roms/平台游戏/5.nes",
       category: "平台游戏",
@@ -3867,6 +4350,7 @@ const config = {
       players: "2",
     },
     534: {
+      sortOrder: 1484,
       name: "508",
       url: "/roms/平台游戏/508.nes",
       category: "平台游戏",
@@ -3875,6 +4359,7 @@ const config = {
       players: "2",
     },
     535: {
+      sortOrder: 1485,
       name: "53times",
       url: "/roms/平台游戏/53times.nes",
       category: "平台游戏",
@@ -3883,6 +4368,7 @@ const config = {
       players: "2",
     },
     536: {
+      sortOrder: 1486,
       name: "634",
       url: "/roms/平台游戏/634.nes",
       category: "平台游戏",
@@ -3891,6 +4377,7 @@ const config = {
       players: "2",
     },
     537: {
+      sortOrder: 1487,
       name: "加纳战机无敌版",
       url: "/roms/平台游戏/71.加纳战机无敌版.nes",
       category: "平台游戏",
@@ -3899,6 +4386,7 @@ const config = {
       players: "2",
     },
     539: {
+      sortOrder: 1488,
       name: "龙魂无敌版",
       url: "/roms/平台游戏/75.龙魂无敌版.nes",
       category: "平台游戏",
@@ -3907,6 +4395,7 @@ const config = {
       players: "2",
     },
     540: {
+      sortOrder: 1489,
       name: "彩虹岛_可无敌特殊ＲＯＭ",
       url: "/roms/平台游戏/77.彩虹岛_可无敌特殊ＲＯＭ.nes",
       category: "平台游戏",
@@ -3915,6 +4404,7 @@ const config = {
       players: "1",
     },
     541: {
+      sortOrder: 15,
       name: "马里奥3无敌熊版",
       url: "/roms/平台游戏/82.马里奥3无敌熊版.nes",
       category: "平台游戏",
@@ -3923,6 +4413,7 @@ const config = {
       players: "2",
     },
     542: {
+      sortOrder: 1491,
       name: "嘉蒂外传无敌",
       url: "/roms/平台游戏/89.嘉蒂外传无敌.nes",
       category: "平台游戏",
@@ -3931,6 +4422,7 @@ const config = {
       players: "2",
     },
     544: {
+      sortOrder: 1492,
       name: "梦幻战机无敌",
       url: "/roms/平台游戏/90.梦幻战机无敌.nes",
       category: "平台游戏",
@@ -3939,6 +4431,7 @@ const config = {
       players: "2",
     },
     545: {
+      sortOrder: 1493,
       name: "忍者猫hack",
       url: "/roms/平台游戏/91.忍者猫hack.nes",
       category: "平台游戏",
@@ -3947,6 +4440,7 @@ const config = {
       players: "2",
     },
     546: {
+      sortOrder: 1494,
       name: "封神榜不遇敌版",
       url: "/roms/平台游戏/98.封神榜不遇敌版.nes",
       category: "平台游戏",
@@ -3955,6 +4449,7 @@ const config = {
       players: "2",
     },
     547: {
+      sortOrder: 1495,
       name: "Aa! Yakyuu Jinsei Itchokusen （J）",
       url: "/roms/平台游戏/Aa! Yakyuu Jinsei Itchokusen (J).nes",
       category: "平台游戏",
@@ -3963,6 +4458,7 @@ const config = {
       players: "2",
     },
     548: {
+      sortOrder: 1496,
       name: "Abadox （J）",
       url: "/roms/平台游戏/Abadox (J).nes",
       category: "平台游戏",
@@ -3971,6 +4467,7 @@ const config = {
       players: "2",
     },
     549: {
+      sortOrder: 1497,
       name: "Abarenbou Tengu （J）",
       url: "/roms/平台游戏/Abarenbou Tengu (J).nes",
       category: "平台游戏",
@@ -3979,6 +4476,7 @@ const config = {
       players: "2",
     },
     551: {
+      sortOrder: 1498,
       name: "Aces - Iron Eagle 3 （J）",
       url: "/roms/平台游戏/Aces - Iron Eagle 3 (J).nes",
       category: "平台游戏",
@@ -3987,6 +4485,7 @@ const config = {
       players: "2",
     },
     552: {
+      sortOrder: 1499,
       name: "Action in New York （E）",
       url: "/roms/平台游戏/Action in New York (E).nes",
       category: "平台游戏",
@@ -3995,6 +4494,7 @@ const config = {
       players: "2",
     },
     553: {
+      sortOrder: 1500,
       name: "AD&D Dragon Strike （U）",
       url: "/roms/平台游戏/AD&D Dragon Strike (U).nes",
       category: "平台游戏",
@@ -4003,6 +4503,7 @@ const config = {
       players: "2",
     },
     554: {
+      sortOrder: 1501,
       name: "AD&D Heroes of the Lance （J）",
       url: "/roms/平台游戏/AD&D Heroes of the Lance (J).nes",
       category: "平台游戏",
@@ -4011,6 +4512,7 @@ const config = {
       players: "2",
     },
     555: {
+      sortOrder: 1502,
       name: "AD&D Hillsfar （J）",
       url: "/roms/平台游戏/AD&D Hillsfar (J).nes",
       category: "平台游戏",
@@ -4019,6 +4521,7 @@ const config = {
       players: "2",
     },
     556: {
+      sortOrder: 1503,
       name: "AD&D Pool of Radiance （J）",
       url: "/roms/平台游戏/AD&D Pool of Radiance (J).nes",
       category: "平台游戏",
@@ -4027,6 +4530,7 @@ const config = {
       players: "2",
     },
     558: {
+      sortOrder: 1504,
       name: "Adventures of Captain Comic, The （U）",
       url: "/roms/平台游戏/Adventures of Captain Comic, The (U).nes",
       category: "平台游戏",
@@ -4035,6 +4539,7 @@ const config = {
       players: "2",
     },
     559: {
+      sortOrder: 1505,
       name: "Adventures of Dino Riki （U）",
       url: "/roms/平台游戏/Adventures of Dino Riki (U).nes",
       category: "平台游戏",
@@ -4043,6 +4548,7 @@ const config = {
       players: "2",
     },
     560: {
+      sortOrder: 1506,
       name: "Adventures of Lolo （J）",
       url: "/roms/平台游戏/Adventures of Lolo (J).nes",
       category: "平台游戏",
@@ -4051,6 +4557,7 @@ const config = {
       players: "2",
     },
     561: {
+      sortOrder: 1507,
       name: "After Burner （U）",
       url: "/roms/平台游戏/After Burner (U).nes",
       category: "平台游戏",
@@ -4059,6 +4566,7 @@ const config = {
       players: "2",
     },
     562: {
+      sortOrder: 1508,
       name: "After Burner 2 （J）",
       url: "/roms/平台游戏/After Burner 2 (J).nes",
       category: "平台游戏",
@@ -4067,6 +4575,7 @@ const config = {
       players: "2",
     },
     564: {
+      sortOrder: 1509,
       name: "Aigiina No Yogen （J）",
       url: "/roms/平台游戏/Aigiina No Yogen (J).nes",
       category: "平台游戏",
@@ -4075,6 +4584,7 @@ const config = {
       players: "2",
     },
     565: {
+      sortOrder: 1510,
       name: "Air Fortress - Kuuchuu Yousai （J）",
       url: "/roms/平台游戏/Air Fortress - Kuuchuu Yousai (J).nes",
       category: "平台游戏",
@@ -4083,6 +4593,7 @@ const config = {
       players: "2",
     },
     568: {
+      sortOrder: 1511,
       name: "Aladdin （E） [p][hM04]",
       url: "/roms/平台游戏/Aladdin (E) [p][hM04].nes",
       category: "平台游戏",
@@ -4091,6 +4602,7 @@ const config = {
       players: "2",
     },
     569: {
+      sortOrder: 1512,
       name: "Aladdin2",
       url: "/roms/平台游戏/Aladdin2.nes",
       category: "平台游戏",
@@ -4099,6 +4611,7 @@ const config = {
       players: "2",
     },
     570: {
+      sortOrder: 1513,
       name: "Aladdin3",
       url: "/roms/平台游戏/Aladdin3.nes",
       category: "平台游戏",
@@ -4107,6 +4620,7 @@ const config = {
       players: "2",
     },
     572: {
+      sortOrder: 1514,
       name: "Alien 3 （U）",
       url: "/roms/平台游戏/Alien 3 (U).nes",
       category: "平台游戏",
@@ -4115,6 +4629,7 @@ const config = {
       players: "2",
     },
     573: {
+      sortOrder: 1515,
       name: "Alien Syndrome （J）",
       url: "/roms/平台游戏/Alien Syndrome (J).nes",
       category: "平台游戏",
@@ -4123,6 +4638,7 @@ const config = {
       players: "2",
     },
     574: {
+      sortOrder: 1516,
       name: "allamerican",
       url: "/roms/平台游戏/allamerican.nes",
       category: "平台游戏",
@@ -4131,6 +4647,7 @@ const config = {
       players: "2",
     },
     576: {
+      sortOrder: 1517,
       name: "Alpha Mission （U）",
       url: "/roms/平台游戏/Alpha Mission (U).nes",
       category: "平台游戏",
@@ -4139,6 +4656,7 @@ const config = {
       players: "2",
     },
     578: {
+      sortOrder: 1518,
       name: "America Daitouryou Senkyo （J）",
       url: "/roms/平台游戏/America Daitouryou Senkyo (J).nes",
       category: "平台游戏",
@@ -4147,6 +4665,7 @@ const config = {
       players: "2",
     },
     579: {
+      sortOrder: 1519,
       name: "America Oudan Ultra Quiz - Shijou Saidai No Tatakai （J）",
       url: "/roms/平台游戏/America Oudan Ultra Quiz - Shijou Saidai No Tatakai (J).nes",
       category: "平台游戏",
@@ -4155,6 +4674,7 @@ const config = {
       players: "2",
     },
     580: {
+      sortOrder: 1520,
       name: "anipool",
       url: "/roms/平台游戏/anipool.nes",
       category: "平台游戏",
@@ -4163,6 +4683,7 @@ const config = {
       players: "2",
     },
     581: {
+      sortOrder: 1521,
       name: "Ankoku Shinwa - Yamatotakeru Densetsu （J）",
       url: "/roms/平台游戏/Ankoku Shinwa - Yamatotakeru Densetsu (J).nes",
       category: "平台游戏",
@@ -4171,6 +4692,7 @@ const config = {
       players: "2",
     },
     582: {
+      sortOrder: 1522,
       name: "Antarctic Adventure （J）",
       url: "/roms/平台游戏/Antarctic Adventure (J).nes",
       category: "平台游戏",
@@ -4179,6 +4701,7 @@ const config = {
       players: "2",
     },
     584: {
+      sortOrder: 1523,
       name: "Aoki Ookami To Shiroki Mejika - Genghis Khan （J）",
       url: "/roms/平台游戏/Aoki Ookami To Shiroki Mejika - Genghis Khan (J).nes",
       category: "平台游戏",
@@ -4187,6 +4710,7 @@ const config = {
       players: "2",
     },
     585: {
+      sortOrder: 1524,
       name: "Arabian Dream Sharezerd （J）",
       url: "/roms/平台游戏/Arabian Dream Sharezerd (J).nes",
       category: "平台游戏",
@@ -4195,6 +4719,7 @@ const config = {
       players: "2",
     },
     586: {
+      sortOrder: 1525,
       name: "Arch Rivals （U）",
       url: "/roms/平台游戏/Arch Rivals (U).nes",
       category: "平台游戏",
@@ -4203,6 +4728,7 @@ const config = {
       players: "2",
     },
     587: {
+      sortOrder: 1526,
       name: "Argos No Senshi （J）",
       url: "/roms/平台游戏/Argos No Senshi (J).nes",
       category: "平台游戏",
@@ -4211,6 +4737,7 @@ const config = {
       players: "2",
     },
     588: {
+      sortOrder: 1527,
       name: "Argus （J）",
       url: "/roms/平台游戏/Argus (J).nes",
       category: "平台游戏",
@@ -4219,6 +4746,7 @@ const config = {
       players: "2",
     },
     589: {
+      sortOrder: 1528,
       name: "Arkanoid （J）",
       url: "/roms/平台游戏/Arkanoid (J).nes",
       category: "平台游戏",
@@ -4227,6 +4755,7 @@ const config = {
       players: "2",
     },
     590: {
+      sortOrder: 1529,
       name: "Arkanoid 2 （J）",
       url: "/roms/平台游戏/Arkanoid 2 (J).nes",
       category: "平台游戏",
@@ -4235,6 +4764,7 @@ const config = {
       players: "2",
     },
     591: {
+      sortOrder: 1530,
       name: "Armed Dragon Fantasy Villgust （J）",
       url: "/roms/平台游戏/Armed Dragon Fantasy Villgust (J).nes",
       category: "平台游戏",
@@ -4243,6 +4773,7 @@ const config = {
       players: "2",
     },
     592: {
+      sortOrder: 1531,
       name: "Arumajiro （J）",
       url: "/roms/平台游戏/Arumajiro (J).nes",
       category: "平台游戏",
@@ -4251,6 +4782,7 @@ const config = {
       players: "2",
     },
     593: {
+      sortOrder: 1532,
       name: "ashura",
       url: "/roms/平台游戏/ashura.nes",
       category: "平台游戏",
@@ -4259,6 +4791,7 @@ const config = {
       players: "2",
     },
     594: {
+      sortOrder: 1533,
       name: "Asmik Kun Land （J）",
       url: "/roms/平台游戏/Asmik Kun Land (J).nes",
       category: "平台游戏",
@@ -4267,6 +4800,7 @@ const config = {
       players: "2",
     },
     595: {
+      sortOrder: 1534,
       name: "Astro Fang - Super Machine （J）",
       url: "/roms/平台游戏/Astro Fang - Super Machine (J).nes",
       category: "平台游戏",
@@ -4275,6 +4809,7 @@ const config = {
       players: "2",
     },
     596: {
+      sortOrder: 1535,
       name: "Astro Robo Sasa （J）",
       url: "/roms/平台游戏/Astro Robo Sasa (J).nes",
       category: "平台游戏",
@@ -4283,6 +4818,7 @@ const config = {
       players: "2",
     },
     598: {
+      sortOrder: 1536,
       name: "Athena （J）",
       url: "/roms/平台游戏/Athena (J).nes",
       category: "平台游戏",
@@ -4291,6 +4827,7 @@ const config = {
       players: "2",
     },
     599: {
+      sortOrder: 1537,
       name: "Atlantis No Nazo （J）",
       url: "/roms/平台游戏/Atlantis No Nazo (J).nes",
       category: "平台游戏",
@@ -4299,6 +4836,7 @@ const config = {
       players: "2",
     },
     600: {
+      sortOrder: 1538,
       name: "Attack Animal Gakuen （J）",
       url: "/roms/平台游戏/Attack Animal Gakuen (J).nes",
       category: "平台游戏",
@@ -4307,6 +4845,7 @@ const config = {
       players: "2",
     },
     602: {
+      sortOrder: 1539,
       name: "aussie_rules_footy（pal）",
       url: "/roms/平台游戏/aussie_rules_footy(pal).nes",
       category: "平台游戏",
@@ -4315,6 +4854,7 @@ const config = {
       players: "2",
     },
     603: {
+      sortOrder: 1540,
       name: "AV （Card Game） （Unl）",
       url: "/roms/平台游戏/AV (Card Game) (Unl).nes",
       category: "平台游戏",
@@ -4323,6 +4863,7 @@ const config = {
       players: "2",
     },
     604: {
+      sortOrder: 1541,
       name: "AV Soccer（Unl）",
       url: "/roms/平台游戏/AV Soccer(Unl).nes",
       category: "平台游戏",
@@ -4331,6 +4872,7 @@ const config = {
       players: "2",
     },
     605: {
+      sortOrder: 1542,
       name: "Babel No Tou （J）",
       url: "/roms/平台游戏/Babel No Tou (J).nes",
       category: "平台游戏",
@@ -4339,6 +4881,7 @@ const config = {
       players: "2",
     },
     606: {
+      sortOrder: 1543,
       name: "Back to the Future （U）",
       url: "/roms/平台游戏/Back to the Future (U).nes",
       category: "平台游戏",
@@ -4347,6 +4890,7 @@ const config = {
       players: "2",
     },
     607: {
+      sortOrder: 1544,
       name: "Back to the Future 2 & 3 （U）",
       url: "/roms/平台游戏/Back to the Future 2 & 3 (U).nes",
       category: "平台游戏",
@@ -4355,6 +4899,7 @@ const config = {
       players: "2",
     },
     610: {
+      sortOrder: 1545,
       name: "Baken Hisshougaku Gate In （J）",
       url: "/roms/平台游戏/Baken Hisshougaku Gate In (J).nes",
       category: "平台游戏",
@@ -4363,6 +4908,7 @@ const config = {
       players: "2",
     },
     611: {
+      sortOrder: 1546,
       name: "Bakushou! Ai No Gekijou （J）",
       url: "/roms/平台游戏/Bakushou! Ai No Gekijou (J).nes",
       category: "平台游戏",
@@ -4371,6 +4917,7 @@ const config = {
       players: "2",
     },
     612: {
+      sortOrder: 1547,
       name: "Bakushou! Star Monomane Shitennou （J）",
       url: "/roms/平台游戏/Bakushou! Star Monomane Shitennou (J).nes",
       category: "平台游戏",
@@ -4379,6 +4926,7 @@ const config = {
       players: "2",
     },
     613: {
+      sortOrder: 1548,
       name: "Bakushou!! Jinsei Gekijou （J）",
       url: "/roms/平台游戏/Bakushou!! Jinsei Gekijou (J).nes",
       category: "平台游戏",
@@ -4387,6 +4935,7 @@ const config = {
       players: "2",
     },
     614: {
+      sortOrder: 1549,
       name: "Bakushou!! Jinsei Gekijou 2 （J）",
       url: "/roms/平台游戏/Bakushou!! Jinsei Gekijou 2 (J).nes",
       category: "平台游戏",
@@ -4395,6 +4944,7 @@ const config = {
       players: "2",
     },
     615: {
+      sortOrder: 1550,
       name: "Bakushou!! Jinsei Gekijou 3 （J）",
       url: "/roms/平台游戏/Bakushou!! Jinsei Gekijou 3 (J).nes",
       category: "平台游戏",
@@ -4403,6 +4953,7 @@ const config = {
       players: "2",
     },
     616: {
+      sortOrder: 1551,
       name: "Ballblazer （J）",
       url: "/roms/平台游戏/Ballblazer (J).nes",
       category: "平台游戏",
@@ -4411,6 +4962,7 @@ const config = {
       players: "2",
     },
     617: {
+      sortOrder: 1552,
       name: "Balloon Fight （JU）",
       url: "/roms/平台游戏/Balloon Fight (JU).nes",
       category: "平台游戏",
@@ -4419,6 +4971,7 @@ const config = {
       players: "2",
     },
     618: {
+      sortOrder: 1553,
       name: "Baltron （J）",
       url: "/roms/平台游戏/Baltron (J).nes",
       category: "平台游戏",
@@ -4427,6 +4980,7 @@ const config = {
       players: "2",
     },
     619: {
+      sortOrder: 1554,
       name: "Banana （J）",
       url: "/roms/平台游戏/Banana (J).nes",
       category: "平台游戏",
@@ -4435,6 +4989,7 @@ const config = {
       players: "2",
     },
     620: {
+      sortOrder: 1555,
       name: "Bananan Ouji No Daibouken （J）",
       url: "/roms/平台游戏/Bananan Ouji No Daibouken (J).nes",
       category: "平台游戏",
@@ -4443,6 +4998,7 @@ const config = {
       players: "2",
     },
     621: {
+      sortOrder: 1556,
       name: "Bao Qing Tian （C）",
       url: "/roms/平台游戏/Bao Qing Tian (C).nes",
       category: "平台游戏",
@@ -4451,6 +5007,7 @@ const config = {
       players: "2",
     },
     622: {
+      sortOrder: 1557,
       name: "Bar Games （J）",
       url: "/roms/平台游戏/Bar Games (J).nes",
       category: "平台游戏",
@@ -4459,6 +5016,7 @@ const config = {
       players: "2",
     },
     624: {
+      sortOrder: 1558,
       name: "Barcode World （J）",
       url: "/roms/平台游戏/Barcode World (J).nes",
       category: "平台游戏",
@@ -4467,6 +5025,7 @@ const config = {
       players: "2",
     },
     627: {
+      sortOrder: 1559,
       name: "baseair",
       url: "/roms/平台游戏/baseair.nes",
       category: "平台游戏",
@@ -4475,6 +5034,7 @@ const config = {
       players: "2",
     },
     628: {
+      sortOrder: 1560,
       name: "Baseball （J）",
       url: "/roms/平台游戏/Baseball (J).nes",
       category: "平台游戏",
@@ -4483,6 +5043,7 @@ const config = {
       players: "2",
     },
     629: {
+      sortOrder: 1561,
       name: "Baseball Fighter （J）",
       url: "/roms/平台游戏/Baseball Fighter (J).nes",
       category: "平台游戏",
@@ -4491,6 +5052,7 @@ const config = {
       players: "2",
     },
     630: {
+      sortOrder: 1562,
       name: "Baseball Stars （J）",
       url: "/roms/平台游戏/Baseball Stars (J).nes",
       category: "平台游戏",
@@ -4499,6 +5061,7 @@ const config = {
       players: "2",
     },
     631: {
+      sortOrder: 1563,
       name: "Baseball Stars 2 （U）",
       url: "/roms/平台游戏/Baseball Stars 2 (U).nes",
       category: "平台游戏",
@@ -4507,6 +5070,7 @@ const config = {
       players: "2",
     },
     632: {
+      sortOrder: 1564,
       name: "baseball",
       url: "/roms/平台游戏/baseball.nes",
       category: "平台游戏",
@@ -4515,6 +5079,7 @@ const config = {
       players: "2",
     },
     633: {
+      sortOrder: 1565,
       name: "Bases Loaded 3 （U）",
       url: "/roms/平台游戏/Bases Loaded 3 (U).nes",
       category: "平台游戏",
@@ -4523,6 +5088,7 @@ const config = {
       players: "2",
     },
     634: {
+      sortOrder: 1566,
       name: "Bat & Tery （J）",
       url: "/roms/平台游戏/Bat & Tery (J).nes",
       category: "平台游戏",
@@ -4531,6 +5097,7 @@ const config = {
       players: "2",
     },
     635: {
+      sortOrder: 1567,
       name: "Batman （J）",
       url: "/roms/平台游戏/Batman (J).nes",
       category: "平台游戏",
@@ -4539,6 +5106,7 @@ const config = {
       players: "2",
     },
     637: {
+      sortOrder: 1568,
       name: "Battle Fleet （J）",
       url: "/roms/平台游戏/Battle Fleet (J).nes",
       category: "平台游戏",
@@ -4547,6 +5115,7 @@ const config = {
       players: "2",
     },
     638: {
+      sortOrder: 1569,
       name: "Battle Formula （J）",
       url: "/roms/平台游戏/Battle Formula (J).nes",
       category: "平台游戏",
@@ -4555,6 +5124,7 @@ const config = {
       players: "2",
     },
     639: {
+      sortOrder: 1570,
       name: "Battle Stadium - Senbatsu Pro Yakyuu （J）",
       url: "/roms/平台游戏/Battle Stadium - Senbatsu Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -4563,6 +5133,7 @@ const config = {
       players: "2",
     },
     640: {
+      sortOrder: 1571,
       name: "Battle Storm （J）",
       url: "/roms/平台游戏/Battle Storm (J).nes",
       category: "平台游戏",
@@ -4571,6 +5142,7 @@ const config = {
       players: "2",
     },
     641: {
+      sortOrder: 1572,
       name: "Battle Tank （U）",
       url: "/roms/平台游戏/Battle Tank (U).nes",
       category: "平台游戏",
@@ -4579,6 +5151,7 @@ const config = {
       players: "2",
     },
     642: {
+      sortOrder: 1573,
       name: "Battleship （U）",
       url: "/roms/平台游戏/Battleship (U).nes",
       category: "平台游戏",
@@ -4587,6 +5160,7 @@ const config = {
       players: "2",
     },
     643: {
+      sortOrder: 1574,
       name: "Be-Bop-Highschool - Koukousei Gokuraku Densetsu （J）",
       url: "/roms/平台游戏/Be-Bop-Highschool - Koukousei Gokuraku Densetsu (J).nes",
       category: "平台游戏",
@@ -4595,6 +5169,7 @@ const config = {
       players: "2",
     },
     644: {
+      sortOrder: 1575,
       name: "BeautyandtheBeast",
       url: "/roms/平台游戏/BeautyandtheBeast.nes",
       category: "平台游戏",
@@ -4603,6 +5178,7 @@ const config = {
       players: "2",
     },
     645: {
+      sortOrder: 1576,
       name: "Bee 52 （U）",
       url: "/roms/平台游戏/Bee 52 (U).nes",
       category: "平台游戏",
@@ -4611,6 +5187,7 @@ const config = {
       players: "2",
     },
     646: {
+      sortOrder: 1577,
       name: "Best Play - Pro Yakyuu '90 （J）",
       url: "/roms/平台游戏/Best Play - Pro Yakyuu '90 (J).nes",
       category: "平台游戏",
@@ -4619,6 +5196,7 @@ const config = {
       players: "2",
     },
     647: {
+      sortOrder: 1578,
       name: "Best Play - Pro Yakyuu （J）",
       url: "/roms/平台游戏/Best Play - Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -4627,6 +5205,7 @@ const config = {
       players: "2",
     },
     648: {
+      sortOrder: 1579,
       name: "Best Play - Pro Yakyuu 2 （J）",
       url: "/roms/平台游戏/Best Play - Pro Yakyuu 2 (J).nes",
       category: "平台游戏",
@@ -4635,6 +5214,7 @@ const config = {
       players: "2",
     },
     650: {
+      sortOrder: 1580,
       name: "Bible Adventures （Ver 1_3） （U）",
       url: "/roms/平台游戏/Bible Adventures (Ver 1_3) (U).nes",
       category: "平台游戏",
@@ -4643,6 +5223,7 @@ const config = {
       players: "2",
     },
     651: {
+      sortOrder: 1581,
       name: "Big Bird's Hide And Speak （U）",
       url: "/roms/平台游戏/Big Bird's Hide And Speak (U).nes",
       category: "平台游戏",
@@ -4651,6 +5232,7 @@ const config = {
       players: "2",
     },
     652: {
+      sortOrder: 1582,
       name: "Big Nose Freaks Out （U）",
       url: "/roms/平台游戏/Big Nose Freaks Out (U).nes",
       category: "平台游戏",
@@ -4659,6 +5241,7 @@ const config = {
       players: "2",
     },
     653: {
+      sortOrder: 1583,
       name: "Big Nose the Caveman （U）",
       url: "/roms/平台游戏/Big Nose the Caveman (U).nes",
       category: "平台游戏",
@@ -4667,6 +5250,7 @@ const config = {
       players: "2",
     },
     654: {
+      sortOrder: 1584,
       name: "big",
       url: "/roms/平台游戏/big.nes",
       category: "平台游戏",
@@ -4675,6 +5259,7 @@ const config = {
       players: "2",
     },
     656: {
+      sortOrder: 1585,
       name: "bigracing",
       url: "/roms/平台游戏/bigracing.nes",
       category: "平台游戏",
@@ -4683,6 +5268,7 @@ const config = {
       players: "2",
     },
     657: {
+      sortOrder: 1586,
       name: "Binary Land （J）",
       url: "/roms/平台游戏/Binary Land (J).nes",
       category: "平台游戏",
@@ -4691,6 +5277,7 @@ const config = {
       players: "2",
     },
     658: {
+      sortOrder: 1587,
       name: "Bingo 75 （Sachen） （Unl）",
       url: "/roms/平台游戏/Bingo 75 (Sachen) (Unl).nes",
       category: "平台游戏",
@@ -4699,6 +5286,7 @@ const config = {
       players: "2",
     },
     659: {
+      sortOrder: 1588,
       name: "Bio Miracle Bokutte Upa （J）",
       url: "/roms/平台游戏/Bio Miracle Bokutte Upa (J).nes",
       category: "平台游戏",
@@ -4707,6 +5295,7 @@ const config = {
       players: "2",
     },
     661: {
+      sortOrder: 1589,
       name: "Bird Week （J）",
       url: "/roms/平台游戏/Bird Week (J).nes",
       category: "平台游戏",
@@ -4715,6 +5304,7 @@ const config = {
       players: "2",
     },
     662: {
+      sortOrder: 1590,
       name: "Black Bass 2, The （J）",
       url: "/roms/平台游戏/Black Bass 2, The (J).nes",
       category: "平台游戏",
@@ -4723,6 +5313,7 @@ const config = {
       players: "2",
     },
     663: {
+      sortOrder: 1591,
       name: "Black Bass, The （J）",
       url: "/roms/平台游戏/Black Bass, The (J).nes",
       category: "平台游戏",
@@ -4731,6 +5322,7 @@ const config = {
       players: "2",
     },
     664: {
+      sortOrder: 1592,
       name: "Blackjack （U）",
       url: "/roms/平台游戏/Blackjack (U).nes",
       category: "平台游戏",
@@ -4739,6 +5331,7 @@ const config = {
       players: "2",
     },
     667: {
+      sortOrder: 1593,
       name: "Blodia Land （J）",
       url: "/roms/平台游戏/Blodia Land (J).nes",
       category: "平台游戏",
@@ -4747,6 +5340,7 @@ const config = {
       players: "2",
     },
     668: {
+      sortOrder: 1594,
       name: "Bloody Warriors - Shan Goo No Gyakushuu （J）",
       url: "/roms/平台游戏/Bloody Warriors - Shan Goo No Gyakushuu (J).nes",
       category: "平台游戏",
@@ -4755,6 +5349,7 @@ const config = {
       players: "2",
     },
     670: {
+      sortOrder: 1595,
       name: "Blue Marlin, The （J）",
       url: "/roms/平台游戏/Blue Marlin, The (J).nes",
       category: "平台游戏",
@@ -4763,6 +5358,7 @@ const config = {
       players: "2",
     },
     671: {
+      sortOrder: 1596,
       name: "Blues Brothers, The （U）",
       url: "/roms/平台游戏/Blues Brothers, The (U).nes",
       category: "平台游戏",
@@ -4771,6 +5367,7 @@ const config = {
       players: "2",
     },
     673: {
+      sortOrder: 1597,
       name: "Bokosuka Wars （J）",
       url: "/roms/平台游戏/Bokosuka Wars (J).nes",
       category: "平台游戏",
@@ -4779,6 +5376,7 @@ const config = {
       players: "2",
     },
     674: {
+      sortOrder: 1598,
       name: "Bomber King （J）",
       url: "/roms/平台游戏/Bomber King (J).nes",
       category: "平台游戏",
@@ -4787,6 +5385,7 @@ const config = {
       players: "2",
     },
     675: {
+      sortOrder: 1599,
       name: "Booby Kids （J）",
       url: "/roms/平台游戏/Booby Kids (J).nes",
       category: "平台游戏",
@@ -4795,6 +5394,7 @@ const config = {
       players: "2",
     },
     676: {
+      sortOrder: 1600,
       name: "Boogerman",
       url: "/roms/平台游戏/Boogerman.nes",
       category: "平台游戏",
@@ -4803,6 +5403,7 @@ const config = {
       players: "2",
     },
     677: {
+      sortOrder: 1601,
       name: "Boulder Dash （J）",
       url: "/roms/平台游戏/Boulder Dash (J).nes",
       category: "平台游戏",
@@ -4811,6 +5412,7 @@ const config = {
       players: "2",
     },
     678: {
+      sortOrder: 1602,
       name: "Bram Stoker's Dracula （U）",
       url: "/roms/平台游戏/Bram Stoker's Dracula (U).nes",
       category: "平台游戏",
@@ -4819,6 +5421,7 @@ const config = {
       players: "2",
     },
     679: {
+      sortOrder: 1603,
       name: "Break Time （U）",
       url: "/roms/平台游戏/Break Time (U).nes",
       category: "平台游戏",
@@ -4827,6 +5430,7 @@ const config = {
       players: "2",
     },
     681: {
+      sortOrder: 1604,
       name: "Brush Roller （UNL）",
       url: "/roms/平台游戏/Brush Roller (UNL).nes",
       category: "平台游戏",
@@ -4835,6 +5439,7 @@ const config = {
       players: "2",
     },
     683: {
+      sortOrder: 1605,
       name: "Bucky O'Hare （J）",
       url: "/roms/平台游戏/Bucky O'Hare (J).nes",
       category: "平台游戏",
@@ -4843,6 +5448,7 @@ const config = {
       players: "2",
     },
     684: {
+      sortOrder: 1606,
       name: "Buggy Popper （J）",
       url: "/roms/平台游戏/Buggy Popper (J).nes",
       category: "平台游戏",
@@ -4851,6 +5457,7 @@ const config = {
       players: "2",
     },
     688: {
+      sortOrder: 1607,
       name: "Burger Time （J）",
       url: "/roms/平台游戏/Burger Time (J).nes",
       category: "平台游戏",
@@ -4859,6 +5466,7 @@ const config = {
       players: "2",
     },
     689: {
+      sortOrder: 1608,
       name: "Cadillac （J）",
       url: "/roms/平台游戏/Cadillac (J).nes",
       category: "平台游戏",
@@ -4867,6 +5475,7 @@ const config = {
       players: "2",
     },
     691: {
+      sortOrder: 1609,
       name: "Capcom Barcelona '92 （J）",
       url: "/roms/平台游戏/Capcom Barcelona '92 (J).nes",
       category: "平台游戏",
@@ -4875,6 +5484,7 @@ const config = {
       players: "2",
     },
     692: {
+      sortOrder: 1610,
       name: "Captain Saver （J）",
       url: "/roms/平台游戏/Captain Saver (J).nes",
       category: "平台游戏",
@@ -4883,6 +5493,7 @@ const config = {
       players: "2",
     },
     693: {
+      sortOrder: 1611,
       name: "Captain Silver （J）",
       url: "/roms/平台游戏/Captain Silver (J).nes",
       category: "平台游戏",
@@ -4891,6 +5502,7 @@ const config = {
       players: "2",
     },
     696: {
+      sortOrder: 1612,
       name: "Casino Derby （J）",
       url: "/roms/平台游戏/Casino Derby (J).nes",
       category: "平台游戏",
@@ -4899,6 +5511,7 @@ const config = {
       players: "2",
     },
     697: {
+      sortOrder: 1613,
       name: "Casino Kid 2 （U）",
       url: "/roms/平台游戏/Casino Kid 2 (U).nes",
       category: "平台游戏",
@@ -4907,6 +5520,7 @@ const config = {
       players: "2",
     },
     701: {
+      sortOrder: 1614,
       name: "Castle Quest （J）",
       url: "/roms/平台游戏/Castle Quest (J).nes",
       category: "平台游戏",
@@ -4915,6 +5529,7 @@ const config = {
       players: "2",
     },
     702: {
+      sortOrder: 1615,
       name: "Castlequest （U）",
       url: "/roms/平台游戏/Castlequest (U).nes",
       category: "平台游戏",
@@ -4923,6 +5538,7 @@ const config = {
       players: "2",
     },
     703: {
+      sortOrder: 1616,
       name: "Cattou Ninden Teyandee （J）",
       url: "/roms/平台游戏/Cattou Ninden Teyandee (J).nes",
       category: "平台游戏",
@@ -4931,6 +5547,7 @@ const config = {
       players: "2",
     },
     705: {
+      sortOrder: 1617,
       name: "Cecathlon （C）",
       url: "/roms/平台游戏/Cecathlon (C).nes",
       category: "平台游戏",
@@ -4939,6 +5556,7 @@ const config = {
       players: "2",
     },
     706: {
+      sortOrder: 1618,
       name: "Challenge of the Dragon （U）",
       url: "/roms/平台游戏/Challenge of the Dragon (U).nes",
       category: "平台游戏",
@@ -4947,6 +5565,7 @@ const config = {
       players: "2",
     },
     707: {
+      sortOrder: 1619,
       name: "Challenger （J）",
       url: "/roms/平台游戏/Challenger (J).nes",
       category: "平台游戏",
@@ -4955,6 +5574,7 @@ const config = {
       players: "2",
     },
     708: {
+      sortOrder: 1620,
       name: "Championship Bowling （J）",
       url: "/roms/平台游戏/Championship Bowling (J).nes",
       category: "平台游戏",
@@ -4963,6 +5583,7 @@ const config = {
       players: "2",
     },
     709: {
+      sortOrder: 1621,
       name: "Championship Pool （U）",
       url: "/roms/平台游戏/Championship Pool (U).nes",
       category: "平台游戏",
@@ -4971,6 +5592,7 @@ const config = {
       players: "2",
     },
     711: {
+      sortOrder: 1622,
       name: "Chessmaster, The （U）",
       url: "/roms/平台游戏/Chessmaster, The (U).nes",
       category: "平台游戏",
@@ -4979,6 +5601,7 @@ const config = {
       players: "2",
     },
     712: {
+      sortOrder: 1623,
       name: "Chester Field （J）",
       url: "/roms/平台游戏/Chester Field (J).nes",
       category: "平台游戏",
@@ -4987,6 +5610,7 @@ const config = {
       players: "2",
     },
     713: {
+      sortOrder: 1624,
       name: "Chibi Maruko Chan - Uki Uki Shopping （J）",
       url: "/roms/平台游戏/Chibi Maruko Chan - Uki Uki Shopping (J).nes",
       category: "平台游戏",
@@ -4995,6 +5619,7 @@ const config = {
       players: "2",
     },
     714: {
+      sortOrder: 1625,
       name: "Choplifter （J）",
       url: "/roms/平台游戏/Choplifter (J).nes",
       category: "平台游戏",
@@ -5003,6 +5628,7 @@ const config = {
       players: "2",
     },
     715: {
+      sortOrder: 1626,
       name: "Choujin - Ultra Baseball （J）",
       url: "/roms/体育游戏/Choujin - Ultra Baseball (J).nes",
       category: "体育游戏",
@@ -5011,6 +5637,7 @@ const config = {
       players: "2",
     },
     716: {
+      sortOrder: 1627,
       name: "Choujin Ookami Senki - Warwolf （J）",
       url: "/roms/平台游戏/Choujin Ookami Senki - Warwolf (J).nes",
       category: "平台游戏",
@@ -5019,6 +5646,7 @@ const config = {
       players: "2",
     },
     717: {
+      sortOrder: 1628,
       name: "Choujin Sentai - Jetman （J）",
       url: "/roms/平台游戏/Choujin Sentai - Jetman (J).nes",
       category: "平台游戏",
@@ -5027,6 +5655,7 @@ const config = {
       players: "2",
     },
     718: {
+      sortOrder: 1629,
       name: "Chouwakusei Senki - Metafight （J）",
       url: "/roms/平台游戏/Chouwakusei Senki - Metafight (J).nes",
       category: "平台游戏",
@@ -5035,6 +5664,7 @@ const config = {
       players: "2",
     },
     720: {
+      sortOrder: 1630,
       name: "Chuugoku Senseijutsu （J）",
       url: "/roms/平台游戏/Chuugoku Senseijutsu (J).nes",
       category: "平台游戏",
@@ -5043,6 +5673,7 @@ const config = {
       players: "2",
     },
     721: {
+      sortOrder: 1631,
       name: "Chuuka Taisen （J）",
       url: "/roms/平台游戏/Chuuka Taisen (J).nes",
       category: "平台游戏",
@@ -5051,6 +5682,7 @@ const config = {
       players: "2",
     },
     722: {
+      sortOrder: 1632,
       name: "Circus Charlie （J）",
       url: "/roms/平台游戏/Circus Charlie (J).nes",
       category: "平台游戏",
@@ -5059,6 +5691,7 @@ const config = {
       players: "2",
     },
     725: {
+      sortOrder: 1633,
       name: "Cobra Command （J）",
       url: "/roms/平台游戏/Cobra Command (J).nes",
       category: "平台游戏",
@@ -5067,6 +5700,7 @@ const config = {
       players: "2",
     },
     727: {
+      sortOrder: 1634,
       name: "Cocoron （J）",
       url: "/roms/平台游戏/Cocoron (J).nes",
       category: "平台游戏",
@@ -5075,6 +5709,7 @@ const config = {
       players: "2",
     },
     728: {
+      sortOrder: 1635,
       name: "Color A Dinosaur （U）",
       url: "/roms/平台游戏/Color A Dinosaur (U).nes",
       category: "平台游戏",
@@ -5083,6 +5718,7 @@ const config = {
       players: "2",
     },
     729: {
+      sortOrder: 1636,
       name: "Colour 2001 Streetfighter II （Pirate）",
       url: "/roms/平台游戏/Colour 2001 Streetfighter II (Pirate).nes",
       category: "平台游戏",
@@ -5091,6 +5727,7 @@ const config = {
       players: "2",
     },
     730: {
+      sortOrder: 1637,
       name: "Columbus - Ougon No Yoake （J）",
       url: "/roms/平台游戏/Columbus - Ougon No Yoake (J).nes",
       category: "平台游戏",
@@ -5099,6 +5736,7 @@ const config = {
       players: "2",
     },
     731: {
+      sortOrder: 1638,
       name: "Commando （U）",
       url: "/roms/平台游戏/Commando (U).nes",
       category: "平台游戏",
@@ -5107,6 +5745,7 @@ const config = {
       players: "2",
     },
     732: {
+      sortOrder: 1639,
       name: "Conflict （J）",
       url: "/roms/平台游戏/Conflict (J).nes",
       category: "平台游戏",
@@ -5115,6 +5754,7 @@ const config = {
       players: "2",
     },
     733: {
+      sortOrder: 1640,
       name: "Controller Test",
       url: "/roms/平台游戏/Controller Test.nes",
       category: "平台游戏",
@@ -5123,6 +5763,7 @@ const config = {
       players: "2",
     },
     734: {
+      sortOrder: 1641,
       name: "Cosmic Wars （J）",
       url: "/roms/平台游戏/Cosmic Wars (J).nes",
       category: "平台游戏",
@@ -5131,6 +5772,7 @@ const config = {
       players: "2",
     },
     735: {
+      sortOrder: 1642,
       name: "Cosmo Genesis （J）",
       url: "/roms/平台游戏/Cosmo Genesis (J).nes",
       category: "平台游戏",
@@ -5139,6 +5781,7 @@ const config = {
       players: "2",
     },
     736: {
+      sortOrder: 1643,
       name: "Cosmo Police - Galivan （J）",
       url: "/roms/平台游戏/Cosmo Police - Galivan (J).nes",
       category: "平台游戏",
@@ -5147,6 +5790,7 @@ const config = {
       players: "2",
     },
     737: {
+      sortOrder: 1644,
       name: "Crayon Shin Chan （J）",
       url: "/roms/平台游戏/Crayon Shin Chan (J).nes",
       category: "平台游戏",
@@ -5155,6 +5799,7 @@ const config = {
       players: "2",
     },
     738: {
+      sortOrder: 1645,
       name: "Crazy Climber （J）",
       url: "/roms/平台游戏/Crazy Climber (J).nes",
       category: "平台游戏",
@@ -5163,6 +5808,7 @@ const config = {
       players: "2",
     },
     739: {
+      sortOrder: 1646,
       name: "Crisis Force （J） [T+Chi_huanxiang]",
       url: "/roms/平台游戏/Crisis Force (J) [T+Chi_huanxiang].nes",
       category: "平台游戏",
@@ -5171,6 +5817,7 @@ const config = {
       players: "2",
     },
     740: {
+      sortOrder: 1647,
       name: "Crisis Force （J）",
       url: "/roms/平台游戏/Crisis Force (J).nes",
       category: "平台游戏",
@@ -5179,6 +5826,7 @@ const config = {
       players: "2",
     },
     745: {
+      sortOrder: 1648,
       name: "Cycle Race - Road Man （J）",
       url: "/roms/平台游戏/Cycle Race - Road Man (J).nes",
       category: "平台游戏",
@@ -5187,6 +5835,7 @@ const config = {
       players: "2",
     },
     746: {
+      sortOrder: 1649,
       name: "d4cjqrdz",
       url: "/roms/平台游戏/d4cjqrdz.nes",
       category: "平台游戏",
@@ -5195,6 +5844,7 @@ const config = {
       players: "2",
     },
     747: {
+      sortOrder: 1650,
       name: "Dai 2 Ji - Super Robot Taisen （J）",
       url: "/roms/平台游戏/Dai 2 Ji - Super Robot Taisen (J).nes",
       category: "平台游戏",
@@ -5203,6 +5853,7 @@ const config = {
       players: "2",
     },
     748: {
+      sortOrder: 1651,
       name: "Daikaijuu - Deburas （J）",
       url: "/roms/平台游戏/Daikaijuu - Deburas (J).nes",
       category: "平台游戏",
@@ -5211,6 +5862,7 @@ const config = {
       players: "2",
     },
     749: {
+      sortOrder: 1652,
       name: "Daiku No Gen San （J）",
       url: "/roms/平台游戏/Daiku No Gen San (J).nes",
       category: "平台游戏",
@@ -5219,6 +5871,7 @@ const config = {
       players: "2",
     },
     750: {
+      sortOrder: 1653,
       name: "Daiku No Gen San 2 - Akage No Dan No Gyakushuu （J）",
       url: "/roms/平台游戏/Daiku No Gen San 2 - Akage No Dan No Gyakushuu (J).nes",
       category: "平台游戏",
@@ -5227,6 +5880,7 @@ const config = {
       players: "2",
     },
     751: {
+      sortOrder: 1654,
       name: "Daimeiro - Meikyuu No Tatsujin （J）",
       url: "/roms/平台游戏/Daimeiro - Meikyuu No Tatsujin (J).nes",
       category: "平台游戏",
@@ -5235,6 +5889,7 @@ const config = {
       players: "2",
     },
     752: {
+      sortOrder: 1655,
       name: "Daisenryaku （J）",
       url: "/roms/平台游戏/Daisenryaku (J).nes",
       category: "平台游戏",
@@ -5243,6 +5898,7 @@ const config = {
       players: "2",
     },
     753: {
+      sortOrder: 1656,
       name: "Daiva - Imperial of Nirsartia （J）",
       url: "/roms/平台游戏/Daiva - Imperial of Nirsartia (J).nes",
       category: "平台游戏",
@@ -5251,6 +5907,7 @@ const config = {
       players: "2",
     },
     754: {
+      sortOrder: 1657,
       name: "Danny Sullivan's Indy Heat （U）",
       url: "/roms/平台游戏/Danny Sullivan's Indy Heat (U).nes",
       category: "平台游戏",
@@ -5259,6 +5916,7 @@ const config = {
       players: "2",
     },
     755: {
+      sortOrder: 1658,
       name: "Dark Lord （J）",
       url: "/roms/平台游戏/Dark Lord (J).nes",
       category: "平台游戏",
@@ -5267,6 +5925,7 @@ const config = {
       players: "2",
     },
     757: {
+      sortOrder: 1659,
       name: "Dash Yarou （J）",
       url: "/roms/平台游戏/Dash Yarou (J).nes",
       category: "平台游戏",
@@ -5275,6 +5934,7 @@ const config = {
       players: "2",
     },
     758: {
+      sortOrder: 1660,
       name: "Datach Battle Rush （J）",
       url: "/roms/平台游戏/Datach Battle Rush (J).nes",
       category: "平台游戏",
@@ -5283,6 +5943,7 @@ const config = {
       players: "2",
     },
     759: {
+      sortOrder: 1661,
       name: "Datach Crayon Shin Chan （J）",
       url: "/roms/平台游戏/Datach Crayon Shin Chan (J).nes",
       category: "平台游戏",
@@ -5291,6 +5952,7 @@ const config = {
       players: "2",
     },
     760: {
+      sortOrder: 1662,
       name: "Datach Dragon Ball Z - Gekitou Tenkaichi Budou Kai （J）",
       url: "/roms/平台游戏/Datach Dragon Ball Z - Gekitou Tenkaichi Budou Kai (J).nes",
       category: "平台游戏",
@@ -5299,6 +5961,7 @@ const config = {
       players: "2",
     },
     761: {
+      sortOrder: 1663,
       name: "Datach J League - Super Top Players （J）",
       url: "/roms/平台游戏/Datach J League - Super Top Players (J).nes",
       category: "平台游戏",
@@ -5307,6 +5970,7 @@ const config = {
       players: "2",
     },
     762: {
+      sortOrder: 1664,
       name: "Datach Ultraman Kurabu （J）",
       url: "/roms/平台游戏/Datach Ultraman Kurabu (J).nes",
       category: "平台游戏",
@@ -5315,6 +5979,7 @@ const config = {
       players: "2",
     },
     763: {
+      sortOrder: 1665,
       name: "Days of Thunder （U）",
       url: "/roms/平台游戏/Days of Thunder (U).nes",
       category: "平台游戏",
@@ -5323,6 +5988,7 @@ const config = {
       players: "2",
     },
     764: {
+      sortOrder: 1666,
       name: "Db",
       url: "/roms/平台游戏/Db.nes",
       category: "平台游戏",
@@ -5331,6 +5997,7 @@ const config = {
       players: "2",
     },
     765: {
+      sortOrder: 1667,
       name: "DBZ3",
       url: "/roms/平台游戏/DBZ3.nes",
       category: "平台游戏",
@@ -5339,6 +6006,7 @@ const config = {
       players: "2",
     },
     766: {
+      sortOrder: 1668,
       name: "dbz5cn",
       url: "/roms/平台游戏/dbz5cn.nes",
       category: "平台游戏",
@@ -5347,6 +6015,7 @@ const config = {
       players: "2",
     },
     767: {
+      sortOrder: 1669,
       name: "地道战",
       url: "/roms/平台游戏/ddz.nes",
       category: "平台游戏",
@@ -5355,6 +6024,7 @@ const config = {
       players: "2",
     },
     768: {
+      sortOrder: 1670,
       name: "Deblock （J）",
       url: "/roms/平台游戏/Deblock (J).nes",
       category: "平台游戏",
@@ -5363,6 +6033,7 @@ const config = {
       players: "2",
     },
     769: {
+      sortOrder: 1671,
       name: "Deep Dungeon 3 - Yuushi E No Tabi （J）",
       url: "/roms/平台游戏/Deep Dungeon 3 - Yuushi E No Tabi (J).nes",
       category: "平台游戏",
@@ -5371,6 +6042,7 @@ const config = {
       players: "2",
     },
     770: {
+      sortOrder: 1672,
       name: "Deep Dungeon 4 - Kuro No Youjutsushi （J）",
       url: "/roms/平台游戏/Deep Dungeon 4 - Kuro No Youjutsushi (J).nes",
       category: "平台游戏",
@@ -5379,6 +6051,7 @@ const config = {
       players: "2",
     },
     771: {
+      sortOrder: 1673,
       name: "Deep Dungeon 4 - The Black Sorcerer （English v1_0）",
       url: "/roms/平台游戏/Deep Dungeon 4 - The Black Sorcerer (English v1_0).nes",
       category: "平台游戏",
@@ -5387,6 +6060,7 @@ const config = {
       players: "2",
     },
     772: {
+      sortOrder: 1674,
       name: "Defender of the Crown （U）",
       url: "/roms/平台游戏/Defender of the Crown (U).nes",
       category: "平台游戏",
@@ -5395,6 +6069,7 @@ const config = {
       players: "2",
     },
     774: {
+      sortOrder: 1675,
       name: "Dengeki - Big Bang! （J）",
       url: "/roms/平台游戏/Dengeki - Big Bang! (J).nes",
       category: "平台游戏",
@@ -5403,6 +6078,7 @@ const config = {
       players: "2",
     },
     775: {
+      sortOrder: 1676,
       name: "Densetsu No Kishi - Elrond （J）",
       url: "/roms/平台游戏/Densetsu No Kishi - Elrond (J).nes",
       category: "平台游戏",
@@ -5411,6 +6087,7 @@ const config = {
       players: "2",
     },
     776: {
+      sortOrder: 1677,
       name: "Desert Commander （U）",
       url: "/roms/平台游戏/Desert Commander (U).nes",
       category: "平台游戏",
@@ -5419,6 +6096,7 @@ const config = {
       players: "2",
     },
     777: {
+      sortOrder: 1678,
       name: "Dezaemon （J）",
       url: "/roms/平台游戏/Dezaemon (J).nes",
       category: "平台游戏",
@@ -5427,6 +6105,7 @@ const config = {
       players: "2",
     },
     779: {
+      sortOrder: 1679,
       name: "dicktracy",
       url: "/roms/平台游戏/dicktracy.nes",
       category: "平台游戏",
@@ -5435,6 +6114,7 @@ const config = {
       players: "2",
     },
     780: {
+      sortOrder: 1680,
       name: "Digital Devil Monogatari - Megami Tensei （J）",
       url: "/roms/平台游戏/Digital Devil Monogatari - Megami Tensei (J).nes",
       category: "平台游戏",
@@ -5443,6 +6123,7 @@ const config = {
       players: "2",
     },
     781: {
+      sortOrder: 1681,
       name: "Digital Devil Monogatari - Megami Tensei 2 （J）",
       url: "/roms/平台游戏/Digital Devil Monogatari - Megami Tensei 2 (J).nes",
       category: "平台游戏",
@@ -5451,6 +6132,7 @@ const config = {
       players: "2",
     },
     782: {
+      sortOrder: 1682,
       name: "Dirty Harry （U）",
       url: "/roms/平台游戏/Dirty Harry (U).nes",
       category: "平台游戏",
@@ -5459,6 +6141,7 @@ const config = {
       players: "2",
     },
     783: {
+      sortOrder: 1683,
       name: "Dizzy The Adventurer （Aladdin Cart） （U）",
       url: "/roms/平台游戏/Dizzy The Adventurer (Aladdin Cart) (U).nes",
       category: "平台游戏",
@@ -5467,6 +6150,7 @@ const config = {
       players: "2",
     },
     784: {
+      sortOrder: 1684,
       name: "Doctor PC - Xue Si Dian Nao （Asia）",
       url: "/roms/平台游戏/Doctor PC - Xue Si Dian Nao (Asia).nes",
       category: "平台游戏",
@@ -5475,6 +6159,7 @@ const config = {
       players: "2",
     },
     785: {
+      sortOrder: 1685,
       name: "Doki! Doki! Yuuenchi （J）",
       url: "/roms/平台游戏/Doki! Doki! Yuuenchi (J).nes",
       category: "平台游戏",
@@ -5483,6 +6168,7 @@ const config = {
       players: "2",
     },
     786: {
+      sortOrder: 1686,
       name: "Don Doko Don （J）",
       url: "/roms/平台游戏/Don Doko Don (J).nes",
       category: "平台游戏",
@@ -5491,6 +6177,7 @@ const config = {
       players: "2",
     },
     787: {
+      sortOrder: 1687,
       name: "Don Doko Don 2 （J）",
       url: "/roms/平台游戏/Don Doko Don 2 (J).nes",
       category: "平台游戏",
@@ -5499,6 +6186,7 @@ const config = {
       players: "2",
     },
     788: {
+      sortOrder: 1688,
       name: "Donald Duck （J）",
       url: "/roms/平台游戏/Donald Duck (J).nes",
       category: "平台游戏",
@@ -5507,6 +6195,7 @@ const config = {
       players: "2",
     },
     789: {
+      sortOrder: 1689,
       name: "Donald Land （J）",
       url: "/roms/平台游戏/Donald Land (J).nes",
       category: "平台游戏",
@@ -5515,6 +6204,7 @@ const config = {
       players: "2",
     },
     790: {
+      sortOrder: 1690,
       name: "Door Door （J）",
       url: "/roms/平台游戏/Door Door (J).nes",
       category: "平台游戏",
@@ -5523,6 +6213,7 @@ const config = {
       players: "2",
     },
     791: {
+      sortOrder: 1691,
       name: "Doraemo",
       url: "/roms/平台游戏/Doraemo.nes",
       category: "平台游戏",
@@ -5531,6 +6222,7 @@ const config = {
       players: "2",
     },
     792: {
+      sortOrder: 1692,
       name: "Double Dare （U）",
       url: "/roms/平台游戏/Double Dare (U).nes",
       category: "平台游戏",
@@ -5539,6 +6231,7 @@ const config = {
       players: "2",
     },
     793: {
+      sortOrder: 1693,
       name: "Double Moon Densetsu （J）",
       url: "/roms/平台游戏/Double Moon Densetsu (J).nes",
       category: "平台游戏",
@@ -5547,6 +6240,7 @@ const config = {
       players: "2",
     },
     794: {
+      sortOrder: 1694,
       name: "Double Strike （U）",
       url: "/roms/平台游戏/Double Strike (U).nes",
       category: "平台游戏",
@@ -5555,6 +6249,7 @@ const config = {
       players: "2",
     },
     795: {
+      sortOrder: 1695,
       name: "Dough Boy （J）",
       url: "/roms/平台游戏/Dough Boy (J).nes",
       category: "平台游戏",
@@ -5563,6 +6258,7 @@ const config = {
       players: "2",
     },
     799: {
+      sortOrder: 1696,
       name: "Dr Chaos （U）",
       url: "/roms/平台游戏/Dr Chaos (U).nes",
       category: "平台游戏",
@@ -5571,6 +6267,7 @@ const config = {
       players: "2",
     },
     800: {
+      sortOrder: 1697,
       name: "Dr Mario （C）",
       url: "/roms/平台游戏/Dr Mario (C).nes",
       category: "平台游戏",
@@ -5579,6 +6276,7 @@ const config = {
       players: "2",
     },
     801: {
+      sortOrder: 1698,
       name: "Dragon Ball - Shen Ron No Nazo （J）",
       url: "/roms/平台游戏/Dragon Ball - Shen Ron No Nazo (J).nes",
       category: "平台游戏",
@@ -5587,6 +6285,7 @@ const config = {
       players: "2",
     },
     802: {
+      sortOrder: 1699,
       name: "Dragon Ball 2 - Daimaou Fukkatsu （J）",
       url: "/roms/平台游戏/Dragon Ball 2 - Daimaou Fukkatsu (J).nes",
       category: "平台游戏",
@@ -5595,6 +6294,7 @@ const config = {
       players: "2",
     },
     803: {
+      sortOrder: 1700,
       name: "Dragon Ball 3 - Gokuu Den （J）",
       url: "/roms/平台游戏/Dragon Ball 3 - Gokuu Den (J).nes",
       category: "平台游戏",
@@ -5603,6 +6303,7 @@ const config = {
       players: "2",
     },
     804: {
+      sortOrder: 1701,
       name: "Dragon Ball Z - Kyoushuu! Saiya Jin （J）",
       url: "/roms/平台游戏/Dragon Ball Z - Kyoushuu! Saiya Jin (J).nes",
       category: "平台游戏",
@@ -5611,6 +6312,7 @@ const config = {
       players: "2",
     },
     805: {
+      sortOrder: 1702,
       name: "Dragon Ball Z 2 - Gekishin Freeza! （J）",
       url: "/roms/平台游戏/Dragon Ball Z 2 - Gekishin Freeza! (J).nes",
       category: "平台游戏",
@@ -5619,6 +6321,7 @@ const config = {
       players: "2",
     },
     806: {
+      sortOrder: 1703,
       name: "Dragon Ball Z 3 - Ressen Jinzou Ningen （J）",
       url: "/roms/平台游戏/Dragon Ball Z 3 - Ressen Jinzou Ningen (J).nes",
       category: "平台游戏",
@@ -5627,6 +6330,7 @@ const config = {
       players: "2",
     },
     807: {
+      sortOrder: 1704,
       name: "Dragon Ball Z Gaiden - Saiya Jin Zetsumetsu Keikaku （J）",
       url: "/roms/平台游戏/Dragon Ball Z Gaiden - Saiya Jin Zetsumetsu Keikaku (J).nes",
       category: "平台游戏",
@@ -5635,6 +6339,7 @@ const config = {
       players: "2",
     },
     808: {
+      sortOrder: 1705,
       name: "Dragon Buster （J）",
       url: "/roms/平台游戏/Dragon Buster (J).nes",
       category: "平台游戏",
@@ -5643,6 +6348,7 @@ const config = {
       players: "2",
     },
     809: {
+      sortOrder: 1706,
       name: "Dragon Buster 2 - Yami No Fuuin （J）",
       url: "/roms/平台游戏/Dragon Buster 2 - Yami No Fuuin (J).nes",
       category: "平台游戏",
@@ -5651,6 +6357,7 @@ const config = {
       players: "2",
     },
     810: {
+      sortOrder: 1707,
       name: "Dragon Fighter （J）",
       url: "/roms/平台游戏/Dragon Fighter (J).nes",
       category: "平台游戏",
@@ -5659,6 +6366,7 @@ const config = {
       players: "2",
     },
     811: {
+      sortOrder: 1708,
       name: "Dragon Ninja （J）",
       url: "/roms/平台游戏/Dragon Ninja (J).nes",
       category: "平台游戏",
@@ -5667,6 +6375,7 @@ const config = {
       players: "2",
     },
     812: {
+      sortOrder: 1709,
       name: "Dragon Power （U）",
       url: "/roms/平台游戏/Dragon Power (U).nes",
       category: "平台游戏",
@@ -5675,6 +6384,7 @@ const config = {
       players: "2",
     },
     813: {
+      sortOrder: 1710,
       name: "Dragon Slayer 4 - Drasle Family （J）",
       url: "/roms/平台游戏/Dragon Slayer 4 - Drasle Family (J).nes",
       category: "平台游戏",
@@ -5683,6 +6393,7 @@ const config = {
       players: "2",
     },
     814: {
+      sortOrder: 1711,
       name: "Dragon Spirit - Aratanaru Densetsu （J）",
       url: "/roms/平台游戏/Dragon Spirit - Aratanaru Densetsu (J).nes",
       category: "平台游戏",
@@ -5691,6 +6402,7 @@ const config = {
       players: "2",
     },
     815: {
+      sortOrder: 1712,
       name: "Dragon Unit （J）",
       url: "/roms/平台游戏/Dragon Unit (J).nes",
       category: "平台游戏",
@@ -5699,6 +6411,7 @@ const config = {
       players: "2",
     },
     816: {
+      sortOrder: 1713,
       name: "dragonkiller",
       url: "/roms/平台游戏/dragonkiller.nes",
       category: "平台游戏",
@@ -5707,6 +6420,7 @@ const config = {
       players: "2",
     },
     817: {
+      sortOrder: 1714,
       name: "dragonkiller2",
       url: "/roms/平台游戏/dragonkiller2.nes",
       category: "平台游戏",
@@ -5715,6 +6429,7 @@ const config = {
       players: "2",
     },
     818: {
+      sortOrder: 1715,
       name: "Dragonlance - Dragons of Flame （J）",
       url: "/roms/平台游戏/Dragonlance - Dragons of Flame (J).nes",
       category: "平台游戏",
@@ -5723,6 +6438,7 @@ const config = {
       players: "2",
     },
     819: {
+      sortOrder: 1716,
       name: "dragon_ball_（french）",
       url: "/roms/平台游戏/dragon_ball_(french).nes",
       category: "平台游戏",
@@ -5731,6 +6447,7 @@ const config = {
       players: "2",
     },
     820: {
+      sortOrder: 1717,
       name: "Dream Master （J）",
       url: "/roms/平台游戏/Dream Master (J).nes",
       category: "平台游戏",
@@ -5739,6 +6456,7 @@ const config = {
       players: "2",
     },
     822: {
+      sortOrder: 1718,
       name: "Drop Zone （E）",
       url: "/roms/平台游戏/Drop Zone (E).nes",
       category: "平台游戏",
@@ -5747,6 +6465,7 @@ const config = {
       players: "2",
     },
     823: {
+      sortOrder: 1719,
       name: "dtales1",
       url: "/roms/平台游戏/dtales1.nes",
       category: "平台游戏",
@@ -5755,6 +6474,7 @@ const config = {
       players: "2",
     },
     824: {
+      sortOrder: 1720,
       name: "dtales2",
       url: "/roms/平台游戏/dtales2.nes",
       category: "平台游戏",
@@ -5763,6 +6483,7 @@ const config = {
       players: "2",
     },
     825: {
+      sortOrder: 1721,
       name: "Duck （UNL）",
       url: "/roms/平台游戏/Duck (UNL).nes",
       category: "平台游戏",
@@ -5771,6 +6492,7 @@ const config = {
       players: "2",
     },
     826: {
+      sortOrder: 1722,
       name: "Duck Tales 2 （J）",
       url: "/roms/平台游戏/Duck Tales 2 (J).nes",
       category: "平台游戏",
@@ -5779,6 +6501,7 @@ const config = {
       players: "1",
     },
     827: {
+      sortOrder: 1723,
       name: "duck",
       url: "/roms/平台游戏/duck.nes",
       category: "平台游戏",
@@ -5787,6 +6510,7 @@ const config = {
       players: "2",
     },
     828: {
+      sortOrder: 1724,
       name: "Dungeon & Magic - Swords of Element （J）",
       url: "/roms/平台游戏/Dungeon & Magic - Swords of Element (J).nes",
       category: "平台游戏",
@@ -5795,6 +6519,7 @@ const config = {
       players: "2",
     },
     829: {
+      sortOrder: 1725,
       name: "Dungeon Kid （J）",
       url: "/roms/平台游戏/Dungeon Kid (J).nes",
       category: "平台游戏",
@@ -5803,6 +6528,7 @@ const config = {
       players: "2",
     },
     830: {
+      sortOrder: 1726,
       name: "Dynamite Batman （J）",
       url: "/roms/动作游戏/Dynamite Batman (J).nes",
       category: "动作游戏",
@@ -5811,6 +6537,7 @@ const config = {
       players: "1",
     },
     831: {
+      sortOrder: 1727,
       name: "Dynamite Bowl （J）",
       url: "/roms/平台游戏/Dynamite Bowl (J).nes",
       category: "平台游戏",
@@ -5819,6 +6546,7 @@ const config = {
       players: "2",
     },
     833: {
+      sortOrder: 1728,
       name: "Edu （C）",
       url: "/roms/平台游戏/Edu (C).nes",
       category: "平台游戏",
@@ -5827,6 +6555,7 @@ const config = {
       players: "2",
     },
     835: {
+      sortOrder: 1729,
       name: "Eggerland - Meikyuu No Fukkatsu （J）",
       url: "/roms/平台游戏/Eggerland - Meikyuu No Fukkatsu (J).nes",
       category: "平台游戏",
@@ -5835,6 +6564,7 @@ const config = {
       players: "2",
     },
     836: {
+      sortOrder: 1730,
       name: "Egypt （J）",
       url: "/roms/平台游戏/Egypt (J).nes",
       category: "平台游戏",
@@ -5843,6 +6573,7 @@ const config = {
       players: "2",
     },
     837: {
+      sortOrder: 1731,
       name: "Eliminator Boat Duel （U）",
       url: "/roms/平台游戏/Eliminator Boat Duel (U).nes",
       category: "平台游戏",
@@ -5851,6 +6582,7 @@ const config = {
       players: "2",
     },
     839: {
+      sortOrder: 1732,
       name: "Empire Strikes Back, The （J）",
       url: "/roms/平台游戏/Empire Strikes Back, The (J).nes",
       category: "平台游戏",
@@ -5859,6 +6591,7 @@ const config = {
       players: "2",
     },
     841: {
+      sortOrder: 1733,
       name: "Erika To Satoru No Yume Bouken （J）",
       url: "/roms/平台游戏/Erika To Satoru No Yume Bouken (J).nes",
       category: "平台游戏",
@@ -5867,6 +6600,7 @@ const config = {
       players: "2",
     },
     842: {
+      sortOrder: 1734,
       name: "Ernarc No Zaihou （J）",
       url: "/roms/平台游戏/Ernarc No Zaihou (J).nes",
       category: "平台游戏",
@@ -5875,6 +6609,7 @@ const config = {
       players: "2",
     },
     843: {
+      sortOrder: 1735,
       name: "Ernie & The Muppets Take It All Off （Sesame Street ABC Hack）",
       url: "/roms/平台游戏/Ernie & The Muppets Take It All Off (Sesame Street ABC Hack).nes",
       category: "平台游戏",
@@ -5883,6 +6618,7 @@ const config = {
       players: "2",
     },
     844: {
+      sortOrder: 1736,
       name: "Esper Dream 2 - Aratanaru Tatakai （J）",
       url: "/roms/平台游戏/Esper Dream 2 - Aratanaru Tatakai (J).nes",
       category: "平台游戏",
@@ -5891,6 +6627,7 @@ const config = {
       players: "2",
     },
     845: {
+      sortOrder: 1737,
       name: "Evert & Lendl Top Player's Tennis （U）",
       url: "/roms/平台游戏/Evert & Lendl Top Player's Tennis (U).nes",
       category: "平台游戏",
@@ -5899,6 +6636,7 @@ const config = {
       players: "2",
     },
     846: {
+      sortOrder: 1738,
       name: "Excitebike （JU）",
       url: "/roms/赛车游戏/Excitebike (JU).nes",
       category: "赛车游戏",
@@ -5907,6 +6645,7 @@ const config = {
       players: "1",
     },
     847: {
+      sortOrder: 1739,
       name: "Exciting Boxing （J）",
       url: "/roms/平台游戏/Exciting Boxing (J).nes",
       category: "平台游戏",
@@ -5915,6 +6654,7 @@ const config = {
       players: "2",
     },
     848: {
+      sortOrder: 1740,
       name: "Exciting Rally - World Rally Championship （J）",
       url: "/roms/平台游戏/Exciting Rally - World Rally Championship (J).nes",
       category: "平台游戏",
@@ -5923,6 +6663,7 @@ const config = {
       players: "2",
     },
     849: {
+      sortOrder: 1741,
       name: "Exed Exes （J）",
       url: "/roms/平台游戏/Exed Exes (J).nes",
       category: "平台游戏",
@@ -5931,6 +6672,7 @@ const config = {
       players: "2",
     },
     850: {
+      sortOrder: 1742,
       name: "Exerion （J）",
       url: "/roms/平台游戏/Exerion (J).nes",
       category: "平台游戏",
@@ -5939,6 +6681,7 @@ const config = {
       players: "2",
     },
     853: {
+      sortOrder: 1743,
       name: "Famicom Igo Nyuumon （J）",
       url: "/roms/平台游戏/Famicom Igo Nyuumon (J).nes",
       category: "平台游戏",
@@ -5947,6 +6690,7 @@ const config = {
       players: "2",
     },
     854: {
+      sortOrder: 1744,
       name: "Famicom Jump - Eiyuu Retsuden （J）",
       url: "/roms/平台游戏/Famicom Jump - Eiyuu Retsuden (J).nes",
       category: "平台游戏",
@@ -5955,6 +6699,7 @@ const config = {
       players: "2",
     },
     855: {
+      sortOrder: 1745,
       name: "Famicom Jump 2 - Saikyou No 7 Nin （J）",
       url: "/roms/平台游戏/Famicom Jump 2 - Saikyou No 7 Nin (J).nes",
       category: "平台游戏",
@@ -5963,6 +6708,7 @@ const config = {
       players: "2",
     },
     856: {
+      sortOrder: 1746,
       name: "Famicom Meijin Sen （J）",
       url: "/roms/平台游戏/Famicom Meijin Sen (J).nes",
       category: "平台游戏",
@@ -5971,6 +6717,7 @@ const config = {
       players: "2",
     },
     857: {
+      sortOrder: 1747,
       name: "Famicom Shougi - Ryuuousen （J）",
       url: "/roms/平台游戏/Famicom Shougi - Ryuuousen (J).nes",
       category: "平台游戏",
@@ -5979,6 +6726,7 @@ const config = {
       players: "2",
     },
     858: {
+      sortOrder: 1748,
       name: "Famicom Top Management （J）",
       url: "/roms/平台游戏/Famicom Top Management (J).nes",
       category: "平台游戏",
@@ -5987,6 +6735,7 @@ const config = {
       players: "2",
     },
     859: {
+      sortOrder: 1749,
       name: "Famicom Wars （J）",
       url: "/roms/平台游戏/Famicom Wars (J).nes",
       category: "平台游戏",
@@ -5995,6 +6744,7 @@ const config = {
       players: "2",
     },
     860: {
+      sortOrder: 1750,
       name: "Famicom Yakyuu Ban （J）",
       url: "/roms/平台游戏/Famicom Yakyuu Ban (J).nes",
       category: "平台游戏",
@@ -6003,6 +6753,7 @@ const config = {
       players: "2",
     },
     861: {
+      sortOrder: 1751,
       name: "Family Block （J）",
       url: "/roms/平台游戏/Family Block (J).nes",
       category: "平台游戏",
@@ -6011,6 +6762,7 @@ const config = {
       players: "2",
     },
     862: {
+      sortOrder: 1752,
       name: "Family Boxing （J）",
       url: "/roms/平台游戏/Family Boxing (J).nes",
       category: "平台游戏",
@@ -6019,6 +6771,7 @@ const config = {
       players: "2",
     },
     863: {
+      sortOrder: 1753,
       name: "Family Circuit '91 （J）",
       url: "/roms/平台游戏/Family Circuit '91 (J).nes",
       category: "平台游戏",
@@ -6027,6 +6780,7 @@ const config = {
       players: "2",
     },
     864: {
+      sortOrder: 1754,
       name: "Family Circuit （J）",
       url: "/roms/平台游戏/Family Circuit (J).nes",
       category: "平台游戏",
@@ -6035,6 +6789,7 @@ const config = {
       players: "2",
     },
     865: {
+      sortOrder: 1755,
       name: "Family Jockey （J）",
       url: "/roms/平台游戏/Family Jockey (J).nes",
       category: "平台游戏",
@@ -6043,6 +6798,7 @@ const config = {
       players: "2",
     },
     866: {
+      sortOrder: 1756,
       name: "Family Mahjong （J）",
       url: "/roms/平台游戏/Family Mahjong (J).nes",
       category: "平台游戏",
@@ -6051,6 +6807,7 @@ const config = {
       players: "2",
     },
     867: {
+      sortOrder: 1757,
       name: "Family Mahjong 2 - Shanghai E No Michi （J）",
       url: "/roms/平台游戏/Family Mahjong 2 - Shanghai E No Michi (J).nes",
       category: "平台游戏",
@@ -6059,6 +6816,7 @@ const config = {
       players: "2",
     },
     868: {
+      sortOrder: 1758,
       name: "Family Pinball （J）",
       url: "/roms/平台游戏/Family Pinball (J).nes",
       category: "平台游戏",
@@ -6067,6 +6825,7 @@ const config = {
       players: "2",
     },
     869: {
+      sortOrder: 1759,
       name: "Family Stadium '87 - Pro Yakyuu （J）",
       url: "/roms/平台游戏/Family Stadium '87 - Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -6075,6 +6834,7 @@ const config = {
       players: "2",
     },
     870: {
+      sortOrder: 1760,
       name: "Family Stadium '88 - Pro Yakyuu （J）",
       url: "/roms/平台游戏/Family Stadium '88 - Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -6083,6 +6843,7 @@ const config = {
       players: "2",
     },
     871: {
+      sortOrder: 1761,
       name: "Family Stadium '89 - Kaimakuban!! （J）",
       url: "/roms/平台游戏/Family Stadium '89 - Kaimakuban!! (J).nes",
       category: "平台游戏",
@@ -6091,6 +6852,7 @@ const config = {
       players: "2",
     },
     872: {
+      sortOrder: 1762,
       name: "Family Stadium '90 （J）",
       url: "/roms/平台游戏/Family Stadium '90 (J).nes",
       category: "平台游戏",
@@ -6099,6 +6861,7 @@ const config = {
       players: "2",
     },
     873: {
+      sortOrder: 1763,
       name: "Family Stadium '91 （J）",
       url: "/roms/平台游戏/Family Stadium '91 (J).nes",
       category: "平台游戏",
@@ -6107,6 +6870,7 @@ const config = {
       players: "2",
     },
     874: {
+      sortOrder: 1764,
       name: "Family Stadium '92 （J）",
       url: "/roms/平台游戏/Family Stadium '92 (J).nes",
       category: "平台游戏",
@@ -6115,6 +6879,7 @@ const config = {
       players: "2",
     },
     875: {
+      sortOrder: 1765,
       name: "Family Stadium '93 （J）",
       url: "/roms/平台游戏/Family Stadium '93 (J).nes",
       category: "平台游戏",
@@ -6123,6 +6888,7 @@ const config = {
       players: "2",
     },
     876: {
+      sortOrder: 1766,
       name: "Family Stadium '94 （J）",
       url: "/roms/平台游戏/Family Stadium '94 (J).nes",
       category: "平台游戏",
@@ -6131,6 +6897,7 @@ const config = {
       players: "2",
     },
     877: {
+      sortOrder: 1767,
       name: "Family Stadium - Pro Yakyuu （J）",
       url: "/roms/平台游戏/Family Stadium - Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -6139,6 +6906,7 @@ const config = {
       players: "2",
     },
     878: {
+      sortOrder: 1768,
       name: "Family Tennis （J）",
       url: "/roms/平台游戏/Family Tennis (J).nes",
       category: "平台游戏",
@@ -6147,6 +6915,7 @@ const config = {
       players: "2",
     },
     879: {
+      sortOrder: 1769,
       name: "Family Trainer - Aerobics Studio （J）",
       url: "/roms/平台游戏/Family Trainer - Aerobics Studio (J).nes",
       category: "平台游戏",
@@ -6155,6 +6924,7 @@ const config = {
       players: "2",
     },
     880: {
+      sortOrder: 1770,
       name: "Family Trainer - Athletic World （J）",
       url: "/roms/平台游戏/Family Trainer - Athletic World (J).nes",
       category: "平台游戏",
@@ -6163,6 +6933,7 @@ const config = {
       players: "2",
     },
     881: {
+      sortOrder: 1771,
       name: "Family Trainer - Dai Undoukai （J）",
       url: "/roms/平台游戏/Family Trainer - Dai Undoukai (J).nes",
       category: "平台游戏",
@@ -6171,6 +6942,7 @@ const config = {
       players: "2",
     },
     882: {
+      sortOrder: 1772,
       name: "Family Trainer - Fuuun Takeshi Jou 2 （J）",
       url: "/roms/平台游戏/Family Trainer - Fuuun Takeshi Jou 2 (J).nes",
       category: "平台游戏",
@@ -6179,6 +6951,7 @@ const config = {
       players: "2",
     },
     883: {
+      sortOrder: 1773,
       name: "Family Trainer - Jogging Race （J）",
       url: "/roms/平台游戏/Family Trainer - Jogging Race (J).nes",
       category: "平台游戏",
@@ -6187,6 +6960,7 @@ const config = {
       players: "2",
     },
     884: {
+      sortOrder: 1774,
       name: "Family Trainer - Manhattan Police （J）",
       url: "/roms/平台游戏/Family Trainer - Manhattan Police (J).nes",
       category: "平台游戏",
@@ -6195,6 +6969,7 @@ const config = {
       players: "2",
     },
     885: {
+      sortOrder: 1775,
       name: "Family Trainer - Meiro Dai Sakusen （J）",
       url: "/roms/平台游戏/Family Trainer - Meiro Dai Sakusen (J).nes",
       category: "平台游戏",
@@ -6203,6 +6978,7 @@ const config = {
       players: "2",
     },
     886: {
+      sortOrder: 1776,
       name: "Family Trainer - Rairai Kyonshiizu （J）",
       url: "/roms/平台游戏/Family Trainer - Rairai Kyonshiizu (J).nes",
       category: "平台游戏",
@@ -6211,6 +6987,7 @@ const config = {
       players: "2",
     },
     887: {
+      sortOrder: 1777,
       name: "Family Trainer - Running Stadium （J）",
       url: "/roms/平台游戏/Family Trainer - Running Stadium (J).nes",
       category: "平台游戏",
@@ -6219,6 +6996,7 @@ const config = {
       players: "2",
     },
     888: {
+      sortOrder: 1778,
       name: "Family Trainer - Totsugeki Fuuun Takeshi Jou （J）",
       url: "/roms/平台游戏/Family Trainer - Totsugeki Fuuun Takeshi Jou (J).nes",
       category: "平台游戏",
@@ -6227,6 +7005,7 @@ const config = {
       players: "2",
     },
     889: {
+      sortOrder: 1779,
       name: "Fantastic Adventures of Dizzy, The （U）",
       url: "/roms/平台游戏/Fantastic Adventures of Dizzy, The (U).nes",
       category: "平台游戏",
@@ -6235,6 +7014,7 @@ const config = {
       players: "2",
     },
     891: {
+      sortOrder: 1780,
       name: "Faria （J）",
       url: "/roms/平台游戏/Faria (J).nes",
       category: "平台游戏",
@@ -6243,6 +7023,7 @@ const config = {
       players: "2",
     },
     892: {
+      sortOrder: 1781,
       name: "Faxanadu （J）",
       url: "/roms/平台游戏/Faxanadu (J).nes",
       category: "平台游戏",
@@ -6251,6 +7032,7 @@ const config = {
       players: "2",
     },
     893: {
+      sortOrder: 1782,
       name: "fcno004",
       url: "/roms/平台游戏/fcno004.nes",
       category: "平台游戏",
@@ -6259,6 +7041,7 @@ const config = {
       players: "2",
     },
     895: {
+      sortOrder: 1783,
       name: "fctw002",
       url: "/roms/平台游戏/fctw002.nes",
       category: "平台游戏",
@@ -6267,6 +7050,7 @@ const config = {
       players: "2",
     },
     897: {
+      sortOrder: 1784,
       name: "Ferrari Grand Prix Challenge （J）",
       url: "/roms/平台游戏/Ferrari Grand Prix Challenge (J).nes",
       category: "平台游戏",
@@ -6275,6 +7059,7 @@ const config = {
       players: "2",
     },
     903: {
+      sortOrder: 1785,
       name: "Field Combat （J）",
       url: "/roms/平台游戏/Field Combat (J).nes",
       category: "平台游戏",
@@ -6283,6 +7068,7 @@ const config = {
       players: "2",
     },
     904: {
+      sortOrder: 1786,
       name: "Fighting Golf （J）",
       url: "/roms/平台游戏/Fighting Golf (J).nes",
       category: "平台游戏",
@@ -6291,6 +7077,7 @@ const config = {
       players: "2",
     },
     905: {
+      sortOrder: 1787,
       name: "Fighting Road （J）",
       url: "/roms/平台游戏/Fighting Road (J).nes",
       category: "平台游戏",
@@ -6299,6 +7086,7 @@ const config = {
       players: "2",
     },
     906: {
+      sortOrder: 1788,
       name: "Final Fantasy （J）",
       url: "/roms/角色扮演/Final Fantasy (J).nes",
       category: "角色扮演",
@@ -6307,6 +7095,7 @@ const config = {
       players: "1",
     },
     907: {
+      sortOrder: 1789,
       name: "Final Fantasy 1 & 2 （J）",
       url: "/roms/角色扮演/Final Fantasy 1 & 2 (J).nes",
       category: "角色扮演",
@@ -6315,6 +7104,7 @@ const config = {
       players: "1",
     },
     908: {
+      sortOrder: 1790,
       name: "Final Fantasy 2 （J）",
       url: "/roms/角色扮演/Final Fantasy 2 (J).nes",
       category: "角色扮演",
@@ -6323,6 +7113,7 @@ const config = {
       players: "1",
     },
     909: {
+      sortOrder: 1791,
       name: "Final Fantasy 3 （J）",
       url: "/roms/角色扮演/Final Fantasy 3 (J).nes",
       category: "角色扮演",
@@ -6331,6 +7122,7 @@ const config = {
       players: "1",
     },
     910: {
+      sortOrder: 1792,
       name: "Final Lap （J）",
       url: "/roms/平台游戏/Final Lap (J).nes",
       category: "平台游戏",
@@ -6339,6 +7131,7 @@ const config = {
       players: "2",
     },
     911: {
+      sortOrder: 1793,
       name: "Final Mission （J）",
       url: "/roms/平台游戏/Final Mission (J).nes",
       category: "平台游戏",
@@ -6347,6 +7140,7 @@ const config = {
       players: "2",
     },
     914: {
+      sortOrder: 1794,
       name: "Fire 'n Ice （U）",
       url: "/roms/平台游戏/Fire 'n Ice (U).nes",
       category: "平台游戏",
@@ -6355,6 +7149,7 @@ const config = {
       players: "2",
     },
     915: {
+      sortOrder: 1795,
       name: "Fire Emblem （J）",
       url: "/roms/平台游戏/Fire Emblem (J).nes",
       category: "平台游戏",
@@ -6363,6 +7158,7 @@ const config = {
       players: "2",
     },
     916: {
+      sortOrder: 1796,
       name: "Fire Emblem Gaiden （English v97b2）",
       url: "/roms/平台游戏/Fire Emblem Gaiden (English v97b2).nes",
       category: "平台游戏",
@@ -6371,6 +7167,7 @@ const config = {
       players: "2",
     },
     917: {
+      sortOrder: 1797,
       name: "Fire Emblem Gaiden （J）",
       url: "/roms/平台游戏/Fire Emblem Gaiden (J).nes",
       category: "平台游戏",
@@ -6379,6 +7176,7 @@ const config = {
       players: "2",
     },
     918: {
+      sortOrder: 1798,
       name: "Fire Hawk （U）",
       url: "/roms/平台游戏/Fire Hawk (U).nes",
       category: "平台游戏",
@@ -6387,6 +7185,7 @@ const config = {
       players: "2",
     },
     919: {
+      sortOrder: 1799,
       name: "Fleet Commander （J）",
       url: "/roms/平台游戏/Fleet Commander (J).nes",
       category: "平台游戏",
@@ -6395,6 +7194,7 @@ const config = {
       players: "2",
     },
     920: {
+      sortOrder: 1800,
       name: "Flintstones - The Rescue of Dino & Hoppy, The （J）",
       url: "/roms/平台游戏/Flintstones - The Rescue of Dino & Hoppy, The (J).nes",
       category: "平台游戏",
@@ -6403,6 +7203,7 @@ const config = {
       players: "2",
     },
     921: {
+      sortOrder: 1801,
       name: "Flintstones 2 - The Surprise at Dinosaur Peak!, The （U）",
       url: "/roms/平台游戏/Flintstones 2 - The Surprise at Dinosaur Peak!, The (U).nes",
       category: "平台游戏",
@@ -6411,6 +7212,7 @@ const config = {
       players: "2",
     },
     922: {
+      sortOrder: 1802,
       name: "flower",
       url: "/roms/平台游戏/flower.nes",
       category: "平台游戏",
@@ -6419,6 +7221,7 @@ const config = {
       players: "2",
     },
     923: {
+      sortOrder: 1803,
       name: "fly",
       url: "/roms/平台游戏/fly.nes",
       category: "平台游戏",
@@ -6427,6 +7230,7 @@ const config = {
       players: "2",
     },
     924: {
+      sortOrder: 1804,
       name: "Flying Hero （J）",
       url: "/roms/平台游戏/Flying Hero (J).nes",
       category: "平台游戏",
@@ -6435,6 +7239,7 @@ const config = {
       players: "2",
     },
     925: {
+      sortOrder: 1805,
       name: "Flying Warriors （U）",
       url: "/roms/平台游戏/Flying Warriors (U).nes",
       category: "平台游戏",
@@ -6443,6 +7248,7 @@ const config = {
       players: "2",
     },
     926: {
+      sortOrder: 1806,
       name: "flyinggod",
       url: "/roms/平台游戏/flyinggod.nes",
       category: "平台游戏",
@@ -6451,6 +7257,7 @@ const config = {
       players: "2",
     },
     927: {
+      sortOrder: 1807,
       name: "flyingwolf",
       url: "/roms/平台游戏/flyingwolf.nes",
       category: "平台游戏",
@@ -6459,6 +7266,7 @@ const config = {
       players: "2",
     },
     929: {
+      sortOrder: 1808,
       name: "Formation Z （J）",
       url: "/roms/平台游戏/Formation Z (J).nes",
       category: "平台游戏",
@@ -6467,6 +7275,7 @@ const config = {
       players: "2",
     },
     930: {
+      sortOrder: 1809,
       name: "Formula1Sensation",
       url: "/roms/平台游戏/Formula1Sensation.nes",
       category: "平台游戏",
@@ -6475,6 +7284,7 @@ const config = {
       players: "2",
     },
     932: {
+      sortOrder: 1810,
       name: "Freedom Force （U）",
       url: "/roms/平台游戏/Freedom Force (U).nes",
       category: "平台游戏",
@@ -6483,6 +7293,7 @@ const config = {
       players: "2",
     },
     933: {
+      sortOrder: 1811,
       name: "freefall",
       url: "/roms/平台游戏/freefall.nes",
       category: "平台游戏",
@@ -6491,6 +7302,7 @@ const config = {
       players: "2",
     },
     935: {
+      sortOrder: 1812,
       name: "Fun House （U）",
       url: "/roms/平台游戏/Fun House (U).nes",
       category: "平台游戏",
@@ -6499,6 +7311,7 @@ const config = {
       players: "2",
     },
     936: {
+      sortOrder: 1813,
       name: "Fuzzical Fighter （J）",
       url: "/roms/平台游戏/Fuzzical Fighter (J).nes",
       category: "平台游戏",
@@ -6507,6 +7320,7 @@ const config = {
       players: "2",
     },
     937: {
+      sortOrder: 1814,
       name: "Galg （J）",
       url: "/roms/平台游戏/Galg (J).nes",
       category: "平台游戏",
@@ -6515,6 +7329,7 @@ const config = {
       players: "2",
     },
     938: {
+      sortOrder: 1815,
       name: "Gambler Jiko Chuushin Ha - Maajan Game （J）",
       url: "/roms/平台游戏/Gambler Jiko Chuushin Ha - Maajan Game (J).nes",
       category: "平台游戏",
@@ -6523,6 +7338,7 @@ const config = {
       players: "2",
     },
     939: {
+      sortOrder: 1816,
       name: "Gambler Jiko Chuushin Ha 2 （J）",
       url: "/roms/平台游戏/Gambler Jiko Chuushin Ha 2 (J).nes",
       category: "平台游戏",
@@ -6531,6 +7347,7 @@ const config = {
       players: "2",
     },
     940: {
+      sortOrder: 1817,
       name: "Game Party （J）",
       url: "/roms/平台游戏/Game Party (J).nes",
       category: "平台游戏",
@@ -6539,6 +7356,7 @@ const config = {
       players: "2",
     },
     941: {
+      sortOrder: 1818,
       name: "Ganbare Goemon - Karakuri Douchuu （J）",
       url: "/roms/平台游戏/Ganbare Goemon - Karakuri Douchuu (J).nes",
       category: "平台游戏",
@@ -6547,6 +7365,7 @@ const config = {
       players: "2",
     },
     942: {
+      sortOrder: 1819,
       name: "Ganbare Goemon 2 （J）",
       url: "/roms/平台游戏/Ganbare Goemon 2 (J).nes",
       category: "平台游戏",
@@ -6555,6 +7374,7 @@ const config = {
       players: "2",
     },
     943: {
+      sortOrder: 1820,
       name: "Ganbare Goemon Gaiden - Kieta Kogane Kiseru （J）",
       url: "/roms/平台游戏/Ganbare Goemon Gaiden - Kieta Kogane Kiseru (J).nes",
       category: "平台游戏",
@@ -6563,6 +7383,7 @@ const config = {
       players: "2",
     },
     944: {
+      sortOrder: 1821,
       name: "Ganbare Goemon Gaiden 2 - Tenka No Zaihou （J）",
       url: "/roms/平台游戏/Ganbare Goemon Gaiden 2 - Tenka No Zaihou (J).nes",
       category: "平台游戏",
@@ -6571,6 +7392,7 @@ const config = {
       players: "2",
     },
     945: {
+      sortOrder: 1822,
       name: "Ganbare Penant Race! （J）",
       url: "/roms/平台游戏/Ganbare Penant Race! (J).nes",
       category: "平台游戏",
@@ -6579,6 +7401,7 @@ const config = {
       players: "2",
     },
     946: {
+      sortOrder: 1823,
       name: "Garfield - A Week of Garfield （J）",
       url: "/roms/平台游戏/Garfield - A Week of Garfield (J).nes",
       category: "平台游戏",
@@ -6587,6 +7410,7 @@ const config = {
       players: "2",
     },
     948: {
+      sortOrder: 1824,
       name: "Garou Densetsu 2 （Unk）",
       url: "/roms/平台游戏/Garou Densetsu 2 (Unk).nes",
       category: "平台游戏",
@@ -6595,6 +7419,7 @@ const config = {
       players: "2",
     },
     952: {
+      sortOrder: 1825,
       name: "Gegege No Kitarou - Youkai Daimakyou （J）",
       url: "/roms/平台游戏/Gegege No Kitarou - Youkai Daimakyou (J).nes",
       category: "平台游戏",
@@ -6603,6 +7428,7 @@ const config = {
       players: "2",
     },
     953: {
+      sortOrder: 1826,
       name: "Gegege No Kitarou 2 - Youkaigundan No Chousen （J）",
       url: "/roms/平台游戏/Gegege No Kitarou 2 - Youkaigundan No Chousen (J).nes",
       category: "平台游戏",
@@ -6611,6 +7437,7 @@ const config = {
       players: "2",
     },
     954: {
+      sortOrder: 1827,
       name: "Geimos （J）",
       url: "/roms/平台游戏/Geimos (J).nes",
       category: "平台游戏",
@@ -6619,6 +7446,7 @@ const config = {
       players: "2",
     },
     955: {
+      sortOrder: 1828,
       name: "Gen Ke Le Zhuan （C）",
       url: "/roms/平台游戏/Gen Ke Le Zhuan (C).nes",
       category: "平台游戏",
@@ -6627,6 +7455,7 @@ const config = {
       players: "2",
     },
     956: {
+      sortOrder: 1829,
       name: "Genpei Toumaden （J）",
       url: "/roms/平台游戏/Genpei Toumaden (J).nes",
       category: "平台游戏",
@@ -6635,6 +7464,7 @@ const config = {
       players: "2",
     },
     958: {
+      sortOrder: 1830,
       name: "Getsufuu Maden （J）",
       url: "/roms/平台游戏/Getsufuu Maden (J).nes",
       category: "平台游戏",
@@ -6643,6 +7473,7 @@ const config = {
       players: "2",
     },
     959: {
+      sortOrder: 1831,
       name: "Ghostbusters （J）",
       url: "/roms/平台游戏/Ghostbusters (J).nes",
       category: "平台游戏",
@@ -6651,6 +7482,7 @@ const config = {
       players: "2",
     },
     960: {
+      sortOrder: 1832,
       name: "Ghoul School （U）",
       url: "/roms/平台游戏/Ghoul School (U).nes",
       category: "平台游戏",
@@ -6659,6 +7491,7 @@ const config = {
       players: "2",
     },
     964: {
+      sortOrder: 1833,
       name: "Gimmi a Break - Shijou Saidai Quiz Ou Ketteisen （J）",
       url: "/roms/平台游戏/Gimmi a Break - Shijou Saidai Quiz Ou Ketteisen (J).nes",
       category: "平台游戏",
@@ -6667,6 +7500,7 @@ const config = {
       players: "2",
     },
     965: {
+      sortOrder: 1834,
       name: "Gimmi a Break - Shijou Saikyou No Quiz Ou Ketteisen 2 （J）",
       url: "/roms/平台游戏/Gimmi a Break - Shijou Saikyou No Quiz Ou Ketteisen 2 (J).nes",
       category: "平台游戏",
@@ -6675,6 +7509,7 @@ const config = {
       players: "2",
     },
     966: {
+      sortOrder: 1835,
       name: "Ginga Eiyuu Densetsu （J）",
       url: "/roms/平台游戏/Ginga Eiyuu Densetsu (J).nes",
       category: "平台游戏",
@@ -6683,6 +7518,7 @@ const config = {
       players: "2",
     },
     967: {
+      sortOrder: 1836,
       name: "Ginga No Sannin （J）",
       url: "/roms/平台游戏/Ginga No Sannin (J).nes",
       category: "平台游戏",
@@ -6691,6 +7527,7 @@ const config = {
       players: "2",
     },
     968: {
+      sortOrder: 1837,
       name: "Goal! Two （E）",
       url: "/roms/平台游戏/Goal! Two (E).nes",
       category: "平台游戏",
@@ -6699,6 +7536,7 @@ const config = {
       players: "2",
     },
     969: {
+      sortOrder: 1838,
       name: "Godzilla （J）",
       url: "/roms/平台游戏/Godzilla (J).nes",
       category: "平台游戏",
@@ -6707,6 +7545,7 @@ const config = {
       players: "2",
     },
     970: {
+      sortOrder: 1839,
       name: "Godzilla 2 - War of the Monsters （U） [b1]",
       url: "/roms/平台游戏/Godzilla 2 - War of the Monsters (U) [b1].nes",
       category: "平台游戏",
@@ -6715,6 +7554,7 @@ const config = {
       players: "2",
     },
     971: {
+      sortOrder: 1840,
       name: "goemon",
       url: "/roms/平台游戏/goemon.nes",
       category: "平台游戏",
@@ -6723,6 +7563,7 @@ const config = {
       players: "2",
     },
     973: {
+      sortOrder: 1841,
       name: "Golby No Pipeline Daisakusen （J）",
       url: "/roms/平台游戏/Golby No Pipeline Daisakusen (J).nes",
       category: "平台游戏",
@@ -6731,6 +7572,7 @@ const config = {
       players: "2",
     },
     974: {
+      sortOrder: 1842,
       name: "Golf '92, The （J）",
       url: "/roms/平台游戏/Golf '92, The (J).nes",
       category: "平台游戏",
@@ -6739,6 +7581,7 @@ const config = {
       players: "2",
     },
     975: {
+      sortOrder: 1843,
       name: "Golf Grand Slam （J）",
       url: "/roms/平台游戏/Golf Grand Slam (J).nes",
       category: "平台游戏",
@@ -6747,6 +7590,7 @@ const config = {
       players: "2",
     },
     976: {
+      sortOrder: 1844,
       name: "golf",
       url: "/roms/平台游戏/golf.nes",
       category: "平台游戏",
@@ -6755,6 +7599,7 @@ const config = {
       players: "2",
     },
     977: {
+      sortOrder: 1845,
       name: "Golgo 13 - Kamigami No Tasogare （J）",
       url: "/roms/平台游戏/Golgo 13 - Kamigami No Tasogare (J).nes",
       category: "平台游戏",
@@ -6763,6 +7608,7 @@ const config = {
       players: "2",
     },
     978: {
+      sortOrder: 1846,
       name: "Golgo 13 - The Riddle of Icarus （J）",
       url: "/roms/平台游戏/Golgo 13 - The Riddle of Icarus (J).nes",
       category: "平台游戏",
@@ -6771,6 +7617,7 @@ const config = {
       players: "2",
     },
     979: {
+      sortOrder: 1847,
       name: "Gomoku Narabe （J）",
       url: "/roms/平台游戏/Gomoku Narabe (J).nes",
       category: "平台游戏",
@@ -6779,6 +7626,7 @@ const config = {
       players: "2",
     },
     980: {
+      sortOrder: 1848,
       name: "Gorilla Man （J）",
       url: "/roms/平台游戏/Gorilla Man (J).nes",
       category: "平台游戏",
@@ -6787,6 +7635,7 @@ const config = {
       players: "2",
     },
     982: {
+      sortOrder: 1849,
       name: "gowest",
       url: "/roms/平台游戏/gowest.nes",
       category: "平台游戏",
@@ -6795,6 +7644,7 @@ const config = {
       players: "2",
     },
     983: {
+      sortOrder: 1850,
       name: "Grand Master （J）",
       url: "/roms/平台游戏/Grand Master (J).nes",
       category: "平台游戏",
@@ -6803,6 +7653,7 @@ const config = {
       players: "2",
     },
     984: {
+      sortOrder: 1851,
       name: "Great Boxing - Rush Up （J）",
       url: "/roms/动作游戏/Great Boxing - Rush Up (J).nes",
       category: "动作游戏",
@@ -6811,6 +7662,7 @@ const config = {
       players: "2",
     },
     985: {
+      sortOrder: 1852,
       name: "Great Deal （J）",
       url: "/roms/平台游戏/Great Deal (J).nes",
       category: "平台游戏",
@@ -6819,6 +7671,7 @@ const config = {
       players: "2",
     },
     989: {
+      sortOrder: 1853,
       name: "Gun-Dec （J）",
       url: "/roms/平台游戏/Gun-Dec (J).nes",
       category: "平台游戏",
@@ -6827,6 +7680,7 @@ const config = {
       players: "2",
     },
     991: {
+      sortOrder: 1854,
       name: "Gyrodine （J）",
       url: "/roms/平台游戏/Gyrodine (J).nes",
       category: "平台游戏",
@@ -6835,6 +7689,7 @@ const config = {
       players: "2",
     },
     993: {
+      sortOrder: 1855,
       name: "Haja No Fuuin （J）",
       url: "/roms/平台游戏/Haja No Fuuin (J).nes",
       category: "平台游戏",
@@ -6843,6 +7698,7 @@ const config = {
       players: "2",
     },
     994: {
+      sortOrder: 1856,
       name: "Hana No Star Kaidou （J）",
       url: "/roms/平台游戏/Hana No Star Kaidou (J).nes",
       category: "平台游戏",
@@ -6851,6 +7707,7 @@ const config = {
       players: "2",
     },
     995: {
+      sortOrder: 1857,
       name: "Hanafuda Yuukyou Den - Nagarebana Oryuu （UNL）",
       url: "/roms/平台游戏/Hanafuda Yuukyou Den - Nagarebana Oryuu (UNL).nes",
       category: "平台游戏",
@@ -6859,6 +7716,7 @@ const config = {
       players: "2",
     },
     996: {
+      sortOrder: 1858,
       name: "Hanjuku Hero （J）",
       url: "/roms/平台游戏/Hanjuku Hero (J).nes",
       category: "平台游戏",
@@ -6867,6 +7725,7 @@ const config = {
       players: "2",
     },
     997: {
+      sortOrder: 1859,
       name: "Harlem Globetrotters （U）",
       url: "/roms/平台游戏/Harlem Globetrotters (U).nes",
       category: "平台游戏",
@@ -6875,6 +7734,7 @@ const config = {
       players: "2",
     },
     998: {
+      sortOrder: 1860,
       name: "Hayachi Super Igo  （J）",
       url: "/roms/棋类游戏/Hayachi Super Igo  (J).nes",
       category: "棋类游戏",
@@ -6883,6 +7743,7 @@ const config = {
       players: "1",
     },
     999: {
+      sortOrder: 1861,
       name: "heavenhell",
       url: "/roms/动作游戏/heavenhell.nes",
       category: "动作游戏",
@@ -6891,6 +7752,7 @@ const config = {
       players: "1",
     },
     1000: {
+      sortOrder: 1862,
       name: "Heavy Barrel （J）",
       url: "/roms/射击游戏/Heavy Barrel (J).nes",
       category: "射击游戏",
@@ -6899,6 +7761,7 @@ const config = {
       players: "2",
     },
     1001: {
+      sortOrder: 1863,
       name: "Heavy Shreddin' （U）",
       url: "/roms/体育游戏/Heavy Shreddin' (U).nes",
       category: "体育游戏",
@@ -6907,6 +7770,7 @@ const config = {
       players: "1",
     },
     1003: {
+      sortOrder: 1864,
       name: "Hector 87 （J）",
       url: "/roms/平台游戏/Hector 87 (J).nes",
       category: "平台游戏",
@@ -6915,6 +7779,7 @@ const config = {
       players: "2",
     },
     1004: {
+      sortOrder: 1865,
       name: "Heisei Tensai Bakabon （J）",
       url: "/roms/平台游戏/Heisei Tensai Bakabon (J).nes",
       category: "平台游戏",
@@ -6923,6 +7788,7 @@ const config = {
       players: "2",
     },
     1005: {
+      sortOrder: 1866,
       name: "Hello Kitty No Ohanabatake （J）",
       url: "/roms/平台游戏/Hello Kitty No Ohanabatake (J).nes",
       category: "平台游戏",
@@ -6931,6 +7797,7 @@ const config = {
       players: "2",
     },
     1006: {
+      sortOrder: 1867,
       name: "Hello Kitty World （English v1_0）",
       url: "/roms/平台游戏/Hello Kitty World (English v1_0).nes",
       category: "平台游戏",
@@ -6939,6 +7806,7 @@ const config = {
       players: "2",
     },
     1007: {
+      sortOrder: 1868,
       name: "Hello Kitty World （J）",
       url: "/roms/平台游戏/Hello Kitty World (J).nes",
       category: "平台游戏",
@@ -6947,6 +7815,7 @@ const config = {
       players: "2",
     },
     1008: {
+      sortOrder: 1869,
       name: "Hercules No Eikou - Toujin Makyouden （J）",
       url: "/roms/平台游戏/Hercules No Eikou - Toujin Makyouden (J).nes",
       category: "平台游戏",
@@ -6955,6 +7824,7 @@ const config = {
       players: "2",
     },
     1009: {
+      sortOrder: 1870,
       name: "Hercules No Eikou 2 - Titan No Metsubou （J）",
       url: "/roms/平台游戏/Hercules No Eikou 2 - Titan No Metsubou (J).nes",
       category: "平台游戏",
@@ -6963,6 +7833,7 @@ const config = {
       players: "2",
     },
     1010: {
+      sortOrder: 1871,
       name: "Hero Quest （prototype）",
       url: "/roms/平台游戏/Hero Quest (prototype).nes",
       category: "平台游戏",
@@ -6971,6 +7842,7 @@ const config = {
       players: "2",
     },
     1012: {
+      sortOrder: 1872,
       name: "Hi No Tori - Houou Hen - Gaou No Bouken （J）",
       url: "/roms/平台游戏/Hi No Tori - Houou Hen - Gaou No Bouken (J).nes",
       category: "平台游戏",
@@ -6979,6 +7851,7 @@ const config = {
       players: "2",
     },
     1013: {
+      sortOrder: 1873,
       name: "Higemaru Makaijima - Nanatsu No Shima Daibouken （J）",
       url: "/roms/平台游戏/Higemaru Makaijima - Nanatsu No Shima Daibouken (J).nes",
       category: "平台游戏",
@@ -6987,6 +7860,7 @@ const config = {
       players: "2",
     },
     1014: {
+      sortOrder: 1874,
       name: "Hirake! Ponkikki （J）",
       url: "/roms/平台游戏/Hirake! Ponkikki (J).nes",
       category: "平台游戏",
@@ -6995,6 +7869,7 @@ const config = {
       players: "2",
     },
     1015: {
+      sortOrder: 1875,
       name: "Hiryuu No Ken - Ougi No Shu （J）",
       url: "/roms/平台游戏/Hiryuu No Ken - Ougi No Shu (J).nes",
       category: "平台游戏",
@@ -7003,6 +7878,7 @@ const config = {
       players: "2",
     },
     1016: {
+      sortOrder: 1876,
       name: "Hiryuu No Ken 2 - Dragon No Tsubasa （J）",
       url: "/roms/平台游戏/Hiryuu No Ken 2 - Dragon No Tsubasa (J).nes",
       category: "平台游戏",
@@ -7011,6 +7887,7 @@ const config = {
       players: "2",
     },
     1017: {
+      sortOrder: 1877,
       name: "Hiryuu No Ken 3 - 5 Nin No Ryuu Senshi （J）",
       url: "/roms/平台游戏/Hiryuu No Ken 3 - 5 Nin No Ryuu Senshi (J).nes",
       category: "平台游戏",
@@ -7019,6 +7896,7 @@ const config = {
       players: "2",
     },
     1018: {
+      sortOrder: 1878,
       name: "Hiryuu No Ken Special - Fighting Wars （J）",
       url: "/roms/平台游戏/Hiryuu No Ken Special - Fighting Wars (J).nes",
       category: "平台游戏",
@@ -7027,6 +7905,7 @@ const config = {
       players: "2",
     },
     1019: {
+      sortOrder: 1879,
       name: "Hissatsu Doujou Yaburi （J）",
       url: "/roms/平台游戏/Hissatsu Doujou Yaburi (J).nes",
       category: "平台游戏",
@@ -7035,6 +7914,7 @@ const config = {
       players: "2",
     },
     1020: {
+      sortOrder: 1880,
       name: "Hissatsu Shigoto Nin （J）",
       url: "/roms/平台游戏/Hissatsu Shigoto Nin (J).nes",
       category: "平台游戏",
@@ -7043,6 +7923,7 @@ const config = {
       players: "2",
     },
     1021: {
+      sortOrder: 1881,
       name: "Hitler No Fukkatsu - Top Secret （J）",
       url: "/roms/平台游戏/Hitler No Fukkatsu - Top Secret (J).nes",
       category: "平台游戏",
@@ -7051,6 +7932,7 @@ const config = {
       players: "2",
     },
     1023: {
+      sortOrder: 1882,
       name: "Hogan's Alley （JU）",
       url: "/roms/射击游戏/Hogan's Alley (JU).nes",
       category: "射击游戏",
@@ -7059,6 +7941,7 @@ const config = {
       players: "1",
     },
     1024: {
+      sortOrder: 1883,
       name: "Hokuto No Ken （J）",
       url: "/roms/平台游戏/Hokuto No Ken (J).nes",
       category: "平台游戏",
@@ -7067,6 +7950,7 @@ const config = {
       players: "2",
     },
     1025: {
+      sortOrder: 1884,
       name: "Hokuto No Ken 2 - Seikimatsu Kyuuseishu Densetsu （J）",
       url: "/roms/平台游戏/Hokuto No Ken 2 - Seikimatsu Kyuuseishu Densetsu (J).nes",
       category: "平台游戏",
@@ -7075,6 +7959,7 @@ const config = {
       players: "2",
     },
     1026: {
+      sortOrder: 1885,
       name: "Hokuto No Ken 3 - Shinseiki Souzou Seiken Restuden （J）",
       url: "/roms/平台游戏/Hokuto No Ken 3 - Shinseiki Souzou Seiken Restuden (J).nes",
       category: "平台游戏",
@@ -7083,6 +7968,7 @@ const config = {
       players: "2",
     },
     1027: {
+      sortOrder: 1886,
       name: "Hokuto No Ken 4 - Shichisei Hakenden - Hokuto Shinken No Kan",
       url: "/roms/平台游戏/Hokuto No Ken 4 - Shichisei Hakenden - Hokuto Shinken No Kan.nes",
       category: "平台游戏",
@@ -7091,6 +7977,7 @@ const config = {
       players: "2",
     },
     1028: {
+      sortOrder: 1887,
       name: "Hollywood Squares （U）",
       url: "/roms/平台游戏/Hollywood Squares (U).nes",
       category: "平台游戏",
@@ -7099,6 +7986,7 @@ const config = {
       players: "2",
     },
     1029: {
+      sortOrder: 1888,
       name: "Holy Diver （J）",
       url: "/roms/平台游戏/Holy Diver (J).nes",
       category: "平台游戏",
@@ -7107,6 +7995,7 @@ const config = {
       players: "2",
     },
     1030: {
+      sortOrder: 1889,
       name: "Homalon1",
       url: "/roms/平台游戏/Homalon1.nes",
       category: "平台游戏",
@@ -7115,6 +8004,7 @@ const config = {
       players: "2",
     },
     1032: {
+      sortOrder: 1890,
       name: "Home Run Nighter '90 - The Penant League （J）",
       url: "/roms/平台游戏/Home Run Nighter '90 - The Penant League (J).nes",
       category: "平台游戏",
@@ -7123,6 +8013,7 @@ const config = {
       players: "2",
     },
     1033: {
+      sortOrder: 1891,
       name: "Home Run Nighter - Penant League!! （J）",
       url: "/roms/平台游戏/Home Run Nighter - Penant League!! (J).nes",
       category: "平台游戏",
@@ -7131,6 +8022,7 @@ const config = {
       players: "2",
     },
     1034: {
+      sortOrder: 1892,
       name: "honmei",
       url: "/roms/平台游戏/honmei.nes",
       category: "平台游戏",
@@ -7139,6 +8031,7 @@ const config = {
       players: "2",
     },
     1035: {
+      sortOrder: 1893,
       name: "Honoo No Toukyuuji - Dodge Danpei （J）",
       url: "/roms/平台游戏/Honoo No Toukyuuji - Dodge Danpei (J).nes",
       category: "平台游戏",
@@ -7147,6 +8040,7 @@ const config = {
       players: "2",
     },
     1036: {
+      sortOrder: 1894,
       name: "Honoo No Toukyuuji - Dodge Danpei 2 （J）",
       url: "/roms/平台游戏/Honoo No Toukyuuji - Dodge Danpei 2 (J).nes",
       category: "平台游戏",
@@ -7155,6 +8049,7 @@ const config = {
       players: "2",
     },
     1037: {
+      sortOrder: 1895,
       name: "Hook （J）",
       url: "/roms/平台游戏/Hook (J).nes",
       category: "平台游戏",
@@ -7163,6 +8058,7 @@ const config = {
       players: "2",
     },
     1038: {
+      sortOrder: 1896,
       name: "Hoops （U）",
       url: "/roms/平台游戏/Hoops (U).nes",
       category: "平台游戏",
@@ -7171,6 +8067,7 @@ const config = {
       players: "2",
     },
     1039: {
+      sortOrder: 1897,
       name: "Hoshi No Kirby - Yume No Izumi No Monogatari （J）",
       url: "/roms/平台游戏/Hoshi No Kirby - Yume No Izumi No Monogatari (J).nes",
       category: "平台游戏",
@@ -7179,6 +8076,7 @@ const config = {
       players: "1",
     },
     1040: {
+      sortOrder: 1898,
       name: "Hoshi Wo Miruhito （J）",
       url: "/roms/平台游戏/Hoshi Wo Miruhito (J).nes",
       category: "平台游戏",
@@ -7187,6 +8085,7 @@ const config = {
       players: "2",
     },
     1041: {
+      sortOrder: 1899,
       name: "Hototogisu （J）",
       url: "/roms/平台游戏/Hototogisu (J).nes",
       category: "平台游戏",
@@ -7195,6 +8094,7 @@ const config = {
       players: "2",
     },
     1042: {
+      sortOrder: 1900,
       name: "Hottaaman No Chitei Tanken （J）",
       url: "/roms/平台游戏/Hottaaman No Chitei Tanken (J).nes",
       category: "平台游戏",
@@ -7203,6 +8103,7 @@ const config = {
       players: "2",
     },
     1043: {
+      sortOrder: 1901,
       name: "Houma Ga Toki （J）",
       url: "/roms/平台游戏/Houma Ga Toki (J).nes",
       category: "平台游戏",
@@ -7211,6 +8112,7 @@ const config = {
       players: "2",
     },
     1044: {
+      sortOrder: 1902,
       name: "Hudoumyouou Den （J）",
       url: "/roms/平台游戏/Hudoumyouou Den (J).nes",
       category: "平台游戏",
@@ -7219,6 +8121,7 @@ const config = {
       players: "2",
     },
     1045: {
+      sortOrder: 1903,
       name: "Hudson Hawk （J）",
       url: "/roms/平台游戏/Hudson Hawk (J).nes",
       category: "平台游戏",
@@ -7227,6 +8130,7 @@ const config = {
       players: "2",
     },
     1046: {
+      sortOrder: 1904,
       name: "Hunt For Red October, The （U）",
       url: "/roms/平台游戏/Hunt For Red October, The (U).nes",
       category: "平台游戏",
@@ -7235,6 +8139,7 @@ const config = {
       players: "2",
     },
     1047: {
+      sortOrder: 1905,
       name: "Hushigi No Umi No Nadia （J）",
       url: "/roms/平台游戏/Hushigi No Umi No Nadia (J).nes",
       category: "平台游戏",
@@ -7243,6 +8148,7 @@ const config = {
       players: "2",
     },
     1048: {
+      sortOrder: 1906,
       name: "Hyakkiyakou （J）",
       url: "/roms/平台游戏/Hyakkiyakou (J).nes",
       category: "平台游戏",
@@ -7251,6 +8157,7 @@ const config = {
       players: "2",
     },
     1049: {
+      sortOrder: 1907,
       name: "Hyaku No Sekai No Monogatari - The Tales on a Watery Wildern",
       url: "/roms/平台游戏/Hyaku No Sekai No Monogatari - The Tales on a Watery Wildern.nes",
       category: "平台游戏",
@@ -7259,6 +8166,7 @@ const config = {
       players: "2",
     },
     1050: {
+      sortOrder: 1908,
       name: "Hyokkori Hyoutan Jima - Nazo No Kaizokusen （J）",
       url: "/roms/平台游戏/Hyokkori Hyoutan Jima - Nazo No Kaizokusen (J).nes",
       category: "平台游戏",
@@ -7267,6 +8175,7 @@ const config = {
       players: "2",
     },
     1051: {
+      sortOrder: 1909,
       name: "I Love Softball （J）",
       url: "/roms/平台游戏/I Love Softball (J).nes",
       category: "平台游戏",
@@ -7275,6 +8184,7 @@ const config = {
       players: "2",
     },
     1052: {
+      sortOrder: 1910,
       name: "Ide Yousuke Meijin No Jissen Maajan （J）",
       url: "/roms/平台游戏/Ide Yousuke Meijin No Jissen Maajan (J).nes",
       category: "平台游戏",
@@ -7283,6 +8193,7 @@ const config = {
       players: "2",
     },
     1053: {
+      sortOrder: 1911,
       name: "Ide Yousuke Meijin No Jissen Maajan 2 （J）",
       url: "/roms/平台游戏/Ide Yousuke Meijin No Jissen Maajan 2 (J).nes",
       category: "平台游戏",
@@ -7291,6 +8202,7 @@ const config = {
       players: "2",
     },
     1054: {
+      sortOrder: 1912,
       name: "Idol Shisen Mahjong （UNL）",
       url: "/roms/平台游戏/Idol Shisen Mahjong (UNL).nes",
       category: "平台游戏",
@@ -7299,6 +8211,7 @@ const config = {
       players: "2",
     },
     1055: {
+      sortOrder: 1913,
       name: "Igo Meikan （J）",
       url: "/roms/平台游戏/Igo Meikan (J).nes",
       category: "平台游戏",
@@ -7307,6 +8220,7 @@ const config = {
       players: "2",
     },
     1056: {
+      sortOrder: 1914,
       name: "Igo Shinan '91 （J）",
       url: "/roms/平台游戏/Igo Shinan '91 (J).nes",
       category: "平台游戏",
@@ -7315,6 +8229,7 @@ const config = {
       players: "2",
     },
     1057: {
+      sortOrder: 1915,
       name: "Igo Shinan '93 （J）",
       url: "/roms/平台游戏/Igo Shinan '93 (J).nes",
       category: "平台游戏",
@@ -7323,6 +8238,7 @@ const config = {
       players: "2",
     },
     1058: {
+      sortOrder: 1916,
       name: "Igo Shinan '94 （J）",
       url: "/roms/平台游戏/Igo Shinan '94 (J).nes",
       category: "平台游戏",
@@ -7331,6 +8247,7 @@ const config = {
       players: "2",
     },
     1059: {
+      sortOrder: 1917,
       name: "Igo Shinan （J）",
       url: "/roms/平台游戏/Igo Shinan (J).nes",
       category: "平台游戏",
@@ -7339,6 +8256,7 @@ const config = {
       players: "2",
     },
     1060: {
+      sortOrder: 1918,
       name: "Ikari （J）",
       url: "/roms/射击游戏/Ikari (J).nes",
       category: "射击游戏",
@@ -7347,6 +8265,7 @@ const config = {
       players: "2",
     },
     1063: {
+      sortOrder: 1919,
       name: "Ikinari Musician （J）",
       url: "/roms/平台游戏/Ikinari Musician (J).nes",
       category: "平台游戏",
@@ -7355,6 +8274,7 @@ const config = {
       players: "2",
     },
     1064: {
+      sortOrder: 1920,
       name: "Ikki （J）",
       url: "/roms/平台游戏/Ikki (J).nes",
       category: "平台游戏",
@@ -7363,6 +8283,7 @@ const config = {
       players: "2",
     },
     1065: {
+      sortOrder: 1921,
       name: "Image Fight （J）",
       url: "/roms/平台游戏/Image Fight (J).nes",
       category: "平台游戏",
@@ -7371,6 +8292,7 @@ const config = {
       players: "2",
     },
     1066: {
+      sortOrder: 1922,
       name: "Immortal, The （U）",
       url: "/roms/平台游戏/Immortal, The (U).nes",
       category: "平台游戏",
@@ -7379,6 +8301,7 @@ const config = {
       players: "2",
     },
     1067: {
+      sortOrder: 1923,
       name: "Impossible Mission 2 （Unl） （U）",
       url: "/roms/平台游戏/Impossible Mission 2 (Unl) (U).nes",
       category: "平台游戏",
@@ -7387,6 +8310,7 @@ const config = {
       players: "2",
     },
     1068: {
+      sortOrder: 1924,
       name: "Incredible Crash Dummies, The （U）",
       url: "/roms/平台游戏/Incredible Crash Dummies, The (U).nes",
       category: "平台游戏",
@@ -7395,6 +8319,7 @@ const config = {
       players: "2",
     },
     1069: {
+      sortOrder: 1925,
       name: "Indiana Jones and the Last Crusade （Taito） （U）",
       url: "/roms/平台游戏/Indiana Jones and the Last Crusade (Taito) (U).nes",
       category: "平台游戏",
@@ -7403,6 +8328,7 @@ const config = {
       players: "2",
     },
     1070: {
+      sortOrder: 1926,
       name: "Indiana Jones and the Temple of Doom （U）",
       url: "/roms/平台游戏/Indiana Jones and the Temple of Doom (U).nes",
       category: "平台游戏",
@@ -7411,6 +8337,7 @@ const config = {
       players: "2",
     },
     1071: {
+      sortOrder: 1927,
       name: "Indora No Hikari （J）",
       url: "/roms/平台游戏/Indora No Hikari (J).nes",
       category: "平台游戏",
@@ -7419,6 +8346,7 @@ const config = {
       players: "2",
     },
     1072: {
+      sortOrder: 1928,
       name: "Infiltrator （U）",
       url: "/roms/平台游戏/Infiltrator (U).nes",
       category: "平台游戏",
@@ -7427,6 +8355,7 @@ const config = {
       players: "2",
     },
     1073: {
+      sortOrder: 1929,
       name: "Insector X （J）",
       url: "/roms/平台游戏/Insector X (J).nes",
       category: "平台游戏",
@@ -7435,6 +8364,7 @@ const config = {
       players: "2",
     },
     1074: {
+      sortOrder: 1930,
       name: "InternationalCricket",
       url: "/roms/平台游戏/InternationalCricket.nes",
       category: "平台游戏",
@@ -7443,6 +8373,7 @@ const config = {
       players: "2",
     },
     1075: {
+      sortOrder: 1931,
       name: "Ironsword - Wizards & Warriors 2 （U）",
       url: "/roms/平台游戏/Ironsword - Wizards & Warriors 2 (U).nes",
       category: "平台游戏",
@@ -7451,6 +8382,7 @@ const config = {
       players: "2",
     },
     1077: {
+      sortOrder: 1932,
       name: "isowarr",
       url: "/roms/平台游戏/isowarr.nes",
       category: "平台游戏",
@@ -7459,6 +8391,7 @@ const config = {
       players: "2",
     },
     1078: {
+      sortOrder: 1933,
       name: "Itadaki Street - Watashi No Mise Ni Yottette （J）",
       url: "/roms/平台游戏/Itadaki Street - Watashi No Mise Ni Yottette (J).nes",
       category: "平台游戏",
@@ -7467,6 +8400,7 @@ const config = {
       players: "2",
     },
     1079: {
+      sortOrder: 1934,
       name: "J League Fighting Soccer - The King of Ace Strikers （J）",
       url: "/roms/体育游戏/J League Fighting Soccer - The King of Ace Strikers (J).nes",
       category: "体育游戏",
@@ -7475,6 +8409,7 @@ const config = {
       players: "2",
     },
     1080: {
+      sortOrder: 1935,
       name: "J League Winning Goal （J）",
       url: "/roms/平台游戏/J League Winning Goal (J).nes",
       category: "平台游戏",
@@ -7483,6 +8418,7 @@ const config = {
       players: "2",
     },
     1081: {
+      sortOrder: 1936,
       name: "Jackie Chan （J）",
       url: "/roms/平台游戏/Jackie Chan (J).nes",
       category: "平台游戏",
@@ -7491,6 +8427,7 @@ const config = {
       players: "2",
     },
     1082: {
+      sortOrder: 1937,
       name: "jafy",
       url: "/roms/平台游戏/jafy.nes",
       category: "平台游戏",
@@ -7499,6 +8436,7 @@ const config = {
       players: "2",
     },
     1083: {
+      sortOrder: 1938,
       name: "Jajamaru - Ninpou Chou （J）",
       url: "/roms/平台游戏/Jajamaru - Ninpou Chou (J).nes",
       category: "平台游戏",
@@ -7507,6 +8445,7 @@ const config = {
       players: "2",
     },
     1084: {
+      sortOrder: 1939,
       name: "Jajamaru Gekimaden - Maboroshi No Kinmajou （J）",
       url: "/roms/平台游戏/Jajamaru Gekimaden - Maboroshi No Kinmajou (J).nes",
       category: "平台游戏",
@@ -7515,6 +8454,7 @@ const config = {
       players: "2",
     },
     1085: {
+      sortOrder: 1940,
       name: "Jajamaru No Daibouken （J）",
       url: "/roms/平台游戏/Jajamaru No Daibouken (J).nes",
       category: "平台游戏",
@@ -7523,6 +8463,7 @@ const config = {
       players: "2",
     },
     1086: {
+      sortOrder: 1941,
       name: "Jambo Ozaki No Hole in One Professional （J）",
       url: "/roms/平台游戏/Jambo Ozaki No Hole in One Professional (J).nes",
       category: "平台游戏",
@@ -7531,6 +8472,7 @@ const config = {
       players: "2",
     },
     1087: {
+      sortOrder: 1942,
       name: "Jangou （J）",
       url: "/roms/平台游戏/Jangou (J).nes",
       category: "平台游戏",
@@ -7539,6 +8481,7 @@ const config = {
       players: "2",
     },
     1088: {
+      sortOrder: 1943,
       name: "Jarinko Chie （J）",
       url: "/roms/平台游戏/Jarinko Chie (J).nes",
       category: "平台游戏",
@@ -7547,6 +8490,7 @@ const config = {
       players: "2",
     },
     1090: {
+      sortOrder: 1944,
       name: "Jewelry （UNL）",
       url: "/roms/平台游戏/Jewelry (UNL).nes",
       category: "平台游戏",
@@ -7555,6 +8499,7 @@ const config = {
       players: "2",
     },
     1091: {
+      sortOrder: 1945,
       name: "Jigoku Gokuraku Maru （J）",
       url: "/roms/平台游戏/Jigoku Gokuraku Maru (J).nes",
       category: "平台游戏",
@@ -7563,6 +8508,7 @@ const config = {
       players: "2",
     },
     1092: {
+      sortOrder: 1946,
       name: "Jikuu Yuuden - Debias （J）",
       url: "/roms/平台游戏/Jikuu Yuuden - Debias (J).nes",
       category: "平台游戏",
@@ -7571,6 +8517,7 @@ const config = {
       players: "2",
     },
     1093: {
+      sortOrder: 1947,
       name: "JJZS",
       url: "/roms/平台游戏/JJZS.nes",
       category: "平台游戏",
@@ -7579,6 +8526,7 @@ const config = {
       players: "2",
     },
     1094: {
+      sortOrder: 1948,
       name: "Joe & Mac （U）",
       url: "/roms/平台游戏/Joe & Mac (U).nes",
       category: "平台游戏",
@@ -7587,6 +8535,7 @@ const config = {
       players: "2",
     },
     1095: {
+      sortOrder: 1949,
       name: "John Elway's Quarterback （U）",
       url: "/roms/平台游戏/John Elway's Quarterback (U).nes",
       category: "平台游戏",
@@ -7595,6 +8544,7 @@ const config = {
       players: "2",
     },
     1096: {
+      sortOrder: 1950,
       name: "Jongbou （J）",
       url: "/roms/平台游戏/Jongbou (J).nes",
       category: "平台游戏",
@@ -7603,6 +8553,7 @@ const config = {
       players: "2",
     },
     1097: {
+      sortOrder: 1951,
       name: "Jordan Vs Bird - One On One （U）",
       url: "/roms/平台游戏/Jordan Vs Bird - One On One (U).nes",
       category: "平台游戏",
@@ -7611,6 +8562,7 @@ const config = {
       players: "2",
     },
     1099: {
+      sortOrder: 1952,
       name: "Jovial Race （Clamshell）",
       url: "/roms/平台游戏/Jovial Race (Clamshell).nes",
       category: "平台游戏",
@@ -7619,6 +8571,7 @@ const config = {
       players: "2",
     },
     1100: {
+      sortOrder: 1953,
       name: "jsoccer",
       url: "/roms/平台游戏/jsoccer.nes",
       category: "平台游戏",
@@ -7627,6 +8580,7 @@ const config = {
       players: "2",
     },
     1101: {
+      sortOrder: 1954,
       name: "Jumpin' Kid - Jappu To Mame No Ki Monogatari （J）",
       url: "/roms/平台游戏/Jumpin' Kid - Jappu To Mame No Ki Monogatari (J).nes",
       category: "平台游戏",
@@ -7635,6 +8589,7 @@ const config = {
       players: "2",
     },
     1102: {
+      sortOrder: 1955,
       name: "Jungle Book, The （U）",
       url: "/roms/平台游戏/Jungle Book, The (U).nes",
       category: "平台游戏",
@@ -7643,6 +8598,7 @@ const config = {
       players: "2",
     },
     1105: {
+      sortOrder: 1956,
       name: "Kabushiki Doujou （J）",
       url: "/roms/平台游戏/Kabushiki Doujou (J).nes",
       category: "平台游戏",
@@ -7651,6 +8607,7 @@ const config = {
       players: "2",
     },
     1106: {
+      sortOrder: 1957,
       name: "Kaettekita! Gunjin Shougi （J）",
       url: "/roms/平台游戏/Kaettekita! Gunjin Shougi (J).nes",
       category: "平台游戏",
@@ -7659,6 +8616,7 @@ const config = {
       players: "2",
     },
     1107: {
+      sortOrder: 1958,
       name: "Kagerou Densetsu （J）",
       url: "/roms/平台游戏/Kagerou Densetsu (J).nes",
       category: "平台游戏",
@@ -7667,6 +8625,7 @@ const config = {
       players: "2",
     },
     1108: {
+      sortOrder: 1959,
       name: "Kaguya Hime Densetsu （J）",
       url: "/roms/平台游戏/Kaguya Hime Densetsu (J).nes",
       category: "平台游戏",
@@ -7675,6 +8634,7 @@ const config = {
       players: "2",
     },
     1109: {
+      sortOrder: 1960,
       name: "Kaijuu Monogatari （J）",
       url: "/roms/平台游戏/Kaijuu Monogatari (J).nes",
       category: "平台游戏",
@@ -7683,6 +8643,7 @@ const config = {
       players: "2",
     },
     1110: {
+      sortOrder: 1961,
       name: "Kaiketsu Yanchamaru （J）",
       url: "/roms/平台游戏/Kaiketsu Yanchamaru (J).nes",
       category: "平台游戏",
@@ -7691,6 +8652,7 @@ const config = {
       players: "2",
     },
     1111: {
+      sortOrder: 1962,
       name: "Kaiketsu Yanchamaru 2 - Karakuri Land （J）",
       url: "/roms/平台游戏/Kaiketsu Yanchamaru 2 - Karakuri Land (J).nes",
       category: "平台游戏",
@@ -7699,6 +8661,7 @@ const config = {
       players: "2",
     },
     1112: {
+      sortOrder: 1963,
       name: "Kaiketsu Yanchamaru 3 - Taiketsu! Zouringen （J）",
       url: "/roms/平台游戏/Kaiketsu Yanchamaru 3 - Taiketsu! Zouringen (J).nes",
       category: "平台游戏",
@@ -7707,6 +8670,7 @@ const config = {
       players: "2",
     },
     1113: {
+      sortOrder: 1964,
       name: "Kame No Ongaeshi - Urashima Densetsu （J）",
       url: "/roms/平台游戏/Kame No Ongaeshi - Urashima Densetsu (J).nes",
       category: "平台游戏",
@@ -7715,6 +8679,7 @@ const config = {
       players: "2",
     },
     1114: {
+      sortOrder: 1965,
       name: "Kamen Rider Kurabu （J）",
       url: "/roms/平台游戏/Kamen Rider Kurabu (J).nes",
       category: "平台游戏",
@@ -7723,6 +8688,7 @@ const config = {
       players: "2",
     },
     1115: {
+      sortOrder: 1966,
       name: "Kamen Rider SD - Guranshukkaa No Yabou （J）",
       url: "/roms/平台游戏/Kamen Rider SD - Guranshukkaa No Yabou (J).nes",
       category: "平台游戏",
@@ -7731,6 +8697,7 @@ const config = {
       players: "2",
     },
     1116: {
+      sortOrder: 1967,
       name: "kamikaze",
       url: "/roms/平台游戏/kamikaze.nes",
       category: "平台游戏",
@@ -7739,6 +8706,7 @@ const config = {
       players: "2",
     },
     1117: {
+      sortOrder: 1968,
       name: "kamikaze2",
       url: "/roms/平台游戏/kamikaze2.nes",
       category: "平台游戏",
@@ -7747,6 +8715,7 @@ const config = {
       players: "2",
     },
     1118: {
+      sortOrder: 1969,
       name: "kamikaze3",
       url: "/roms/平台游戏/kamikaze3.nes",
       category: "平台游戏",
@@ -7755,6 +8724,7 @@ const config = {
       players: "2",
     },
     1119: {
+      sortOrder: 1970,
       name: "Karakuri Kendouden - Musashi Road （J）",
       url: "/roms/平台游戏/Karakuri Kendouden - Musashi Road (J).nes",
       category: "平台游戏",
@@ -7763,6 +8733,7 @@ const config = {
       players: "2",
     },
     1120: {
+      sortOrder: 1971,
       name: "Karate Champ （U）",
       url: "/roms/平台游戏/Karate Champ (U).nes",
       category: "平台游戏",
@@ -7771,6 +8742,7 @@ const config = {
       players: "2",
     },
     1121: {
+      sortOrder: 1972,
       name: "Karateka （J）",
       url: "/roms/平台游戏/Karateka (J).nes",
       category: "平台游戏",
@@ -7779,6 +8751,7 @@ const config = {
       players: "2",
     },
     1124: {
+      sortOrder: 1973,
       name: "kati",
       url: "/roms/平台游戏/kati.nes",
       category: "平台游戏",
@@ -7787,6 +8760,7 @@ const config = {
       players: "2",
     },
     1125: {
+      sortOrder: 1974,
       name: "Katteni Shirokuma （J）",
       url: "/roms/平台游戏/Katteni Shirokuma (J).nes",
       category: "平台游戏",
@@ -7795,6 +8769,7 @@ const config = {
       players: "2",
     },
     1126: {
+      sortOrder: 1975,
       name: "Keroppi To Keroriinu No Splash Bomb! （J）",
       url: "/roms/平台游戏/Keroppi To Keroriinu No Splash Bomb! (J).nes",
       category: "平台游戏",
@@ -7803,6 +8778,7 @@ const config = {
       players: "2",
     },
     1128: {
+      sortOrder: 1976,
       name: "King of Kings （J）",
       url: "/roms/平台游戏/King of Kings (J).nes",
       category: "平台游戏",
@@ -7811,6 +8787,7 @@ const config = {
       players: "2",
     },
     1129: {
+      sortOrder: 1977,
       name: "King of Kings, The （Ver 1_3） （U）",
       url: "/roms/平台游戏/King of Kings, The (Ver 1_3) (U).nes",
       category: "平台游戏",
@@ -7819,6 +8796,7 @@ const config = {
       players: "2",
     },
     1130: {
+      sortOrder: 1978,
       name: "King's Knight （J）",
       url: "/roms/平台游戏/King's Knight (J).nes",
       category: "平台游戏",
@@ -7827,6 +8805,7 @@ const config = {
       players: "2",
     },
     1131: {
+      sortOrder: 1979,
       name: "King's Quest V （U）",
       url: "/roms/平台游戏/King's Quest V (U).nes",
       category: "平台游戏",
@@ -7835,6 +8814,7 @@ const config = {
       players: "2",
     },
     1132: {
+      sortOrder: 1980,
       name: "kingring",
       url: "/roms/平台游戏/kingring.nes",
       category: "平台游戏",
@@ -7843,6 +8823,7 @@ const config = {
       players: "2",
     },
     1133: {
+      sortOrder: 1981,
       name: "kiniku",
       url: "/roms/平台游戏/kiniku.nes",
       category: "平台游戏",
@@ -7851,6 +8832,7 @@ const config = {
       players: "2",
     },
     1134: {
+      sortOrder: 1982,
       name: "Kinnikuman - Muscle Tag Match （J）",
       url: "/roms/平台游戏/Kinnikuman - Muscle Tag Match (J).nes",
       category: "平台游戏",
@@ -7859,6 +8841,7 @@ const config = {
       players: "2",
     },
     1136: {
+      sortOrder: 1983,
       name: "Kiteretsu Daihyakka （J）",
       url: "/roms/平台游戏/Kiteretsu Daihyakka (J).nes",
       category: "平台游戏",
@@ -7867,6 +8850,7 @@ const config = {
       players: "2",
     },
     1137: {
+      sortOrder: 1984,
       name: "Kiwi Kraze （U）",
       url: "/roms/平台游戏/Kiwi Kraze (U).nes",
       category: "平台游戏",
@@ -7875,6 +8859,7 @@ const config = {
       players: "2",
     },
     1138: {
+      sortOrder: 1985,
       name: "Knight Rider （U）",
       url: "/roms/平台游戏/Knight Rider (U).nes",
       category: "平台游戏",
@@ -7883,6 +8868,7 @@ const config = {
       players: "2",
     },
     1139: {
+      sortOrder: 1986,
       name: "kof96",
       url: "/roms/平台游戏/kof96.nes",
       category: "平台游戏",
@@ -7891,6 +8877,7 @@ const config = {
       players: "2",
     },
     1140: {
+      sortOrder: 1987,
       name: "Konami Hyper Soccer （E）",
       url: "/roms/体育游戏/Konami Hyper Soccer (E).nes",
       category: "体育游戏",
@@ -7899,6 +8886,7 @@ const config = {
       players: "2",
     },
     1142: {
+      sortOrder: 1988,
       name: "konami2",
       url: "/roms/平台游戏/konami2.nes",
       category: "平台游戏",
@@ -7907,6 +8895,7 @@ const config = {
       players: "2",
     },
     1143: {
+      sortOrder: 1989,
       name: "konamisp",
       url: "/roms/平台游戏/konamisp.nes",
       category: "平台游戏",
@@ -7915,6 +8904,7 @@ const config = {
       players: "2",
     },
     1144: {
+      sortOrder: 1990,
       name: "Koushien （J）",
       url: "/roms/平台游戏/Koushien (J).nes",
       category: "平台游戏",
@@ -7923,6 +8913,7 @@ const config = {
       players: "2",
     },
     1145: {
+      sortOrder: 1991,
       name: "Krazy Kreatures （Unl） （U）",
       url: "/roms/平台游戏/Krazy Kreatures (Unl) (U).nes",
       category: "平台游戏",
@@ -7931,6 +8922,7 @@ const config = {
       players: "2",
     },
     1146: {
+      sortOrder: 1992,
       name: "Krion Conquest, The （U）",
       url: "/roms/平台游戏/Krion Conquest, The (U).nes",
       category: "平台游戏",
@@ -7939,6 +8931,7 @@ const config = {
       players: "2",
     },
     1147: {
+      sortOrder: 1993,
       name: "Kujaku Ou （J）",
       url: "/roms/平台游戏/Kujaku Ou (J).nes",
       category: "平台游戏",
@@ -7947,6 +8940,7 @@ const config = {
       players: "2",
     },
     1148: {
+      sortOrder: 1994,
       name: "Kujaku Ou 2 （J）",
       url: "/roms/平台游戏/Kujaku Ou 2 (J).nes",
       category: "平台游戏",
@@ -7955,6 +8949,7 @@ const config = {
       players: "2",
     },
     1149: {
+      sortOrder: 1995,
       name: "Kyonshiizu 2 （J）",
       url: "/roms/平台游戏/Kyonshiizu 2 (J).nes",
       category: "平台游戏",
@@ -7963,6 +8958,7 @@ const config = {
       players: "2",
     },
     1150: {
+      sortOrder: 1996,
       name: "Kyoro Chan Land （J）",
       url: "/roms/平台游戏/Kyoro Chan Land (J).nes",
       category: "平台游戏",
@@ -7971,6 +8967,7 @@ const config = {
       players: "2",
     },
     1151: {
+      sortOrder: 1997,
       name: "Kyouryuu Sentai Juranger （J）",
       url: "/roms/平台游戏/Kyouryuu Sentai Juranger (J).nes",
       category: "平台游戏",
@@ -7979,6 +8976,7 @@ const config = {
       players: "2",
     },
     1152: {
+      sortOrder: 1998,
       name: "Kyuukyoku Harikiri Koushien （J）",
       url: "/roms/平台游戏/Kyuukyoku Harikiri Koushien (J).nes",
       category: "平台游戏",
@@ -7987,6 +8985,7 @@ const config = {
       players: "2",
     },
     1153: {
+      sortOrder: 1999,
       name: "Kyuukyoku Harikiri Stadium '88 （J）",
       url: "/roms/平台游戏/Kyuukyoku Harikiri Stadium '88 (J).nes",
       category: "平台游戏",
@@ -7995,6 +8994,7 @@ const config = {
       players: "2",
     },
     1154: {
+      sortOrder: 2000,
       name: "Kyuukyoku Harikiri Stadium - Heisei Gannen Ban （J）",
       url: "/roms/平台游戏/Kyuukyoku Harikiri Stadium - Heisei Gannen Ban (J).nes",
       category: "平台游戏",
@@ -8003,6 +9003,7 @@ const config = {
       players: "2",
     },
     1155: {
+      sortOrder: 2001,
       name: "Kyuukyoku Harikiri Stadium 3 （J）",
       url: "/roms/体育游戏/Kyuukyoku Harikiri Stadium 3 (J).nes",
       category: "体育游戏",
@@ -8011,6 +9012,7 @@ const config = {
       players: "2",
     },
     1156: {
+      sortOrder: 2002,
       name: "L'Empereur （J）",
       url: "/roms/平台游戏/L'Empereur (J).nes",
       category: "平台游戏",
@@ -8019,6 +9021,7 @@ const config = {
       players: "2",
     },
     1157: {
+      sortOrder: 2003,
       name: "Last Action Hero （U）",
       url: "/roms/平台游戏/Last Action Hero (U).nes",
       category: "平台游戏",
@@ -8027,6 +9030,7 @@ const config = {
       players: "2",
     },
     1158: {
+      sortOrder: 2004,
       name: "Last Ninja, The （U）",
       url: "/roms/平台游戏/Last Ninja, The (U).nes",
       category: "平台游戏",
@@ -8035,6 +9039,7 @@ const config = {
       players: "2",
     },
     1159: {
+      sortOrder: 2005,
       name: "Last Starfighter, The （U）",
       url: "/roms/平台游戏/Last Starfighter, The (U).nes",
       category: "平台游戏",
@@ -8043,6 +9048,7 @@ const config = {
       players: "2",
     },
     1160: {
+      sortOrder: 2006,
       name: "Law of the West （J） （FMG Pirate） [p]",
       url: "/roms/平台游戏/Law of the West (J) (FMG Pirate) [p].nes",
       category: "平台游戏",
@@ -8051,6 +9057,7 @@ const config = {
       players: "2",
     },
     1161: {
+      sortOrder: 2007,
       name: "Layla （J）",
       url: "/roms/平台游戏/Layla (J).nes",
       category: "平台游戏",
@@ -8059,6 +9066,7 @@ const config = {
       players: "2",
     },
     1163: {
+      sortOrder: 2008,
       name: "Legend of Prince Valiant, The （E）",
       url: "/roms/平台游戏/Legend of Prince Valiant, The (E).nes",
       category: "平台游戏",
@@ -8067,6 +9075,7 @@ const config = {
       players: "2",
     },
     1164: {
+      sortOrder: 2009,
       name: "Lethal Weapon （U）",
       url: "/roms/平台游戏/Lethal Weapon (U).nes",
       category: "平台游戏",
@@ -8075,6 +9084,7 @@ const config = {
       players: "2",
     },
     1168: {
+      sortOrder: 2010,
       name: "Little Magic （J）",
       url: "/roms/平台游戏/Little Magic (J).nes",
       category: "平台游戏",
@@ -8083,6 +9093,7 @@ const config = {
       players: "2",
     },
     1169: {
+      sortOrder: 2011,
       name: "Little Mermaid - Ou Hime （J）",
       url: "/roms/平台游戏/Little Mermaid - Ou Hime (J).nes",
       category: "平台游戏",
@@ -8091,6 +9102,7 @@ const config = {
       players: "2",
     },
     1170: {
+      sortOrder: 2012,
       name: "Little Samson （U）",
       url: "/roms/平台游戏/Little Samson (U).nes",
       category: "平台游戏",
@@ -8099,6 +9111,7 @@ const config = {
       players: "2",
     },
     1171: {
+      sortOrder: 2013,
       name: "Live in Power Bowl - TM Network （J）",
       url: "/roms/平台游戏/Live in Power Bowl - TM Network (J).nes",
       category: "平台游戏",
@@ -8107,6 +9120,7 @@ const config = {
       players: "2",
     },
     1175: {
+      sortOrder: 2014,
       name: "Lord of King, The （J）",
       url: "/roms/平台游戏/Lord of King, The (J).nes",
       category: "平台游戏",
@@ -8115,6 +9129,7 @@ const config = {
       players: "2",
     },
     1176: {
+      sortOrder: 2015,
       name: "Lost Word of Jenny （J）",
       url: "/roms/平台游戏/Lost Word of Jenny (J).nes",
       category: "平台游戏",
@@ -8123,6 +9138,7 @@ const config = {
       players: "2",
     },
     1178: {
+      sortOrder: 2016,
       name: "lunar pool （c）",
       url: "/roms/平台游戏/lunar pool (c).nes",
       category: "平台游戏",
@@ -8131,6 +9147,7 @@ const config = {
       players: "2",
     },
     1179: {
+      sortOrder: 2017,
       name: "Lupin Sansei - Pandora No Isan （J）",
       url: "/roms/平台游戏/Lupin Sansei - Pandora No Isan (J).nes",
       category: "平台游戏",
@@ -8139,6 +9156,7 @@ const config = {
       players: "2",
     },
     1180: {
+      sortOrder: 2018,
       name: "lyxz",
       url: "/roms/平台游戏/lyxz.nes",
       category: "平台游戏",
@@ -8147,6 +9165,7 @@ const config = {
       players: "2",
     },
     1181: {
+      sortOrder: 2019,
       name: "m-tank",
       url: "/roms/平台游戏/m-tank.nes",
       category: "平台游戏",
@@ -8155,6 +9174,7 @@ const config = {
       players: "2",
     },
     1182: {
+      sortOrder: 2020,
       name: "Maajan （J）",
       url: "/roms/平台游戏/Maajan (J).nes",
       category: "平台游戏",
@@ -8163,6 +9183,7 @@ const config = {
       players: "2",
     },
     1183: {
+      sortOrder: 2021,
       name: "Maajan Kurabu - Nagatachou （J）",
       url: "/roms/平台游戏/Maajan Kurabu - Nagatachou (J).nes",
       category: "平台游戏",
@@ -8171,6 +9192,7 @@ const config = {
       players: "2",
     },
     1185: {
+      sortOrder: 2022,
       name: "Magic Candle, The （J）",
       url: "/roms/平台游戏/Magic Candle, The (J).nes",
       category: "平台游戏",
@@ -8179,6 +9201,7 @@ const config = {
       players: "2",
     },
     1186: {
+      sortOrder: 2023,
       name: "Magic Darts （J）",
       url: "/roms/平台游戏/Magic Darts (J).nes",
       category: "平台游戏",
@@ -8187,6 +9210,7 @@ const config = {
       players: "2",
     },
     1187: {
+      sortOrder: 2024,
       name: "Magical Doropie （J）",
       url: "/roms/平台游戏/Magical Doropie (J).nes",
       category: "平台游戏",
@@ -8195,6 +9219,7 @@ const config = {
       players: "2",
     },
     1188: {
+      sortOrder: 2025,
       name: "Magical Taruruuto Kun - Fantastic World （J）",
       url: "/roms/平台游戏/Magical Taruruuto Kun - Fantastic World (J).nes",
       category: "平台游戏",
@@ -8203,6 +9228,7 @@ const config = {
       players: "2",
     },
     1189: {
+      sortOrder: 2026,
       name: "Magical Taruruuto Kun 2 - Mahou Daibouken （J）",
       url: "/roms/平台游戏/Magical Taruruuto Kun 2 - Mahou Daibouken (J).nes",
       category: "平台游戏",
@@ -8211,6 +9237,7 @@ const config = {
       players: "2",
     },
     1190: {
+      sortOrder: 2027,
       name: "MagicalMathematics（C.A.I）",
       url: "/roms/平台游戏/MagicalMathematics(C.A.I).nes",
       category: "平台游戏",
@@ -8219,6 +9246,7 @@ const config = {
       players: "2",
     },
     1192: {
+      sortOrder: 2028,
       name: "Magmax （J）",
       url: "/roms/平台游戏/Magmax (J).nes",
       category: "平台游戏",
@@ -8227,6 +9255,7 @@ const config = {
       players: "2",
     },
     1193: {
+      sortOrder: 2029,
       name: "Magnum Kikiippatsu （J）",
       url: "/roms/平台游戏/Magnum Kikiippatsu (J).nes",
       category: "平台游戏",
@@ -8235,6 +9264,7 @@ const config = {
       players: "2",
     },
     1194: {
+      sortOrder: 2030,
       name: "Maharaja （J）",
       url: "/roms/平台游戏/Maharaja (J).nes",
       category: "平台游戏",
@@ -8243,6 +9273,7 @@ const config = {
       players: "2",
     },
     1195: {
+      sortOrder: 2031,
       name: "Mahou No Princess Minky Momo （J）",
       url: "/roms/平台游戏/Mahou No Princess Minky Momo (J).nes",
       category: "平台游戏",
@@ -8251,6 +9282,7 @@ const config = {
       players: "2",
     },
     1196: {
+      sortOrder: 2032,
       name: "Maison Ikkoku （J）",
       url: "/roms/平台游戏/Maison Ikkoku (J).nes",
       category: "平台游戏",
@@ -8259,6 +9291,7 @@ const config = {
       players: "2",
     },
     1197: {
+      sortOrder: 2033,
       name: "Majaventure - Maajan Senki （J）",
       url: "/roms/平台游戏/Majaventure - Maajan Senki (J).nes",
       category: "平台游戏",
@@ -8267,6 +9300,7 @@ const config = {
       players: "2",
     },
     1198: {
+      sortOrder: 2034,
       name: "Major League （J）",
       url: "/roms/平台游戏/Major League (J).nes",
       category: "平台游戏",
@@ -8275,6 +9309,7 @@ const config = {
       players: "2",
     },
     1199: {
+      sortOrder: 2035,
       name: "Makaimura （J）",
       url: "/roms/动作游戏/Makaimura (J).nes",
       category: "动作游戏",
@@ -8283,6 +9318,7 @@ const config = {
       players: "1",
     },
     1200: {
+      sortOrder: 2036,
       name: "mao",
       url: "/roms/动作游戏/mao.nes",
       category: "动作游戏",
@@ -8291,6 +9327,7 @@ const config = {
       players: "1",
     },
     1201: {
+      sortOrder: 2037,
       name: "Mappy （J）",
       url: "/roms/动作游戏/Mappy (J).nes",
       category: "动作游戏",
@@ -8299,6 +9336,7 @@ const config = {
       players: "1",
     },
     1202: {
+      sortOrder: 2038,
       name: "Mappy Kids （J）",
       url: "/roms/动作游戏/Mappy Kids (J).nes",
       category: "动作游戏",
@@ -8307,6 +9345,7 @@ const config = {
       players: "1",
     },
     1203: {
+      sortOrder: 2039,
       name: "Mappy-Land （J）",
       url: "/roms/动作游戏/Mappy-Land (J).nes",
       category: "动作游戏",
@@ -8315,6 +9354,7 @@ const config = {
       players: "1",
     },
     1204: {
+      sortOrder: 2040,
       name: "Mario Bros （JU）",
       url: "/roms/平台游戏/Mario Bros (JU).nes",
       category: "平台游戏",
@@ -8323,6 +9363,7 @@ const config = {
       players: "2",
     },
     1208: {
+      sortOrder: 2041,
       name: "Mashou （J）",
       url: "/roms/平台游戏/Mashou (J).nes",
       category: "平台游戏",
@@ -8331,6 +9372,7 @@ const config = {
       players: "2",
     },
     1210: {
+      sortOrder: 2042,
       name: "Matendouji （J）",
       url: "/roms/平台游戏/Matendouji (J).nes",
       category: "平台游戏",
@@ -8339,6 +9381,7 @@ const config = {
       players: "2",
     },
     1211: {
+      sortOrder: 2043,
       name: "Matsumoto Tooru No Kabushiki Hisshougaku （J）",
       url: "/roms/平台游戏/Matsumoto Tooru No Kabushiki Hisshougaku (J).nes",
       category: "平台游戏",
@@ -8347,6 +9390,7 @@ const config = {
       players: "2",
     },
     1212: {
+      sortOrder: 2044,
       name: "Matsumoto Tooru No Kabushiki Hisshougaku 2 （J）",
       url: "/roms/平台游戏/Matsumoto Tooru No Kabushiki Hisshougaku 2 (J).nes",
       category: "平台游戏",
@@ -8355,6 +9399,7 @@ const config = {
       players: "2",
     },
     1213: {
+      sortOrder: 2045,
       name: "Max Warrior - Wakusei Kaigenrei （J）",
       url: "/roms/平台游戏/Max Warrior - Wakusei Kaigenrei (J).nes",
       category: "平台游戏",
@@ -8363,6 +9408,7 @@ const config = {
       players: "2",
     },
     1216: {
+      sortOrder: 2046,
       name: "Meijiishin （J）",
       url: "/roms/平台游戏/Meijiishin (J).nes",
       category: "平台游戏",
@@ -8371,6 +9417,7 @@ const config = {
       players: "2",
     },
     1217: {
+      sortOrder: 2047,
       name: "Meikyuujima （J）",
       url: "/roms/平台游戏/Meikyuujima (J).nes",
       category: "平台游戏",
@@ -8379,6 +9426,7 @@ const config = {
       players: "2",
     },
     1218: {
+      sortOrder: 2048,
       name: "Metal Fighter （Unl） （Joy Van） （Asia）",
       url: "/roms/动作游戏/Metal Fighter (Unl) (Joy Van) (Asia).nes",
       category: "动作游戏",
@@ -8387,6 +9435,7 @@ const config = {
       players: "1",
     },
     1219: {
+      sortOrder: 2049,
       name: "Metal Gear （J）",
       url: "/roms/动作冒险/Metal Gear (J).nes",
       category: "动作冒险",
@@ -8395,6 +9444,7 @@ const config = {
       players: "1",
     },
     1220: {
+      sortOrder: 2050,
       name: "Metal Gear （U）",
       url: "/roms/动作冒险/Metal Gear (U).nes",
       category: "动作冒险",
@@ -8403,6 +9453,7 @@ const config = {
       players: "1",
     },
     1221: {
+      sortOrder: 2051,
       name: "Metal Storm （J）",
       url: "/roms/动作游戏/Metal Storm (J).nes",
       category: "动作游戏",
@@ -8411,6 +9462,7 @@ const config = {
       players: "1",
     },
     1224: {
+      sortOrder: 2052,
       name: "Metro-Cross （J）",
       url: "/roms/平台游戏/Metro-Cross (J).nes",
       category: "平台游戏",
@@ -8419,6 +9471,7 @@ const config = {
       players: "2",
     },
     1226: {
+      sortOrder: 2053,
       name: "Mezase Pachi Pro - Pachio Kun （J）",
       url: "/roms/益智游戏/Mezase Pachi Pro - Pachio Kun (J).nes",
       category: "益智游戏",
@@ -8427,6 +9480,7 @@ const config = {
       players: "1",
     },
     1227: {
+      sortOrder: 2054,
       name: "Mezase Top Pro - Green Ni Kakeru Yume （J）",
       url: "/roms/平台游戏/Mezase Top Pro - Green Ni Kakeru Yume (J).nes",
       category: "平台游戏",
@@ -8435,6 +9489,7 @@ const config = {
       players: "2",
     },
     1228: {
+      sortOrder: 2055,
       name: "mf2",
       url: "/roms/平台游戏/mf2.nes",
       category: "平台游戏",
@@ -8443,6 +9498,7 @@ const config = {
       players: "2",
     },
     1229: {
+      sortOrder: 2056,
       name: "Mickey Mouse 3 - Yume Fuusen （J）",
       url: "/roms/平台游戏/Mickey Mouse 3 - Yume Fuusen (J).nes",
       category: "平台游戏",
@@ -8451,6 +9507,7 @@ const config = {
       players: "1",
     },
     1230: {
+      sortOrder: 2057,
       name: "Mickey's Adventures in Numberland （U）",
       url: "/roms/平台游戏/Mickey's Adventures in Numberland (U).nes",
       category: "平台游戏",
@@ -8459,6 +9516,7 @@ const config = {
       players: "1",
     },
     1231: {
+      sortOrder: 2058,
       name: "Mickey's Safari in Letterland （U）",
       url: "/roms/平台游戏/Mickey's Safari in Letterland (U).nes",
       category: "平台游戏",
@@ -8467,6 +9525,7 @@ const config = {
       players: "1",
     },
     1232: {
+      sortOrder: 2059,
       name: "Middle School English II （Sachen） （Unl）",
       url: "/roms/平台游戏/Middle School English II (Sachen) (Unl).nes",
       category: "平台游戏",
@@ -8475,6 +9534,7 @@ const config = {
       players: "2",
     },
     1233: {
+      sortOrder: 2060,
       name: "Might & Magic （J）",
       url: "/roms/平台游戏/Might & Magic (J).nes",
       category: "平台游戏",
@@ -8483,6 +9543,7 @@ const config = {
       players: "2",
     },
     1234: {
+      sortOrder: 2061,
       name: "mikey",
       url: "/roms/平台游戏/mikey.nes",
       category: "平台游戏",
@@ -8491,6 +9552,7 @@ const config = {
       players: "2",
     },
     1235: {
+      sortOrder: 2062,
       name: "Mini Putt （J）",
       url: "/roms/平台游戏/Mini Putt (J).nes",
       category: "平台游戏",
@@ -8499,6 +9561,7 @@ const config = {
       players: "2",
     },
     1236: {
+      sortOrder: 2063,
       name: "Minna No Taabou No Nakayoshi Daisakusen （J）",
       url: "/roms/平台游戏/Minna No Taabou No Nakayoshi Daisakusen (J).nes",
       category: "平台游戏",
@@ -8507,6 +9570,7 @@ const config = {
       players: "2",
     },
     1237: {
+      sortOrder: 2064,
       name: "Mirai Sensei - Lios （J）",
       url: "/roms/平台游戏/Mirai Sensei - Lios (J).nes",
       category: "平台游戏",
@@ -8515,6 +9579,7 @@ const config = {
       players: "2",
     },
     1238: {
+      sortOrder: 2065,
       name: "Mirai Shinwa Jarvas （J）",
       url: "/roms/平台游戏/Mirai Shinwa Jarvas (J).nes",
       category: "平台游戏",
@@ -8523,6 +9588,7 @@ const config = {
       players: "2",
     },
     1241: {
+      sortOrder: 2066,
       name: "Mississippi Satsujin Jiken （J）",
       url: "/roms/平台游戏/Mississippi Satsujin Jiken (J).nes",
       category: "平台游戏",
@@ -8531,6 +9597,7 @@ const config = {
       players: "2",
     },
     1242: {
+      sortOrder: 2067,
       name: "Mito Koumon （J）",
       url: "/roms/平台游戏/Mito Koumon (J).nes",
       category: "平台游戏",
@@ -8539,6 +9606,7 @@ const config = {
       players: "2",
     },
     1243: {
+      sortOrder: 2068,
       name: "Mito Koumon 2 （J）",
       url: "/roms/平台游戏/Mito Koumon 2 (J).nes",
       category: "平台游戏",
@@ -8547,6 +9615,7 @@ const config = {
       players: "2",
     },
     1244: {
+      sortOrder: 2069,
       name: "Mizushima Shinji No Daikoushien （J）",
       url: "/roms/平台游戏/Mizushima Shinji No Daikoushien (J).nes",
       category: "平台游戏",
@@ -8555,6 +9624,7 @@ const config = {
       players: "2",
     },
     1245: {
+      sortOrder: 2070,
       name: "Moai Kun （J）",
       url: "/roms/平台游戏/Moai Kun (J).nes",
       category: "平台游戏",
@@ -8563,6 +9633,7 @@ const config = {
       players: "2",
     },
     1246: {
+      sortOrder: 2071,
       name: "Moe Pro '90 - Kandouhen （J）",
       url: "/roms/平台游戏/Moe Pro '90 - Kandouhen (J).nes",
       category: "平台游戏",
@@ -8571,6 +9642,7 @@ const config = {
       players: "2",
     },
     1247: {
+      sortOrder: 2072,
       name: "Moe Pro! Saikyouhen （J）",
       url: "/roms/平台游戏/Moe Pro! Saikyouhen (J).nes",
       category: "平台游戏",
@@ -8579,6 +9651,7 @@ const config = {
       players: "2",
     },
     1248: {
+      sortOrder: 2073,
       name: "Moero!! Pro Yakyuu '88 Ketteihen （J）",
       url: "/roms/平台游戏/Moero!! Pro Yakyuu '88 Ketteihen (J).nes",
       category: "平台游戏",
@@ -8587,6 +9660,7 @@ const config = {
       players: "2",
     },
     1249: {
+      sortOrder: 2074,
       name: "Moero!! Pro Yakyuu （J）",
       url: "/roms/平台游戏/Moero!! Pro Yakyuu (J).nes",
       category: "平台游戏",
@@ -8595,6 +9669,7 @@ const config = {
       players: "2",
     },
     1250: {
+      sortOrder: 2075,
       name: "Moeru! Oniisan （J）",
       url: "/roms/平台游戏/Moeru! Oniisan (J).nes",
       category: "平台游戏",
@@ -8603,6 +9678,7 @@ const config = {
       players: "2",
     },
     1251: {
+      sortOrder: 2076,
       name: "Momotarou Densetsu （J）",
       url: "/roms/平台游戏/Momotarou Densetsu (J).nes",
       category: "平台游戏",
@@ -8611,6 +9687,7 @@ const config = {
       players: "2",
     },
     1252: {
+      sortOrder: 2077,
       name: "Momotarou Densetsu Gaiden （J）",
       url: "/roms/平台游戏/Momotarou Densetsu Gaiden (J).nes",
       category: "平台游戏",
@@ -8619,6 +9696,7 @@ const config = {
       players: "2",
     },
     1253: {
+      sortOrder: 2078,
       name: "Momotarou Dentetsu （J）",
       url: "/roms/平台游戏/Momotarou Dentetsu (J).nes",
       category: "平台游戏",
@@ -8627,6 +9705,7 @@ const config = {
       players: "2",
     },
     1254: {
+      sortOrder: 2079,
       name: "Money Game 2 - Kabuto Chou No Kiseki, The （J）",
       url: "/roms/平台游戏/Money Game 2 - Kabuto Chou No Kiseki, The (J).nes",
       category: "平台游戏",
@@ -8635,6 +9714,7 @@ const config = {
       players: "2",
     },
     1255: {
+      sortOrder: 2080,
       name: "Money Game, The （J）",
       url: "/roms/平台游戏/Money Game, The (J).nes",
       category: "平台游戏",
@@ -8643,6 +9723,7 @@ const config = {
       players: "2",
     },
     1256: {
+      sortOrder: 2081,
       name: "Monopoly （J）",
       url: "/roms/桌面游戏/Monopoly (J).nes",
       category: "桌面游戏",
@@ -8651,6 +9732,7 @@ const config = {
       players: "4",
     },
     1258: {
+      sortOrder: 2082,
       name: "monsterschool",
       url: "/roms/平台游戏/monsterschool.nes",
       category: "平台游戏",
@@ -8659,6 +9741,7 @@ const config = {
       players: "2",
     },
     1259: {
+      sortOrder: 2083,
       name: "Moon Crystal （English v1_0）",
       url: "/roms/平台游戏/Moon Crystal (English v1_0).nes",
       category: "平台游戏",
@@ -8667,6 +9750,7 @@ const config = {
       players: "2",
     },
     1260: {
+      sortOrder: 2084,
       name: "Mortal Kombat 3 （Pirate）",
       url: "/roms/格斗游戏/Mortal Kombat 3 (Pirate).nes",
       category: "格斗游戏",
@@ -8675,6 +9759,7 @@ const config = {
       players: "2",
     },
     1261: {
+      sortOrder: 2085,
       name: "Mortal Kombat 3 - Special 56 Peoples （UNL）",
       url: "/roms/格斗游戏/Mortal Kombat 3 - Special 56 Peoples (UNL).nes",
       category: "格斗游戏",
@@ -8683,6 +9768,7 @@ const config = {
       players: "2",
     },
     1263: {
+      sortOrder: 2086,
       name: "Mortal Kombat Trilogy （Pirate）",
       url: "/roms/格斗游戏/Mortal Kombat Trilogy (Pirate).nes",
       category: "格斗游戏",
@@ -8691,6 +9777,7 @@ const config = {
       players: "2",
     },
     1264: {
+      sortOrder: 2087,
       name: "mortal_kombat_v1996_turbo_30_peoples",
       url: "/roms/平台游戏/mortal_kombat_v1996_turbo_30_peoples.nes",
       category: "平台游戏",
@@ -8699,6 +9786,7 @@ const config = {
       players: "2",
     },
     1265: {
+      sortOrder: 2088,
       name: "moshenfashicn",
       url: "/roms/平台游戏/moshenfashicn.nes",
       category: "平台游戏",
@@ -8707,6 +9795,7 @@ const config = {
       players: "2",
     },
     1266: {
+      sortOrder: 2089,
       name: "Motocross Champion （J）",
       url: "/roms/平台游戏/Motocross Champion (J).nes",
       category: "平台游戏",
@@ -8715,6 +9804,7 @@ const config = {
       players: "2",
     },
     1267: {
+      sortOrder: 2090,
       name: "motor",
       url: "/roms/平台游戏/motor.nes",
       category: "平台游戏",
@@ -8723,6 +9813,7 @@ const config = {
       players: "2",
     },
     1269: {
+      sortOrder: 2091,
       name: "Mottomo Abunai Deka （J）",
       url: "/roms/平台游戏/Mottomo Abunai Deka (J).nes",
       category: "平台游戏",
@@ -8731,6 +9822,7 @@ const config = {
       players: "2",
     },
     1270: {
+      sortOrder: 2092,
       name: "Mouryou Senki Madara （J）",
       url: "/roms/平台游戏/Mouryou Senki Madara (J).nes",
       category: "平台游戏",
@@ -8739,6 +9831,7 @@ const config = {
       players: "2",
     },
     1273: {
+      sortOrder: 2093,
       name: "Murder Club （J）",
       url: "/roms/平台游戏/Murder Club (J).nes",
       category: "平台游戏",
@@ -8747,6 +9840,7 @@ const config = {
       players: "2",
     },
     1274: {
+      sortOrder: 2094,
       name: "Musashi No Bouken （J）",
       url: "/roms/平台游戏/Musashi No Bouken (J).nes",
       category: "平台游戏",
@@ -8755,6 +9849,7 @@ const config = {
       players: "2",
     },
     1275: {
+      sortOrder: 2095,
       name: "Musashi No Ken （J）",
       url: "/roms/平台游戏/Musashi No Ken (J).nes",
       category: "平台游戏",
@@ -8763,6 +9858,7 @@ const config = {
       players: "2",
     },
     1276: {
+      sortOrder: 2096,
       name: "My Life My Love - Boku No Yume - Watashi No Negai （J）",
       url: "/roms/平台游戏/My Life My Love - Boku No Yume - Watashi No Negai (J).nes",
       category: "平台游戏",
@@ -8771,6 +9867,7 @@ const config = {
       players: "2",
     },
     1277: {
+      sortOrder: 2097,
       name: "Nagagutsu Wo Haita Neko （J）",
       url: "/roms/平台游戏/Nagagutsu Wo Haita Neko (J).nes",
       category: "平台游戏",
@@ -8779,6 +9876,7 @@ const config = {
       players: "2",
     },
     1278: {
+      sortOrder: 2098,
       name: "Naitou 9 Dan - Shougi Hiden （J）",
       url: "/roms/平台游戏/Naitou 9 Dan - Shougi Hiden (J).nes",
       category: "平台游戏",
@@ -8787,6 +9885,7 @@ const config = {
       players: "2",
     },
     1279: {
+      sortOrder: 2099,
       name: "Nakajima Satoru F-1 Hero （J）",
       url: "/roms/平台游戏/Nakajima Satoru F-1 Hero (J).nes",
       category: "平台游戏",
@@ -8795,6 +9894,7 @@ const config = {
       players: "2",
     },
     1280: {
+      sortOrder: 2100,
       name: "Nakajima Satoru F-1 Hero 2 （J）",
       url: "/roms/平台游戏/Nakajima Satoru F-1 Hero 2 (J).nes",
       category: "平台游戏",
@@ -8803,6 +9903,7 @@ const config = {
       players: "2",
     },
     1281: {
+      sortOrder: 2101,
       name: "Napoleon Senki （J）",
       url: "/roms/平台游戏/Napoleon Senki (J).nes",
       category: "平台游戏",
@@ -8811,6 +9912,7 @@ const config = {
       players: "2",
     },
     1282: {
+      sortOrder: 2102,
       name: "NARC （U）",
       url: "/roms/动作游戏/NARC (U).nes",
       category: "动作游戏",
@@ -8819,6 +9921,7 @@ const config = {
       players: "2",
     },
     1283: {
+      sortOrder: 2103,
       name: "Nemo - Pajama Hero （J）",
       url: "/roms/平台游戏/Nemo - Pajama Hero (J).nes",
       category: "平台游戏",
@@ -8827,6 +9930,7 @@ const config = {
       players: "2",
     },
     1284: {
+      sortOrder: 2104,
       name: "Night Arrow",
       url: "/roms/平台游戏/Night Arrow.nes",
       category: "平台游戏",
@@ -8835,6 +9939,7 @@ const config = {
       players: "2",
     },
     1285: {
+      sortOrder: 2105,
       name: "Nightshade （U）",
       url: "/roms/平台游戏/Nightshade (U).nes",
       category: "平台游戏",
@@ -8843,6 +9948,7 @@ const config = {
       players: "2",
     },
     1286: {
+      sortOrder: 2106,
       name: "Ninja Cop Saizou （J）",
       url: "/roms/动作游戏/Ninja Cop Saizou (J).nes",
       category: "动作游戏",
@@ -8851,6 +9957,7 @@ const config = {
       players: "1",
     },
     1287: {
+      sortOrder: 2107,
       name: "Ninja Crusaders （J）",
       url: "/roms/动作游戏/Ninja Crusaders (J).nes",
       category: "动作游戏",
@@ -8859,6 +9966,7 @@ const config = {
       players: "1",
     },
     1288: {
+      sortOrder: 2108,
       name: "Ninja Hattori Kun （J）",
       url: "/roms/动作游戏/Ninja Hattori Kun (J).nes",
       category: "动作游戏",
@@ -8867,6 +9975,7 @@ const config = {
       players: "1",
     },
     1289: {
+      sortOrder: 2109,
       name: "Ninja Jajamaru - Ginga Daisakusen （J）",
       url: "/roms/动作游戏/Ninja Jajamaru - Ginga Daisakusen (J).nes",
       category: "动作游戏",
@@ -8875,6 +9984,7 @@ const config = {
       players: "1",
     },
     1290: {
+      sortOrder: 2110,
       name: "Ninja Jajamaru Kun （Mapper 3） （J）",
       url: "/roms/动作游戏/Ninja Jajamaru Kun (Mapper 3) (J).nes",
       category: "动作游戏",
@@ -8883,6 +9993,7 @@ const config = {
       players: "1",
     },
     1291: {
+      sortOrder: 2111,
       name: "Ninja Kun （J）",
       url: "/roms/动作游戏/Ninja Kun (J).nes",
       category: "动作游戏",
@@ -8891,6 +10002,7 @@ const config = {
       players: "1",
     },
     1292: {
+      sortOrder: 2112,
       name: "Ninja Kun - Ashura No Shou （J）",
       url: "/roms/动作游戏/Ninja Kun - Ashura No Shou (J).nes",
       category: "动作游戏",
@@ -8899,6 +10011,7 @@ const config = {
       players: "1",
     },
     1293: {
+      sortOrder: 2113,
       name: "ninja2",
       url: "/roms/平台游戏/ninja2.nes",
       category: "平台游戏",
@@ -8907,6 +10020,7 @@ const config = {
       players: "2",
     },
     1294: {
+      sortOrder: 2114,
       name: "ninjacat",
       url: "/roms/平台游戏/ninjacat.nes",
       category: "平台游戏",
@@ -8915,6 +10029,7 @@ const config = {
       players: "2",
     },
     1295: {
+      sortOrder: 2115,
       name: "Ninjara Hoi! （J）",
       url: "/roms/动作游戏/Ninjara Hoi! (J).nes",
       category: "动作游戏",
@@ -8923,6 +10038,7 @@ const config = {
       players: "1",
     },
     1296: {
+      sortOrder: 2116,
       name: "Nishimura Kyoutarou Mystery - Blue Train Satsujin Jiken （J）",
       url: "/roms/平台游戏/Nishimura Kyoutarou Mystery - Blue Train Satsujin Jiken (J).nes",
       category: "平台游戏",
@@ -8931,6 +10047,7 @@ const config = {
       players: "2",
     },
     1297: {
+      sortOrder: 2117,
       name: "Nishimura Kyoutarou Mystery - Super Express Satsujin Jiken （",
       url: "/roms/平台游戏/Nishimura Kyoutarou Mystery - Super Express Satsujin Jiken (.nes",
       category: "平台游戏",
@@ -8939,6 +10056,7 @@ const config = {
       players: "1",
     },
     1298: {
+      sortOrder: 2118,
       name: "Noah's Ark （E）",
       url: "/roms/平台游戏/Noah's Ark (E).nes",
       category: "平台游戏",
@@ -8947,6 +10065,7 @@ const config = {
       players: "2",
     },
     1299: {
+      sortOrder: 2119,
       name: "Nobunaga no Yabou - Bushou Fuuun Roku （J）",
       url: "/roms/平台游戏/Nobunaga no Yabou - Bushou Fuuun Roku (J).nes",
       category: "平台游戏",
@@ -8955,6 +10074,7 @@ const config = {
       players: "2",
     },
     1300: {
+      sortOrder: 2120,
       name: "Nobunaga No Yabou - Sengoku Gunyuuden （J）",
       url: "/roms/平台游戏/Nobunaga No Yabou - Sengoku Gunyuuden (J).nes",
       category: "平台游戏",
@@ -8963,6 +10083,7 @@ const config = {
       players: "2",
     },
     1301: {
+      sortOrder: 2121,
       name: "Nobunaga no Yabou - Zenkoku Ban （J） [a]",
       url: "/roms/平台游戏/Nobunaga no Yabou - Zenkoku Ban (J) [a].nes",
       category: "平台游戏",
@@ -8971,6 +10092,7 @@ const config = {
       players: "2",
     },
     1302: {
+      sortOrder: 2122,
       name: "North & South （U）",
       url: "/roms/平台游戏/North & South (U).nes",
       category: "平台游戏",
@@ -8979,6 +10101,7 @@ const config = {
       players: "2",
     },
     1303: {
+      sortOrder: 2123,
       name: "Nuts & Milk （J）",
       url: "/roms/平台游戏/Nuts & Milk (J).nes",
       category: "平台游戏",
@@ -8987,6 +10110,7 @@ const config = {
       players: "2",
     },
     1305: {
+      sortOrder: 2124,
       name: "Oeka Kids - Anpanman No Hiragana Daisuki （J）",
       url: "/roms/平台游戏/Oeka Kids - Anpanman No Hiragana Daisuki (J).nes",
       category: "平台游戏",
@@ -8995,6 +10119,7 @@ const config = {
       players: "2",
     },
     1306: {
+      sortOrder: 2125,
       name: "Oeka Kids - Anpanman To Oekaki Shiyou!! （J）",
       url: "/roms/平台游戏/Oeka Kids - Anpanman To Oekaki Shiyou!! (J).nes",
       category: "平台游戏",
@@ -9003,6 +10128,7 @@ const config = {
       players: "2",
     },
     1308: {
+      sortOrder: 2126,
       name: "Ohootsuku Ni Kiyu - Hokkaidou Rensa Satsujin （J）",
       url: "/roms/平台游戏/Ohootsuku Ni Kiyu - Hokkaidou Rensa Satsujin (J).nes",
       category: "平台游戏",
@@ -9011,6 +10137,7 @@ const config = {
       players: "2",
     },
     1309: {
+      sortOrder: 2127,
       name: "Oishinbo （J）",
       url: "/roms/平台游戏/Oishinbo (J).nes",
       category: "平台游戏",
@@ -9019,6 +10146,7 @@ const config = {
       players: "2",
     },
     1310: {
+      sortOrder: 2128,
       name: "oly",
       url: "/roms/平台游戏/oly.nes",
       category: "平台游戏",
@@ -9027,6 +10155,7 @@ const config = {
       players: "2",
     },
     1311: {
+      sortOrder: 2129,
       name: "Olympus No Tatakai （J）",
       url: "/roms/平台游戏/Olympus No Tatakai (J).nes",
       category: "平台游戏",
@@ -9035,6 +10164,7 @@ const config = {
       players: "2",
     },
     1312: {
+      sortOrder: 2130,
       name: "Onyanko Town （J）",
       url: "/roms/平台游戏/Onyanko Town (J).nes",
       category: "平台游戏",
@@ -9043,6 +10173,7 @@ const config = {
       players: "2",
     },
     1313: {
+      sortOrder: 2131,
       name: "Operation Secret Storm （U）",
       url: "/roms/平台游戏/Operation Secret Storm (U).nes",
       category: "平台游戏",
@@ -9051,6 +10182,7 @@ const config = {
       players: "2",
     },
     1315: {
+      sortOrder: 2132,
       name: "Osomatsu Kun （J）",
       url: "/roms/平台游戏/Osomatsu Kun (J).nes",
       category: "平台游戏",
@@ -9059,6 +10191,7 @@ const config = {
       players: "2",
     },
     1316: {
+      sortOrder: 2133,
       name: "Otaku No Seiza - An Adventure in the Otaku Galaxy （J）",
       url: "/roms/平台游戏/Otaku No Seiza - An Adventure in the Otaku Galaxy (J).nes",
       category: "平台游戏",
@@ -9067,6 +10200,7 @@ const config = {
       players: "2",
     },
     1317: {
+      sortOrder: 2134,
       name: "Outlanders （J）",
       url: "/roms/平台游戏/Outlanders (J).nes",
       category: "平台游戏",
@@ -9075,6 +10209,7 @@ const config = {
       players: "2",
     },
     1318: {
+      sortOrder: 2135,
       name: "Over Horizon （J）",
       url: "/roms/平台游戏/Over Horizon (J).nes",
       category: "平台游戏",
@@ -9083,6 +10218,7 @@ const config = {
       players: "2",
     },
     1319: {
+      sortOrder: 2136,
       name: "Overlord （U）",
       url: "/roms/平台游戏/Overlord (U).nes",
       category: "平台游戏",
@@ -9091,6 +10227,7 @@ const config = {
       players: "2",
     },
     1320: {
+      sortOrder: 2137,
       name: "Pac-Land （J）",
       url: "/roms/益智游戏/Pac-Land (J).nes",
       category: "益智游戏",
@@ -9099,6 +10236,7 @@ const config = {
       players: "1",
     },
     1321: {
+      sortOrder: 2138,
       name: "Pac-Man （J）",
       url: "/roms/益智游戏/Pac-Man (J).nes",
       category: "益智游戏",
@@ -9107,6 +10245,7 @@ const config = {
       players: "1",
     },
     1322: {
+      sortOrder: 2139,
       name: "Pachi Com （J）",
       url: "/roms/益智游戏/Pachi Com (J).nes",
       category: "益智游戏",
@@ -9115,6 +10254,7 @@ const config = {
       players: "1",
     },
     1323: {
+      sortOrder: 2140,
       name: "Pachio Kun 2 （J）",
       url: "/roms/益智游戏/Pachio Kun 2 (J).nes",
       category: "益智游戏",
@@ -9123,6 +10263,7 @@ const config = {
       players: "1",
     },
     1324: {
+      sortOrder: 2141,
       name: "Pachio Kun 3 （J）",
       url: "/roms/益智游戏/Pachio Kun 3 (J).nes",
       category: "益智游戏",
@@ -9131,6 +10272,7 @@ const config = {
       players: "1",
     },
     1325: {
+      sortOrder: 2142,
       name: "Pachio Kun 4 （J）",
       url: "/roms/益智游戏/Pachio Kun 4 (J).nes",
       category: "益智游戏",
@@ -9139,6 +10281,7 @@ const config = {
       players: "1",
     },
     1326: {
+      sortOrder: 2143,
       name: "Pacmania （U）",
       url: "/roms/益智游戏/Pacmania (U).nes",
       category: "益智游戏",
@@ -9147,6 +10290,7 @@ const config = {
       players: "1",
     },
     1327: {
+      sortOrder: 2144,
       name: "padtest",
       url: "/roms/平台游戏/padtest.nes",
       category: "平台游戏",
@@ -9155,6 +10299,7 @@ const config = {
       players: "2",
     },
     1328: {
+      sortOrder: 2145,
       name: "Palamedes 2 - Star Twinkles （J）",
       url: "/roms/平台游戏/Palamedes 2 - Star Twinkles (J).nes",
       category: "平台游戏",
@@ -9163,6 +10308,7 @@ const config = {
       players: "2",
     },
     1329: {
+      sortOrder: 2146,
       name: "pal_I",
       url: "/roms/平台游戏/pal_I.nes",
       category: "平台游戏",
@@ -9171,6 +10317,7 @@ const config = {
       players: "2",
     },
     1330: {
+      sortOrder: 2147,
       name: "Paperboy （U） [h1]",
       url: "/roms/平台游戏/Paperboy (U) [h1].nes",
       category: "平台游戏",
@@ -9179,6 +10326,7 @@ const config = {
       players: "2",
     },
     1331: {
+      sortOrder: 2148,
       name: "Paperboy 2 （U）",
       url: "/roms/平台游戏/Paperboy 2 (U).nes",
       category: "平台游戏",
@@ -9187,6 +10335,7 @@ const config = {
       players: "2",
     },
     1332: {
+      sortOrder: 2149,
       name: "parasol_stars（pal）",
       url: "/roms/平台游戏/parasol_stars(pal).nes",
       category: "平台游戏",
@@ -9195,6 +10344,7 @@ const config = {
       players: "2",
     },
     1333: {
+      sortOrder: 2150,
       name: "Paris-Dakar Rally Special （J）",
       url: "/roms/平台游戏/Paris-Dakar Rally Special (J).nes",
       category: "平台游戏",
@@ -9203,6 +10353,7 @@ const config = {
       players: "2",
     },
     1334: {
+      sortOrder: 2151,
       name: "Parman （J）",
       url: "/roms/平台游戏/Parman (J).nes",
       category: "平台游戏",
@@ -9211,6 +10362,7 @@ const config = {
       players: "2",
     },
     1335: {
+      sortOrder: 2152,
       name: "Parman 2 （J）",
       url: "/roms/平台游戏/Parman 2 (J).nes",
       category: "平台游戏",
@@ -9219,6 +10371,7 @@ const config = {
       players: "2",
     },
     1336: {
+      sortOrder: 2153,
       name: "Peek-A-Boo Poker （U）",
       url: "/roms/平台游戏/Peek-A-Boo Poker (U).nes",
       category: "平台游戏",
@@ -9227,6 +10380,7 @@ const config = {
       players: "2",
     },
     1337: {
+      sortOrder: 2154,
       name: "Penguin Kun Wars （J）",
       url: "/roms/平台游戏/Penguin Kun Wars (J).nes",
       category: "平台游戏",
@@ -9235,6 +10389,7 @@ const config = {
       players: "2",
     },
     1338: {
+      sortOrder: 2155,
       name: "Perfect Bowling （J）",
       url: "/roms/平台游戏/Perfect Bowling (J).nes",
       category: "平台游戏",
@@ -9243,6 +10398,7 @@ const config = {
       players: "2",
     },
     1343: {
+      sortOrder: 2156,
       name: "Pinball （JU）",
       url: "/roms/桌面游戏/Pinball (JU).nes",
       category: "桌面游戏",
@@ -9251,6 +10407,7 @@ const config = {
       players: "1",
     },
     1344: {
+      sortOrder: 2157,
       name: "Pinball Quest （J）",
       url: "/roms/桌面游戏/Pinball Quest (J).nes",
       category: "桌面游戏",
@@ -9259,6 +10416,7 @@ const config = {
       players: "1",
     },
     1345: {
+      sortOrder: 2158,
       name: "Pinbot （U）",
       url: "/roms/平台游戏/Pinbot (U).nes",
       category: "平台游戏",
@@ -9267,6 +10425,7 @@ const config = {
       players: "2",
     },
     1346: {
+      sortOrder: 2159,
       name: "pino",
       url: "/roms/平台游戏/pino.nes",
       category: "平台游戏",
@@ -9275,6 +10434,7 @@ const config = {
       players: "2",
     },
     1347: {
+      sortOrder: 2160,
       name: "Pipe Dream （U）",
       url: "/roms/平台游戏/Pipe Dream (U).nes",
       category: "平台游戏",
@@ -9283,6 +10443,7 @@ const config = {
       players: "2",
     },
     1348: {
+      sortOrder: 2161,
       name: "Pirates! （U）",
       url: "/roms/平台游戏/Pirates! (U).nes",
       category: "平台游戏",
@@ -9291,6 +10452,7 @@ const config = {
       players: "2",
     },
     1349: {
+      sortOrder: 2162,
       name: "Pizza Pop! （J）",
       url: "/roms/平台游戏/Pizza Pop! (J).nes",
       category: "平台游戏",
@@ -9299,6 +10461,7 @@ const config = {
       players: "2",
     },
     1350: {
+      sortOrder: 2163,
       name: "Pocahontas",
       url: "/roms/平台游戏/Pocahontas.nes",
       category: "平台游戏",
@@ -9307,6 +10470,7 @@ const config = {
       players: "2",
     },
     1351: {
+      sortOrder: 2164,
       name: "Pocket Zaurus - Ouken No Nazo （J）",
       url: "/roms/平台游戏/Pocket Zaurus - Ouken No Nazo (J).nes",
       category: "平台游戏",
@@ -9315,6 +10479,7 @@ const config = {
       players: "2",
     },
     1352: {
+      sortOrder: 2165,
       name: "Poker 3 - 5 in 1 （C）",
       url: "/roms/平台游戏/Poker 3 - 5 in 1 (C).nes",
       category: "平台游戏",
@@ -9323,6 +10488,7 @@ const config = {
       players: "2",
     },
     1353: {
+      sortOrder: 2166,
       name: "Popeye （JU）",
       url: "/roms/平台游戏/Popeye (JU).nes",
       category: "平台游戏",
@@ -9331,6 +10497,7 @@ const config = {
       players: "2",
     },
     1354: {
+      sortOrder: 2167,
       name: "Port Test",
       url: "/roms/平台游戏/Port Test.nes",
       category: "平台游戏",
@@ -9339,6 +10506,7 @@ const config = {
       players: "2",
     },
     1355: {
+      sortOrder: 2168,
       name: "Power Blade （PC10） [!]",
       url: "/roms/动作游戏/Power Blade (PC10) [!].nes",
       category: "动作游戏",
@@ -9347,6 +10515,7 @@ const config = {
       players: "1",
     },
     1356: {
+      sortOrder: 2169,
       name: "Power Blade 2 （U） [p]",
       url: "/roms/动作游戏/Power Blade 2 (U) [p].nes",
       category: "动作游戏",
@@ -9355,6 +10524,7 @@ const config = {
       players: "1",
     },
     1357: {
+      sortOrder: 2170,
       name: "Power Blazer （J）",
       url: "/roms/动作游戏/Power Blazer (J).nes",
       category: "动作游戏",
@@ -9363,6 +10533,7 @@ const config = {
       players: "1",
     },
     1358: {
+      sortOrder: 2171,
       name: "Power Punch 2 （U）",
       url: "/roms/动作游戏/Power Punch 2 (U).nes",
       category: "动作游戏",
@@ -9371,6 +10542,7 @@ const config = {
       players: "1",
     },
     1359: {
+      sortOrder: 2172,
       name: "Power Soccer （J）",
       url: "/roms/体育游戏/Power Soccer (J).nes",
       category: "体育游戏",
@@ -9379,6 +10551,7 @@ const config = {
       players: "2",
     },
     1360: {
+      sortOrder: 2173,
       name: "PowerRangers2",
       url: "/roms/动作游戏/PowerRangers2.nes",
       category: "动作游戏",
@@ -9387,6 +10560,7 @@ const config = {
       players: "1",
     },
     1361: {
+      sortOrder: 2174,
       name: "Predator （J）",
       url: "/roms/平台游戏/Predator (J).nes",
       category: "平台游戏",
@@ -9395,6 +10569,7 @@ const config = {
       players: "2",
     },
     1362: {
+      sortOrder: 2175,
       name: "President No Sentaku （J）",
       url: "/roms/平台游戏/President No Sentaku (J).nes",
       category: "平台游戏",
@@ -9403,6 +10578,7 @@ const config = {
       players: "2",
     },
     1363: {
+      sortOrder: 2176,
       name: "Pro Sport Hockey （U）",
       url: "/roms/平台游戏/Pro Sport Hockey (U).nes",
       category: "平台游戏",
@@ -9411,6 +10587,7 @@ const config = {
       players: "2",
     },
     1364: {
+      sortOrder: 2177,
       name: "Pro Yakyuu Satsujin Jiken （J）",
       url: "/roms/平台游戏/Pro Yakyuu Satsujin Jiken (J).nes",
       category: "平台游戏",
@@ -9419,6 +10596,7 @@ const config = {
       players: "2",
     },
     1366: {
+      sortOrder: 2178,
       name: "Punch Out!! （J）",
       url: "/roms/平台游戏/Punch Out!! (J).nes",
       category: "平台游戏",
@@ -9427,6 +10605,7 @@ const config = {
       players: "2",
     },
     1368: {
+      sortOrder: 2179,
       name: "Puss 'n Boots - Pero's Great Adventure （U）",
       url: "/roms/平台游戏/Puss 'n Boots - Pero's Great Adventure (U).nes",
       category: "平台游戏",
@@ -9435,6 +10614,7 @@ const config = {
       players: "2",
     },
     1369: {
+      sortOrder: 2180,
       name: "Puyo Puyo （J）",
       url: "/roms/平台游戏/Puyo Puyo (J).nes",
       category: "平台游戏",
@@ -9443,6 +10623,7 @@ const config = {
       players: "2",
     },
     1370: {
+      sortOrder: 2181,
       name: "Puzslot （J）",
       url: "/roms/平台游戏/Puzslot (J).nes",
       category: "平台游戏",
@@ -9451,6 +10632,7 @@ const config = {
       players: "2",
     },
     1371: {
+      sortOrder: 2182,
       name: "Puzzle （U）",
       url: "/roms/益智游戏/Puzzle (U).nes",
       category: "益智游戏",
@@ -9459,6 +10641,7 @@ const config = {
       players: "1",
     },
     1372: {
+      sortOrder: 2183,
       name: "Puzznic （J）",
       url: "/roms/平台游戏/Puzznic (J).nes",
       category: "平台游戏",
@@ -9467,6 +10650,7 @@ const config = {
       players: "2",
     },
     1373: {
+      sortOrder: 2184,
       name: "Pyokotan No Dai Meiro （J）",
       url: "/roms/平台游戏/Pyokotan No Dai Meiro (J).nes",
       category: "平台游戏",
@@ -9475,6 +10659,7 @@ const config = {
       players: "2",
     },
     1374: {
+      sortOrder: 2185,
       name: "Quarter Back Scramble （J）",
       url: "/roms/平台游戏/Quarter Back Scramble (J).nes",
       category: "平台游戏",
@@ -9483,6 +10668,7 @@ const config = {
       players: "2",
     },
     1375: {
+      sortOrder: 2186,
       name: "Quarth （J）",
       url: "/roms/平台游戏/Quarth (J).nes",
       category: "平台游戏",
@@ -9491,6 +10677,7 @@ const config = {
       players: "2",
     },
     1376: {
+      sortOrder: 2187,
       name: "Race America （U）",
       url: "/roms/平台游戏/Race America (U).nes",
       category: "平台游戏",
@@ -9499,6 +10686,7 @@ const config = {
       players: "2",
     },
     1378: {
+      sortOrder: 2188,
       name: "Racer Mini Yon Ku - Japan Cup （J）",
       url: "/roms/平台游戏/Racer Mini Yon Ku - Japan Cup (J).nes",
       category: "平台游戏",
@@ -9507,6 +10695,7 @@ const config = {
       players: "2",
     },
     1379: {
+      sortOrder: 2189,
       name: "Racket Attack （U）",
       url: "/roms/体育游戏/Racket Attack (U).nes",
       category: "体育游戏",
@@ -9515,6 +10704,7 @@ const config = {
       players: "2",
     },
     1380: {
+      sortOrder: 2190,
       name: "Rackets & Rivals （PAL）",
       url: "/roms/体育游戏/Rackets & Rivals (PAL).nes",
       category: "体育游戏",
@@ -9523,6 +10713,7 @@ const config = {
       players: "2",
     },
     1381: {
+      sortOrder: 2191,
       name: "Rad Racket - Deluxe Tennis 2 （U）",
       url: "/roms/体育游戏/Rad Racket - Deluxe Tennis 2 (U).nes",
       category: "体育游戏",
@@ -9531,6 +10722,7 @@ const config = {
       players: "2",
     },
     1383: {
+      sortOrder: 2192,
       name: "Radia Senki - Reimei Hen （J）",
       url: "/roms/平台游戏/Radia Senki - Reimei Hen (J).nes",
       category: "平台游戏",
@@ -9539,6 +10731,7 @@ const config = {
       players: "2",
     },
     1385: {
+      sortOrder: 2193,
       name: "Raf World （J）",
       url: "/roms/平台游戏/Raf World (J).nes",
       category: "平台游戏",
@@ -9547,6 +10740,7 @@ const config = {
       players: "2",
     },
     1386: {
+      sortOrder: 2194,
       name: "Raid on Bungeling Bay （J）",
       url: "/roms/平台游戏/Raid on Bungeling Bay (J).nes",
       category: "平台游戏",
@@ -9555,6 +10749,7 @@ const config = {
       players: "2",
     },
     1387: {
+      sortOrder: 2195,
       name: "Rainbow Islands - The Story of Bubble Bobble 2 （J）",
       url: "/roms/平台游戏/Rainbow Islands - The Story of Bubble Bobble 2 (J).nes",
       category: "平台游戏",
@@ -9563,6 +10758,7 @@ const config = {
       players: "2",
     },
     1388: {
+      sortOrder: 2196,
       name: "Rainbow Silkroad （J）",
       url: "/roms/平台游戏/Rainbow Silkroad (J).nes",
       category: "平台游戏",
@@ -9571,6 +10767,7 @@ const config = {
       players: "2",
     },
     1389: {
+      sortOrder: 2197,
       name: "rainbowisland",
       url: "/roms/平台游戏/rainbowisland.nes",
       category: "平台游戏",
@@ -9579,6 +10776,7 @@ const config = {
       players: "2",
     },
     1390: {
+      sortOrder: 2198,
       name: "Rally Bike （U）",
       url: "/roms/平台游戏/Rally Bike (U).nes",
       category: "平台游戏",
@@ -9587,6 +10785,7 @@ const config = {
       players: "2",
     },
     1391: {
+      sortOrder: 2199,
       name: "Rambo （J）",
       url: "/roms/动作游戏/Rambo (J).nes",
       category: "动作游戏",
@@ -9595,6 +10794,7 @@ const config = {
       players: "1",
     },
     1392: {
+      sortOrder: 2200,
       name: "Rampage （U）",
       url: "/roms/动作游戏/Rampage (U).nes",
       category: "动作游戏",
@@ -9603,6 +10803,7 @@ const config = {
       players: "3",
     },
     1393: {
+      sortOrder: 2201,
       name: "Rampart （J）",
       url: "/roms/策略游戏/Rampart (J).nes",
       category: "策略游戏",
@@ -9611,6 +10812,7 @@ const config = {
       players: "2",
     },
     1394: {
+      sortOrder: 2202,
       name: "Rasaaru Ishii No Child's Quest （J）",
       url: "/roms/角色扮演/Rasaaru Ishii No Child's Quest (J).nes",
       category: "角色扮演",
@@ -9619,6 +10821,7 @@ const config = {
       players: "1",
     },
     1398: {
+      sortOrder: 2203,
       name: "redshadow",
       url: "/roms/动作游戏/redshadow.nes",
       category: "动作游戏",
@@ -9627,6 +10830,7 @@ const config = {
       players: "1",
     },
     1399: {
+      sortOrder: 2204,
       name: "Reigen Doushi （J）",
       url: "/roms/动作游戏/Reigen Doushi (J).nes",
       category: "动作游戏",
@@ -9635,6 +10839,7 @@ const config = {
       players: "1",
     },
     1402: {
+      sortOrder: 2205,
       name: "Road Fighter （J）",
       url: "/roms/赛车游戏/Road Fighter (J).nes",
       category: "赛车游戏",
@@ -9643,6 +10848,7 @@ const config = {
       players: "1",
     },
     1403: {
+      sortOrder: 2206,
       name: "RoadBlasters （U）",
       url: "/roms/赛车游戏/RoadBlasters (U).nes",
       category: "赛车游戏",
@@ -9651,6 +10857,7 @@ const config = {
       players: "1",
     },
     1404: {
+      sortOrder: 2207,
       name: "RoadRunr",
       url: "/roms/赛车游戏/RoadRunr.nes",
       category: "赛车游戏",
@@ -9659,6 +10866,7 @@ const config = {
       players: "1",
     },
     1406: {
+      sortOrder: 2208,
       name: "Robocco Wars （J）",
       url: "/roms/动作游戏/Robocco Wars (J).nes",
       category: "动作游戏",
@@ -9667,6 +10875,7 @@ const config = {
       players: "1",
     },
     1407: {
+      sortOrder: 2209,
       name: "Robocop （J）",
       url: "/roms/动作游戏/Robocop (J).nes",
       category: "动作游戏",
@@ -9675,6 +10884,7 @@ const config = {
       players: "1",
     },
     1408: {
+      sortOrder: 2210,
       name: "Robocop 3 （U）",
       url: "/roms/动作游戏/Robocop 3 (U).nes",
       category: "动作游戏",
@@ -9683,6 +10893,7 @@ const config = {
       players: "1",
     },
     1409: {
+      sortOrder: 2211,
       name: "Robocop Vs The Terminator （Prototype） （U）",
       url: "/roms/动作游戏/Robocop Vs The Terminator (Prototype) (U).nes",
       category: "动作游戏",
@@ -9691,6 +10902,7 @@ const config = {
       players: "1",
     },
     1411: {
+      sortOrder: 2212,
       name: "robocop2",
       url: "/roms/平台游戏/robocop2.nes",
       category: "平台游戏",
@@ -9699,6 +10911,7 @@ const config = {
       players: "2",
     },
     1412: {
+      sortOrder: 2213,
       name: "Robodemons （Unl） （U）",
       url: "/roms/动作游戏/Robodemons (Unl) (U).nes",
       category: "动作游戏",
@@ -9707,6 +10920,7 @@ const config = {
       players: "1",
     },
     1413: {
+      sortOrder: 2214,
       name: "Rock 'n' Ball （U）",
       url: "/roms/动作游戏/Rock 'n' Ball (U).nes",
       category: "动作游戏",
@@ -9715,6 +10929,7 @@ const config = {
       players: "1",
     },
     1414: {
+      sortOrder: 2215,
       name: "rocket",
       url: "/roms/平台游戏/rocket.nes",
       category: "平台游戏",
@@ -9723,6 +10938,7 @@ const config = {
       players: "2",
     },
     1417: {
+      sortOrder: 2216,
       name: "Rod Land （J）",
       url: "/roms/平台游戏/Rod Land (J).nes",
       category: "平台游戏",
@@ -9731,6 +10947,7 @@ const config = {
       players: "2",
     },
     1418: {
+      sortOrder: 2217,
       name: "Rokudenashi Blues （J）",
       url: "/roms/平台游戏/Rokudenashi Blues (J).nes",
       category: "平台游戏",
@@ -9739,6 +10956,7 @@ const config = {
       players: "2",
     },
     1419: {
+      sortOrder: 2218,
       name: "rolegame",
       url: "/roms/平台游戏/rolegame.nes",
       category: "平台游戏",
@@ -9747,6 +10965,7 @@ const config = {
       players: "2",
     },
     1421: {
+      sortOrder: 2219,
       name: "Rollerball （J）",
       url: "/roms/平台游戏/Rollerball (J).nes",
       category: "平台游戏",
@@ -9755,6 +10974,7 @@ const config = {
       players: "2",
     },
     1422: {
+      sortOrder: 2220,
       name: "Rollerblade Racer （U）",
       url: "/roms/平台游戏/Rollerblade Racer (U).nes",
       category: "平台游戏",
@@ -9763,6 +10983,7 @@ const config = {
       players: "2",
     },
     1423: {
+      sortOrder: 2221,
       name: "Rolling Thunder （J）",
       url: "/roms/动作游戏/Rolling Thunder (J).nes",
       category: "动作游戏",
@@ -9771,6 +10992,7 @@ const config = {
       players: "1",
     },
     1424: {
+      sortOrder: 2222,
       name: "Romance of the Three Kingdoms 2 （U）",
       url: "/roms/平台游戏/Romance of the Three Kingdoms 2 (U).nes",
       category: "平台游戏",
@@ -9779,6 +11001,7 @@ const config = {
       players: "2",
     },
     1426: {
+      sortOrder: 2223,
       name: "Romancia （J）",
       url: "/roms/平台游戏/Romancia (J).nes",
       category: "平台游戏",
@@ -9787,6 +11010,7 @@ const config = {
       players: "2",
     },
     1427: {
+      sortOrder: 2224,
       name: "Route-16 Turbo （J）",
       url: "/roms/平台游戏/Route-16 Turbo (J).nes",
       category: "平台游戏",
@@ -9795,6 +11019,7 @@ const config = {
       players: "2",
     },
     1428: {
+      sortOrder: 2225,
       name: "ruledriv",
       url: "/roms/平台游戏/ruledriv.nes",
       category: "平台游戏",
@@ -9803,6 +11028,7 @@ const config = {
       players: "2",
     },
     1430: {
+      sortOrder: 2226,
       name: "Saint Seiya - Ougon Densetsu （J）",
       url: "/roms/平台游戏/Saint Seiya - Ougon Densetsu (J).nes",
       category: "平台游戏",
@@ -9811,6 +11037,7 @@ const config = {
       players: "2",
     },
     1431: {
+      sortOrder: 2227,
       name: "Saint Seiya - Ougon Densetsu Kanketsu Hen （J）",
       url: "/roms/平台游戏/Saint Seiya - Ougon Densetsu Kanketsu Hen (J).nes",
       category: "平台游戏",
@@ -9819,6 +11046,7 @@ const config = {
       players: "2",
     },
     1432: {
+      sortOrder: 2228,
       name: "saiyuki",
       url: "/roms/平台游戏/saiyuki.nes",
       category: "平台游戏",
@@ -9827,6 +11055,7 @@ const config = {
       players: "2",
     },
     1433: {
+      sortOrder: 2229,
       name: "saiyuki2",
       url: "/roms/平台游戏/saiyuki2.nes",
       category: "平台游戏",
@@ -9835,6 +11064,7 @@ const config = {
       players: "2",
     },
     1434: {
+      sortOrder: 2230,
       name: "Sakigake!! Otoko Juku （J）",
       url: "/roms/平台游戏/Sakigake!! Otoko Juku (J).nes",
       category: "平台游戏",
@@ -9843,6 +11073,7 @@ const config = {
       players: "2",
     },
     1435: {
+      sortOrder: 2231,
       name: "Salad No Kuni No Tomato Hime （J）",
       url: "/roms/平台游戏/Salad No Kuni No Tomato Hime (J).nes",
       category: "平台游戏",
@@ -9851,6 +11082,7 @@ const config = {
       players: "2",
     },
     1436: {
+      sortOrder: 2232,
       name: "samurai",
       url: "/roms/平台游戏/samurai.nes",
       category: "平台游戏",
@@ -9859,6 +11091,7 @@ const config = {
       players: "2",
     },
     1437: {
+      sortOrder: 2233,
       name: "Sanada Juu Yuushi （J）",
       url: "/roms/平台游戏/Sanada Juu Yuushi (J).nes",
       category: "平台游戏",
@@ -9867,6 +11100,7 @@ const config = {
       players: "2",
     },
     1438: {
+      sortOrder: 2234,
       name: "Sango Fighter （UNL）",
       url: "/roms/平台游戏/Sango Fighter (UNL).nes",
       category: "平台游戏",
@@ -9875,6 +11109,7 @@ const config = {
       players: "2",
     },
     1439: {
+      sortOrder: 2235,
       name: "sango4",
       url: "/roms/平台游戏/sango4.nes",
       category: "平台游戏",
@@ -9883,6 +11118,7 @@ const config = {
       players: "2",
     },
     1440: {
+      sortOrder: 2236,
       name: "Sangokushi - Chuuken No Hasha （J）",
       url: "/roms/平台游戏/Sangokushi - Chuuken No Hasha (J).nes",
       category: "平台游戏",
@@ -9891,6 +11127,7 @@ const config = {
       players: "2",
     },
     1441: {
+      sortOrder: 2237,
       name: "Sangokushi 2 - Hanou No Tairiku （J）",
       url: "/roms/平台游戏/Sangokushi 2 - Hanou No Tairiku (J).nes",
       category: "平台游戏",
@@ -9899,6 +11136,7 @@ const config = {
       players: "2",
     },
     1442: {
+      sortOrder: 2238,
       name: "Sanrio Carnival （J）",
       url: "/roms/平台游戏/Sanrio Carnival (J).nes",
       category: "平台游戏",
@@ -9907,6 +11145,7 @@ const config = {
       players: "2",
     },
     1443: {
+      sortOrder: 2239,
       name: "Sanrio Carnival 2 （J）",
       url: "/roms/平台游戏/Sanrio Carnival 2 (J).nes",
       category: "平台游戏",
@@ -9915,6 +11154,7 @@ const config = {
       players: "2",
     },
     1444: {
+      sortOrder: 2240,
       name: "Sansaara Naaga （J）",
       url: "/roms/平台游戏/Sansaara Naaga (J).nes",
       category: "平台游戏",
@@ -9923,6 +11163,7 @@ const config = {
       players: "2",
     },
     1445: {
+      sortOrder: 2241,
       name: "Sansuu 1 Nen - Keisan Game （J）",
       url: "/roms/教育游戏/Sansuu 1 Nen - Keisan Game (J).nes",
       category: "教育游戏",
@@ -9931,6 +11172,7 @@ const config = {
       players: "1",
     },
     1446: {
+      sortOrder: 2242,
       name: "Sansuu 2 Nen - Keisan Game （J）",
       url: "/roms/教育游戏/Sansuu 2 Nen - Keisan Game (J).nes",
       category: "教育游戏",
@@ -9939,6 +11181,7 @@ const config = {
       players: "1",
     },
     1447: {
+      sortOrder: 2243,
       name: "Sansuu 3 Nen - Keisan Game （J）",
       url: "/roms/教育游戏/Sansuu 3 Nen - Keisan Game (J).nes",
       category: "教育游戏",
@@ -9947,6 +11190,7 @@ const config = {
       players: "1",
     },
     1448: {
+      sortOrder: 2244,
       name: "Sansuu 4 Nen - Keisan Game （J）",
       url: "/roms/教育游戏/Sansuu 4 Nen - Keisan Game (J).nes",
       category: "教育游戏",
@@ -9955,6 +11199,7 @@ const config = {
       players: "1",
     },
     1449: {
+      sortOrder: 2245,
       name: "Sansuu 5 & 6 Nen - Keisan Game （J）",
       url: "/roms/教育游戏/Sansuu 5 & 6 Nen - Keisan Game (J).nes",
       category: "教育游戏",
@@ -9963,6 +11208,7 @@ const config = {
       players: "1",
     },
     1450: {
+      sortOrder: 2246,
       name: "Satomi Hakkenden （J）",
       url: "/roms/平台游戏/Satomi Hakkenden (J).nes",
       category: "平台游戏",
@@ -9971,6 +11217,7 @@ const config = {
       players: "2",
     },
     1451: {
+      sortOrder: 2247,
       name: "Satsui No Kaisou （J）",
       url: "/roms/平台游戏/Satsui No Kaisou (J).nes",
       category: "平台游戏",
@@ -9979,6 +11226,7 @@ const config = {
       players: "2",
     },
     1453: {
+      sortOrder: 2248,
       name: "SD 英雄总决战",
       url: "/roms/平台游戏/SD 英雄总决战.nes",
       category: "平台游戏",
@@ -9987,6 +11235,7 @@ const config = {
       players: "2",
     },
     1454: {
+      sortOrder: 2249,
       name: "sdhero",
       url: "/roms/平台游戏/sdhero.nes",
       category: "平台游戏",
@@ -9995,6 +11244,7 @@ const config = {
       players: "2",
     },
     1455: {
+      sortOrder: 2250,
       name: "Secret Scout （U）",
       url: "/roms/平台游戏/Secret Scout (U).nes",
       category: "平台游戏",
@@ -10003,6 +11253,7 @@ const config = {
       players: "2",
     },
     1456: {
+      sortOrder: 2251,
       name: "sectionz",
       url: "/roms/平台游戏/sectionz.nes",
       category: "平台游戏",
@@ -10011,6 +11262,7 @@ const config = {
       players: "2",
     },
     1457: {
+      sortOrder: 2252,
       name: "Seicross （J）",
       url: "/roms/平台游戏/Seicross (J).nes",
       category: "平台游戏",
@@ -10019,6 +11271,7 @@ const config = {
       players: "2",
     },
     1458: {
+      sortOrder: 2253,
       name: "Seikima 2 - Akuma No Gyakushuu （J）",
       url: "/roms/平台游戏/Seikima 2 - Akuma No Gyakushuu (J).nes",
       category: "平台游戏",
@@ -10027,6 +11280,7 @@ const config = {
       players: "2",
     },
     1459: {
+      sortOrder: 2254,
       name: "Seirei Gari （J）",
       url: "/roms/平台游戏/Seirei Gari (J).nes",
       category: "平台游戏",
@@ -10035,6 +11289,7 @@ const config = {
       players: "2",
     },
     1460: {
+      sortOrder: 2255,
       name: "Sekiryuuou （J）",
       url: "/roms/平台游戏/Sekiryuuou (J).nes",
       category: "平台游戏",
@@ -10043,6 +11298,7 @@ const config = {
       players: "2",
     },
     1461: {
+      sortOrder: 2256,
       name: "Sesame Street ABC - 123 （U）",
       url: "/roms/格斗游戏/Sesame Street ABC - 123 (U).nes",
       category: "格斗游戏",
@@ -10051,6 +11307,7 @@ const config = {
       players: "2",
     },
     1462: {
+      sortOrder: 2257,
       name: "Sesame Street Countdown （U）",
       url: "/roms/格斗游戏/Sesame Street Countdown (U).nes",
       category: "格斗游戏",
@@ -10059,6 +11316,7 @@ const config = {
       players: "2",
     },
     1463: {
+      sortOrder: 2258,
       name: "sf97",
       url: "/roms/平台游戏/sf97.nes",
       category: "平台游戏",
@@ -10067,6 +11325,7 @@ const config = {
       players: "2",
     },
     1464: {
+      sortOrder: 2259,
       name: "sfzero2",
       url: "/roms/平台游戏/sfzero2.nes",
       category: "平台游戏",
@@ -10075,6 +11334,7 @@ const config = {
       players: "2",
     },
     1466: {
+      sortOrder: 2260,
       name: "Shadow Brain （J）",
       url: "/roms/动作游戏/Shadow Brain (J).nes",
       category: "动作游戏",
@@ -10083,6 +11343,7 @@ const config = {
       players: "1",
     },
     1467: {
+      sortOrder: 2261,
       name: "Shadowgate （J）",
       url: "/roms/动作游戏/Shadowgate (J).nes",
       category: "动作游戏",
@@ -10091,6 +11352,7 @@ const config = {
       players: "1",
     },
     1468: {
+      sortOrder: 2262,
       name: "Shanghai （J）",
       url: "/roms/平台游戏/Shanghai (J).nes",
       category: "平台游戏",
@@ -10099,6 +11361,7 @@ const config = {
       players: "2",
     },
     1469: {
+      sortOrder: 2263,
       name: "Shanghai 2 （J）",
       url: "/roms/平台游戏/Shanghai 2 (J).nes",
       category: "平台游戏",
@@ -10107,6 +11370,7 @@ const config = {
       players: "2",
     },
     1470: {
+      sortOrder: 2264,
       name: "Sherlock Holmes （J）",
       url: "/roms/平台游戏/Sherlock Holmes (J).nes",
       category: "平台游戏",
@@ -10115,6 +11379,7 @@ const config = {
       players: "2",
     },
     1471: {
+      sortOrder: 2265,
       name: "Shikinjou （J）",
       url: "/roms/平台游戏/Shikinjou (J).nes",
       category: "平台游戏",
@@ -10123,6 +11388,7 @@ const config = {
       players: "2",
     },
     1472: {
+      sortOrder: 2266,
       name: "Shin 4 Nin Uchi Mahjong - Yakuman Tengoku （J）",
       url: "/roms/平台游戏/Shin 4 Nin Uchi Mahjong - Yakuman Tengoku (J).nes",
       category: "平台游戏",
@@ -10131,6 +11397,7 @@ const config = {
       players: "2",
     },
     1473: {
+      sortOrder: 2267,
       name: "Shin Moero!! Pro Yakyuu （J）",
       url: "/roms/体育游戏/Shin Moero!! Pro Yakyuu (J).nes",
       category: "体育游戏",
@@ -10139,6 +11406,7 @@ const config = {
       players: "2",
     },
     1474: {
+      sortOrder: 2268,
       name: "Shin Satomi Hakkenden （J）",
       url: "/roms/平台游戏/Shin Satomi Hakkenden (J).nes",
       category: "平台游戏",
@@ -10147,6 +11415,7 @@ const config = {
       players: "2",
     },
     1476: {
+      sortOrder: 2269,
       name: "Shisenden （J）",
       url: "/roms/平台游戏/Shisenden (J).nes",
       category: "平台游戏",
@@ -10155,6 +11424,7 @@ const config = {
       players: "2",
     },
     1477: {
+      sortOrder: 2270,
       name: "Shockwave （U）",
       url: "/roms/平台游戏/Shockwave (U).nes",
       category: "平台游戏",
@@ -10163,6 +11433,7 @@ const config = {
       players: "2",
     },
     1478: {
+      sortOrder: 2271,
       name: "Shooting Range （U）",
       url: "/roms/射击游戏/Shooting Range (U).nes",
       category: "射击游戏",
@@ -10171,6 +11442,7 @@ const config = {
       players: "1",
     },
     1479: {
+      sortOrder: 2272,
       name: "Shougi Meikan '92 （J）",
       url: "/roms/平台游戏/Shougi Meikan '92 (J).nes",
       category: "平台游戏",
@@ -10179,6 +11451,7 @@ const config = {
       players: "2",
     },
     1480: {
+      sortOrder: 2273,
       name: "Shougi Meikan '93 （J）",
       url: "/roms/平台游戏/Shougi Meikan '93 (J).nes",
       category: "平台游戏",
@@ -10187,6 +11460,7 @@ const config = {
       players: "2",
     },
     1481: {
+      sortOrder: 2274,
       name: "Shougun （J）",
       url: "/roms/平台游戏/Shougun (J).nes",
       category: "平台游戏",
@@ -10195,6 +11469,7 @@ const config = {
       players: "2",
     },
     1482: {
+      sortOrder: 2275,
       name: "Shoukoushi Sedi （J）",
       url: "/roms/平台游戏/Shoukoushi Sedi (J).nes",
       category: "平台游戏",
@@ -10203,6 +11478,7 @@ const config = {
       players: "2",
     },
     1483: {
+      sortOrder: 2276,
       name: "Shounen Ashibe - Nepal Daibouken No Maki （J）",
       url: "/roms/平台游戏/Shounen Ashibe - Nepal Daibouken No Maki (J).nes",
       category: "平台游戏",
@@ -10211,6 +11487,7 @@ const config = {
       players: "2",
     },
     1485: {
+      sortOrder: 2277,
       name: "Side Pocket （J）",
       url: "/roms/平台游戏/Side Pocket (J).nes",
       category: "平台游戏",
@@ -10219,6 +11496,7 @@ const config = {
       players: "2",
     },
     1487: {
+      sortOrder: 2278,
       name: "Silent Assault （U）",
       url: "/roms/平台游戏/Silent Assault (U).nes",
       category: "平台游戏",
@@ -10227,6 +11505,7 @@ const config = {
       players: "2",
     },
     1488: {
+      sortOrder: 2279,
       name: "Silent Service （U）",
       url: "/roms/平台游戏/Silent Service (U).nes",
       category: "平台游戏",
@@ -10235,6 +11514,7 @@ const config = {
       players: "2",
     },
     1490: {
+      sortOrder: 2280,
       name: "Silva Saga （J）",
       url: "/roms/角色扮演/Silva Saga (J).nes",
       category: "角色扮演",
@@ -10243,6 +11523,7 @@ const config = {
       players: "1",
     },
     1491: {
+      sortOrder: 2281,
       name: "Silver Surfer （U）",
       url: "/roms/平台游戏/Silver Surfer (U).nes",
       category: "平台游戏",
@@ -10251,6 +11532,7 @@ const config = {
       players: "2",
     },
     1492: {
+      sortOrder: 2282,
       name: "Skate or Die 2 （U）",
       url: "/roms/体育游戏/Skate or Die 2 (U).nes",
       category: "体育游戏",
@@ -10259,6 +11541,7 @@ const config = {
       players: "2",
     },
     1493: {
+      sortOrder: 2283,
       name: "Skate or Die! （U）",
       url: "/roms/体育游戏/Skate or Die! (U).nes",
       category: "体育游戏",
@@ -10267,6 +11550,7 @@ const config = {
       players: "2",
     },
     1494: {
+      sortOrder: 2284,
       name: "skateboard",
       url: "/roms/平台游戏/skateboard.nes",
       category: "平台游戏",
@@ -10275,6 +11559,7 @@ const config = {
       players: "2",
     },
     1495: {
+      sortOrder: 2285,
       name: "Skull & Crossbones （U）",
       url: "/roms/平台游戏/Skull & Crossbones (U).nes",
       category: "平台游戏",
@@ -10283,6 +11568,7 @@ const config = {
       players: "2",
     },
     1496: {
+      sortOrder: 2286,
       name: "Sky Kid （J）",
       url: "/roms/射击游戏/Sky Kid (J).nes",
       category: "射击游戏",
@@ -10291,6 +11577,7 @@ const config = {
       players: "1",
     },
     1497: {
+      sortOrder: 2287,
       name: "skydog",
       url: "/roms/平台游戏/skydog.nes",
       category: "平台游戏",
@@ -10299,6 +11586,7 @@ const config = {
       players: "2",
     },
     1498: {
+      sortOrder: 2288,
       name: "skying",
       url: "/roms/平台游戏/skying.nes",
       category: "平台游戏",
@@ -10307,6 +11595,7 @@ const config = {
       players: "2",
     },
     1500: {
+      sortOrder: 2289,
       name: "smallmario",
       url: "/roms/平台游戏/smallmario.nes",
       category: "平台游戏",
@@ -10315,6 +11604,7 @@ const config = {
       players: "2",
     },
     1502: {
+      sortOrder: 2290,
       name: "Snake Rattle'n Roll （U） [b4]",
       url: "/roms/平台游戏/Snake Rattle'n Roll (U) [b4].nes",
       category: "平台游戏",
@@ -10323,6 +11613,7 @@ const config = {
       players: "2",
     },
     1504: {
+      sortOrder: 2291,
       name: "Soccer （JU）",
       url: "/roms/体育游戏/Soccer (JU).nes",
       category: "体育游戏",
@@ -10331,6 +11622,7 @@ const config = {
       players: "2",
     },
     1505: {
+      sortOrder: 2292,
       name: "Soccer League - Winner's Cup （J）",
       url: "/roms/体育游戏/Soccer League - Winner's Cup (J).nes",
       category: "体育游戏",
@@ -10339,6 +11631,7 @@ const config = {
       players: "2",
     },
     1506: {
+      sortOrder: 2293,
       name: "SOF v1b",
       url: "/roms/平台游戏/SOF v1b.nes",
       category: "平台游戏",
@@ -10347,6 +11640,7 @@ const config = {
       players: "2",
     },
     1507: {
+      sortOrder: 2294,
       name: "Softball Tengoku （J）",
       url: "/roms/平台游戏/Softball Tengoku (J).nes",
       category: "平台游戏",
@@ -10355,6 +11649,7 @@ const config = {
       players: "2",
     },
     1508: {
+      sortOrder: 2295,
       name: "Solar Wars Silent （UNL）",
       url: "/roms/平台游戏/Solar Wars Silent (UNL).nes",
       category: "平台游戏",
@@ -10363,6 +11658,7 @@ const config = {
       players: "2",
     },
     1509: {
+      sortOrder: 2296,
       name: "Solomon No Kagi （J）",
       url: "/roms/平台游戏/Solomon No Kagi (J).nes",
       category: "平台游戏",
@@ -10371,6 +11667,7 @@ const config = {
       players: "2",
     },
     1510: {
+      sortOrder: 2297,
       name: "Solomon No Kagi 2 - Coolmin Tou Kyuushutsu Sakusen （J）",
       url: "/roms/平台游戏/Solomon No Kagi 2 - Coolmin Tou Kyuushutsu Sakusen (J).nes",
       category: "平台游戏",
@@ -10379,6 +11676,7 @@ const config = {
       players: "2",
     },
     1511: {
+      sortOrder: 2298,
       name: "Solomon's Key （U）",
       url: "/roms/平台游戏/Solomon's Key (U).nes",
       category: "平台游戏",
@@ -10387,6 +11685,7 @@ const config = {
       players: "2",
     },
     1513: {
+      sortOrder: 2299,
       name: "Somari （UNL）",
       url: "/roms/平台游戏/Somari (UNL).nes",
       category: "平台游戏",
@@ -10395,6 +11694,7 @@ const config = {
       players: "2",
     },
     1514: {
+      sortOrder: 2300,
       name: "somari",
       url: "/roms/平台游戏/somari.nes",
       category: "平台游戏",
@@ -10403,6 +11703,7 @@ const config = {
       players: "2",
     },
     1515: {
+      sortOrder: 2301,
       name: "Son Son （J）",
       url: "/roms/平台游戏/Son Son (J).nes",
       category: "平台游戏",
@@ -10411,6 +11712,7 @@ const config = {
       players: "2",
     },
     1517: {
+      sortOrder: 2302,
       name: "Sonic_3D_Blast_5",
       url: "/roms/平台游戏/Sonic_3D_Blast_5.nes",
       category: "平台游戏",
@@ -10419,6 +11721,7 @@ const config = {
       players: "2",
     },
     1518: {
+      sortOrder: 2303,
       name: "sonson",
       url: "/roms/平台游戏/sonson.nes",
       category: "平台游戏",
@@ -10427,6 +11730,7 @@ const config = {
       players: "2",
     },
     1519: {
+      sortOrder: 2304,
       name: "Space Harrier （J）",
       url: "/roms/平台游戏/Space Harrier (J).nes",
       category: "平台游戏",
@@ -10435,6 +11739,7 @@ const config = {
       players: "2",
     },
     1520: {
+      sortOrder: 2305,
       name: "Space Hunter （J）",
       url: "/roms/平台游戏/Space Hunter (J).nes",
       category: "平台游戏",
@@ -10443,6 +11748,7 @@ const config = {
       players: "2",
     },
     1521: {
+      sortOrder: 2306,
       name: "Space Invaders （J）",
       url: "/roms/射击游戏/Space Invaders (J).nes",
       category: "射击游戏",
@@ -10451,6 +11757,7 @@ const config = {
       players: "1",
     },
     1522: {
+      sortOrder: 2307,
       name: "Space Shadow （J）",
       url: "/roms/动作游戏/Space Shadow (J).nes",
       category: "动作游戏",
@@ -10459,6 +11766,7 @@ const config = {
       players: "1",
     },
     1523: {
+      sortOrder: 2308,
       name: "Space Shuttle Project （U）",
       url: "/roms/平台游戏/Space Shuttle Project (U).nes",
       category: "平台游戏",
@@ -10467,6 +11775,7 @@ const config = {
       players: "2",
     },
     1524: {
+      sortOrder: 2309,
       name: "space",
       url: "/roms/平台游戏/space.nes",
       category: "平台游戏",
@@ -10475,6 +11784,7 @@ const config = {
       players: "2",
     },
     1525: {
+      sortOrder: 2310,
       name: "Spelunker （J）",
       url: "/roms/平台游戏/Spelunker (J).nes",
       category: "平台游戏",
@@ -10483,6 +11793,7 @@ const config = {
       players: "2",
     },
     1526: {
+      sortOrder: 2311,
       name: "Spelunker 2 - Yuusha E No Chousen （J）",
       url: "/roms/平台游戏/Spelunker 2 - Yuusha E No Chousen (J).nes",
       category: "平台游戏",
@@ -10491,6 +11802,7 @@ const config = {
       players: "2",
     },
     1527: {
+      sortOrder: 2312,
       name: "Spiritual Warfare （Ver 6_1） （U）",
       url: "/roms/平台游戏/Spiritual Warfare (Ver 6_1) (U).nes",
       category: "平台游戏",
@@ -10499,6 +11811,7 @@ const config = {
       players: "2",
     },
     1528: {
+      sortOrder: 2313,
       name: "Splatterhouse - Wanpaku Graffiti （English v2_0）",
       url: "/roms/平台游戏/Splatterhouse - Wanpaku Graffiti (English v2_0).nes",
       category: "平台游戏",
@@ -10507,6 +11820,7 @@ const config = {
       players: "2",
     },
     1529: {
+      sortOrder: 2314,
       name: "Spot （J）",
       url: "/roms/平台游戏/Spot (J).nes",
       category: "平台游戏",
@@ -10515,6 +11829,7 @@ const config = {
       players: "2",
     },
     1530: {
+      sortOrder: 2315,
       name: "Spy Hunter （U）",
       url: "/roms/动作游戏/Spy Hunter (U).nes",
       category: "动作游戏",
@@ -10523,6 +11838,7 @@ const config = {
       players: "1",
     },
     1531: {
+      sortOrder: 2316,
       name: "spyhunter",
       url: "/roms/平台游戏/spyhunter.nes",
       category: "平台游戏",
@@ -10531,6 +11847,7 @@ const config = {
       players: "2",
     },
     1533: {
+      sortOrder: 2317,
       name: "Square No Tom Sawyer （J）",
       url: "/roms/平台游戏/Square No Tom Sawyer (J).nes",
       category: "平台游戏",
@@ -10539,6 +11856,7 @@ const config = {
       players: "2",
     },
     1534: {
+      sortOrder: 2318,
       name: "srw2",
       url: "/roms/平台游戏/srw2.nes",
       category: "平台游戏",
@@ -10547,6 +11865,7 @@ const config = {
       players: "2",
     },
     1535: {
+      sortOrder: 2319,
       name: "Stack-Up （JU）",
       url: "/roms/平台游戏/Stack-Up (JU).nes",
       category: "平台游戏",
@@ -10555,6 +11874,7 @@ const config = {
       players: "2",
     },
     1536: {
+      sortOrder: 2320,
       name: "Star Gate （J）",
       url: "/roms/射击游戏/Star Gate (J).nes",
       category: "射击游戏",
@@ -10563,6 +11883,7 @@ const config = {
       players: "1",
     },
     1537: {
+      sortOrder: 2321,
       name: "Star Luster （J）",
       url: "/roms/射击游戏/Star Luster (J).nes",
       category: "射击游戏",
@@ -10571,6 +11892,7 @@ const config = {
       players: "1",
     },
     1538: {
+      sortOrder: 2322,
       name: "Star Wars （Namco） （J）",
       url: "/roms/射击游戏/Star Wars (Namco) (J).nes",
       category: "射击游戏",
@@ -10579,6 +11901,7 @@ const config = {
       players: "1",
     },
     1539: {
+      sortOrder: 2323,
       name: "Star Wars （Victor） （J）",
       url: "/roms/射击游戏/Star Wars (Victor) (J).nes",
       category: "射击游戏",
@@ -10587,6 +11910,7 @@ const config = {
       players: "1",
     },
     1540: {
+      sortOrder: 2324,
       name: "starbaseball",
       url: "/roms/平台游戏/starbaseball.nes",
       category: "平台游戏",
@@ -10595,6 +11919,7 @@ const config = {
       players: "2",
     },
     1541: {
+      sortOrder: 2325,
       name: "starbaseball2",
       url: "/roms/平台游戏/starbaseball2.nes",
       category: "平台游戏",
@@ -10603,6 +11928,7 @@ const config = {
       players: "2",
     },
     1542: {
+      sortOrder: 2326,
       name: "starsoldier",
       url: "/roms/平台游戏/starsoldier.nes",
       category: "平台游戏",
@@ -10611,6 +11937,7 @@ const config = {
       players: "2",
     },
     1546: {
+      sortOrder: 2327,
       name: "Sted - Iseki Wakusei No Yabou （J）",
       url: "/roms/平台游戏/Sted - Iseki Wakusei No Yabou (J).nes",
       category: "平台游戏",
@@ -10619,6 +11946,7 @@ const config = {
       players: "2",
     },
     1547: {
+      sortOrder: 2328,
       name: "Sted - Starfield of Memorable Relics （J）",
       url: "/roms/射击游戏/Sted - Starfield of Memorable Relics (J).nes",
       category: "射击游戏",
@@ -10627,6 +11955,7 @@ const config = {
       players: "1",
     },
     1548: {
+      sortOrder: 2329,
       name: "Street Cop （U）",
       url: "/roms/格斗游戏/Street Cop (U).nes",
       category: "格斗游戏",
@@ -10635,6 +11964,7 @@ const config = {
       players: "2",
     },
     1549: {
+      sortOrder: 2330,
       name: "Street Fighter 2010 （J）",
       url: "/roms/格斗游戏/Street Fighter 2010 (J).nes",
       category: "格斗游戏",
@@ -10643,6 +11973,7 @@ const config = {
       players: "2",
     },
     1550: {
+      sortOrder: 2331,
       name: "Street Fighter VI 12 Peoples （Pirate）",
       url: "/roms/格斗游戏/Street Fighter VI 12 Peoples (Pirate).nes",
       category: "格斗游戏",
@@ -10651,6 +11982,7 @@ const config = {
       players: "2",
     },
     1553: {
+      sortOrder: 2332,
       name: "Stunt Kids （U）",
       url: "/roms/平台游戏/Stunt Kids (U).nes",
       category: "平台游戏",
@@ -10659,6 +11991,7 @@ const config = {
       players: "2",
     },
     1554: {
+      sortOrder: 2333,
       name: "SuiTang（C）",
       url: "/roms/平台游戏/SuiTang(C).nes",
       category: "平台游戏",
@@ -10667,6 +12000,7 @@ const config = {
       players: "2",
     },
     1555: {
+      sortOrder: 2334,
       name: "Sukeban Deka 3 （J）",
       url: "/roms/平台游戏/Sukeban Deka 3 (J).nes",
       category: "平台游戏",
@@ -10675,6 +12009,7 @@ const config = {
       players: "2",
     },
     1556: {
+      sortOrder: 2335,
       name: "Summer Carnival '92 - Recca （J）",
       url: "/roms/平台游戏/Summer Carnival '92 - Recca (J).nes",
       category: "平台游戏",
@@ -10683,6 +12018,7 @@ const config = {
       players: "2",
     },
     1557: {
+      sortOrder: 2336,
       name: "Sumo Wrestling （J）",
       url: "/roms/平台游戏/Sumo Wrestling (J).nes",
       category: "平台游戏",
@@ -10691,6 +12027,7 @@ const config = {
       players: "2",
     },
     1558: {
+      sortOrder: 2337,
       name: "sumo",
       url: "/roms/平台游戏/sumo.nes",
       category: "平台游戏",
@@ -10699,6 +12036,7 @@ const config = {
       players: "2",
     },
     1559: {
+      sortOrder: 2338,
       name: "Super Arabian （J）",
       url: "/roms/平台游戏/Super Arabian (J).nes",
       category: "平台游戏",
@@ -10707,6 +12045,7 @@ const config = {
       players: "1",
     },
     1560: {
+      sortOrder: 2339,
       name: "Super Cars （U）",
       url: "/roms/平台游戏/Super Cars (U).nes",
       category: "平台游戏",
@@ -10715,6 +12054,7 @@ const config = {
       players: "1",
     },
     1561: {
+      sortOrder: 2340,
       name: "Super Chinese （J）",
       url: "/roms/平台游戏/Super Chinese (J).nes",
       category: "平台游戏",
@@ -10723,6 +12063,7 @@ const config = {
       players: "1",
     },
     1562: {
+      sortOrder: 2341,
       name: "Super Chinese 2 - Dragon Kid （J）",
       url: "/roms/平台游戏/Super Chinese 2 - Dragon Kid (J).nes",
       category: "平台游戏",
@@ -10731,6 +12072,7 @@ const config = {
       players: "1",
     },
     1563: {
+      sortOrder: 2342,
       name: "Super Chinese 3 （J）",
       url: "/roms/平台游戏/Super Chinese 3 (J).nes",
       category: "平台游戏",
@@ -10739,6 +12081,7 @@ const config = {
       players: "1",
     },
     1564: {
+      sortOrder: 2343,
       name: "Super Dyna'mix Badminton （J）",
       url: "/roms/平台游戏/Super Dyna'mix Badminton (J).nes",
       category: "平台游戏",
@@ -10747,6 +12090,7 @@ const config = {
       players: "1",
     },
     1565: {
+      sortOrder: 2344,
       name: "Super Glove Ball （U）",
       url: "/roms/平台游戏/Super Glove Ball (U).nes",
       category: "平台游戏",
@@ -10755,6 +12099,7 @@ const config = {
       players: "1",
     },
     1566: {
+      sortOrder: 2345,
       name: "Super Jeopardy! （U）",
       url: "/roms/平台游戏/Super Jeopardy! (U).nes",
       category: "平台游戏",
@@ -10763,6 +12108,7 @@ const config = {
       players: "1",
     },
     1567: {
+      sortOrder: 2346,
       name: "Super Mario Bros 2 （J） （Kaiser Pirate）",
       url: "/roms/平台游戏/Super Mario Bros 2 (J) (Kaiser Pirate).nes",
       category: "平台游戏",
@@ -10771,6 +12117,7 @@ const config = {
       players: "1",
     },
     1568: {
+      sortOrder: 2347,
       name: "Super Mario Bros 2 （J）",
       url: "/roms/平台游戏/Super Mario Bros 2 (J).nes",
       category: "平台游戏",
@@ -10779,6 +12126,7 @@ const config = {
       players: "1",
     },
     1569: {
+      sortOrder: 2348,
       name: "Super Mario Bros 3 （J）",
       url: "/roms/平台游戏/Super Mario Bros 3 (J).nes",
       category: "平台游戏",
@@ -10787,6 +12135,7 @@ const config = {
       players: "1",
     },
     1570: {
+      sortOrder: 2349,
       name: "Super Mogura Tataki!! - Pokkun Moguraa （J）",
       url: "/roms/平台游戏/Super Mogura Tataki!! - Pokkun Moguraa (J).nes",
       category: "平台游戏",
@@ -10795,6 +12144,7 @@ const config = {
       players: "1",
     },
     1571: {
+      sortOrder: 2350,
       name: "Super Momotarou Dentetsu （J）",
       url: "/roms/平台游戏/Super Momotarou Dentetsu (J).nes",
       category: "平台游戏",
@@ -10803,6 +12153,7 @@ const config = {
       players: "1",
     },
     1572: {
+      sortOrder: 2351,
       name: "Super Monkey Daibouken （J）",
       url: "/roms/平台游戏/Super Monkey Daibouken (J).nes",
       category: "平台游戏",
@@ -10811,6 +12162,7 @@ const config = {
       players: "1",
     },
     1573: {
+      sortOrder: 2352,
       name: "Super Pitfall （J）",
       url: "/roms/平台游戏/Super Pitfall (J).nes",
       category: "平台游戏",
@@ -10819,6 +12171,7 @@ const config = {
       players: "1",
     },
     1574: {
+      sortOrder: 2353,
       name: "Super Real Baseball '88 （J）",
       url: "/roms/平台游戏/Super Real Baseball '88 (J).nes",
       category: "平台游戏",
@@ -10827,6 +12180,7 @@ const config = {
       players: "1",
     },
     1575: {
+      sortOrder: 2354,
       name: "Super Sprint （J）",
       url: "/roms/平台游戏/Super Sprint (J).nes",
       category: "平台游戏",
@@ -10835,6 +12189,7 @@ const config = {
       players: "1",
     },
     1576: {
+      sortOrder: 2355,
       name: "Super Star Force （J）",
       url: "/roms/射击游戏/Super Star Force (J).nes",
       category: "射击游戏",
@@ -10843,6 +12198,7 @@ const config = {
       players: "1",
     },
     1577: {
+      sortOrder: 2356,
       name: "Super Team Games （U）",
       url: "/roms/平台游戏/Super Team Games (U).nes",
       category: "平台游戏",
@@ -10851,6 +12207,7 @@ const config = {
       players: "1",
     },
     1578: {
+      sortOrder: 2357,
       name: "Super Turrican （E）",
       url: "/roms/平台游戏/Super Turrican (E).nes",
       category: "平台游戏",
@@ -10859,6 +12216,7 @@ const config = {
       players: "1",
     },
     1579: {
+      sortOrder: 2358,
       name: "superflying",
       url: "/roms/平台游戏/superflying.nes",
       category: "平台游戏",
@@ -10867,6 +12225,7 @@ const config = {
       players: "2",
     },
     1580: {
+      sortOrder: 2359,
       name: "Superman （J）",
       url: "/roms/平台游戏/Superman (J).nes",
       category: "平台游戏",
@@ -10875,6 +12234,7 @@ const config = {
       players: "1",
     },
     1581: {
+      sortOrder: 2360,
       name: "Super_42-in-1",
       url: "/roms/平台游戏/Super_42-in-1.nes",
       category: "平台游戏",
@@ -10883,6 +12243,7 @@ const config = {
       players: "1",
     },
     1582: {
+      sortOrder: 2361,
       name: "Swamp Thing （U）",
       url: "/roms/平台游戏/Swamp Thing (U).nes",
       category: "平台游戏",
@@ -10891,6 +12252,7 @@ const config = {
       players: "2",
     },
     1583: {
+      sortOrder: 2362,
       name: "swarrior",
       url: "/roms/平台游戏/swarrior.nes",
       category: "平台游戏",
@@ -10899,6 +12261,7 @@ const config = {
       players: "2",
     },
     1584: {
+      sortOrder: 2363,
       name: "Sweet Home （J）",
       url: "/roms/平台游戏/Sweet Home (J).nes",
       category: "平台游戏",
@@ -10907,6 +12270,7 @@ const config = {
       players: "2",
     },
     1585: {
+      sortOrder: 2364,
       name: "Sword Master （J）",
       url: "/roms/平台游戏/Sword Master (J).nes",
       category: "平台游戏",
@@ -10915,6 +12279,7 @@ const config = {
       players: "2",
     },
     1586: {
+      sortOrder: 2365,
       name: "Swords And Serpents （U）",
       url: "/roms/平台游戏/Swords And Serpents (U).nes",
       category: "平台游戏",
@@ -10923,6 +12288,7 @@ const config = {
       players: "2",
     },
     1587: {
+      sortOrder: 2366,
       name: "T&C 2 - Thrilla's Surfari （U）",
       url: "/roms/平台游戏/T&C 2 - Thrilla's Surfari (U).nes",
       category: "平台游戏",
@@ -10931,6 +12297,7 @@ const config = {
       players: "2",
     },
     1588: {
+      sortOrder: 2367,
       name: "T&C Surf Design （U）",
       url: "/roms/平台游戏/T&C Surf Design (U).nes",
       category: "平台游戏",
@@ -10939,6 +12306,7 @@ const config = {
       players: "2",
     },
     1590: {
+      sortOrder: 2368,
       name: "Taboo - The Sixth Sense （U）",
       url: "/roms/平台游戏/Taboo - The Sixth Sense (U).nes",
       category: "平台游戏",
@@ -10947,6 +12315,7 @@ const config = {
       players: "2",
     },
     1591: {
+      sortOrder: 2369,
       name: "Tag Team Pro-Wrestling （J）",
       url: "/roms/平台游戏/Tag Team Pro-Wrestling (J).nes",
       category: "平台游戏",
@@ -10955,6 +12324,7 @@ const config = {
       players: "2",
     },
     1592: {
+      sortOrder: 2370,
       name: "Tagin' Dragon （Unl） （U）",
       url: "/roms/平台游戏/Tagin' Dragon (Unl) (U).nes",
       category: "平台游戏",
@@ -10963,6 +12333,7 @@ const config = {
       players: "2",
     },
     1593: {
+      sortOrder: 2371,
       name: "Taito Grand Prix - Eikou No License （J）",
       url: "/roms/平台游戏/Taito Grand Prix - Eikou No License (J).nes",
       category: "平台游戏",
@@ -10971,6 +12342,7 @@ const config = {
       players: "2",
     },
     1594: {
+      sortOrder: 2372,
       name: "Taiyou No Shinden - Asteka 2 （J）",
       url: "/roms/平台游戏/Taiyou No Shinden - Asteka 2 (J).nes",
       category: "平台游戏",
@@ -10979,6 +12351,7 @@ const config = {
       players: "2",
     },
     1595: {
+      sortOrder: 2373,
       name: "Taiyou No Yuusha - Fibird （J）",
       url: "/roms/平台游戏/Taiyou No Yuusha - Fibird (J).nes",
       category: "平台游戏",
@@ -10987,6 +12360,7 @@ const config = {
       players: "2",
     },
     1596: {
+      sortOrder: 2374,
       name: "Takeda Shingen （J）",
       url: "/roms/平台游戏/Takeda Shingen (J).nes",
       category: "平台游戏",
@@ -10995,6 +12369,7 @@ const config = {
       players: "2",
     },
     1597: {
+      sortOrder: 2375,
       name: "Takeda Shingen 2 （J）",
       url: "/roms/平台游戏/Takeda Shingen 2 (J).nes",
       category: "平台游戏",
@@ -11003,6 +12378,7 @@ const config = {
       players: "2",
     },
     1598: {
+      sortOrder: 2376,
       name: "Takeshi No Chousen Jou （J）",
       url: "/roms/平台游戏/Takeshi No Chousen Jou (J).nes",
       category: "平台游戏",
@@ -11011,6 +12387,7 @@ const config = {
       players: "2",
     },
     1599: {
+      sortOrder: 2377,
       name: "Takeshi No Sengoku Fuuunji （J）",
       url: "/roms/平台游戏/Takeshi No Sengoku Fuuunji (J).nes",
       category: "平台游戏",
@@ -11019,6 +12396,7 @@ const config = {
       players: "2",
     },
     1600: {
+      sortOrder: 2378,
       name: "Tamura Koushou No Maajan Seminar （J）",
       url: "/roms/平台游戏/Tamura Koushou No Maajan Seminar (J).nes",
       category: "平台游戏",
@@ -11027,6 +12405,7 @@ const config = {
       players: "2",
     },
     1601: {
+      sortOrder: 2379,
       name: "Tanigawa Kouji No Shougi Shinan 2 （J）",
       url: "/roms/平台游戏/Tanigawa Kouji No Shougi Shinan 2 (J).nes",
       category: "平台游戏",
@@ -11035,6 +12414,7 @@ const config = {
       players: "2",
     },
     1602: {
+      sortOrder: 2380,
       name: "Tanigawa Kouji No Shougi Shinan 3 （J）",
       url: "/roms/平台游戏/Tanigawa Kouji No Shougi Shinan 3 (J).nes",
       category: "平台游戏",
@@ -11043,6 +12423,7 @@ const config = {
       players: "2",
     },
     1603: {
+      sortOrder: 2381,
       name: "Tantei Jinguuji Saburou - Toki No Sugiyukumamani （J）",
       url: "/roms/平台游戏/Tantei Jinguuji Saburou - Toki No Sugiyukumamani (J).nes",
       category: "平台游戏",
@@ -11051,6 +12432,7 @@ const config = {
       players: "2",
     },
     1604: {
+      sortOrder: 2382,
       name: "Tao （J）",
       url: "/roms/平台游戏/Tao (J).nes",
       category: "平台游戏",
@@ -11059,6 +12441,7 @@ const config = {
       players: "2",
     },
     1605: {
+      sortOrder: 2383,
       name: "Tashiro Masashi No Princess Ga Ippai （J）",
       url: "/roms/平台游戏/Tashiro Masashi No Princess Ga Ippai (J).nes",
       category: "平台游戏",
@@ -11067,6 +12450,7 @@ const config = {
       players: "2",
     },
     1606: {
+      sortOrder: 2384,
       name: "Tatakai No Banka （J）",
       url: "/roms/平台游戏/Tatakai No Banka (J).nes",
       category: "平台游戏",
@@ -11075,6 +12459,7 @@ const config = {
       players: "2",
     },
     1607: {
+      sortOrder: 2385,
       name: "Tecmo Bowl （J）",
       url: "/roms/动作游戏/Tecmo Bowl (J).nes",
       category: "动作游戏",
@@ -11083,6 +12468,7 @@ const config = {
       players: "1",
     },
     1608: {
+      sortOrder: 2386,
       name: "Tecmo Super Bowl （J）",
       url: "/roms/动作游戏/Tecmo Super Bowl (J).nes",
       category: "动作游戏",
@@ -11091,6 +12477,7 @@ const config = {
       players: "1",
     },
     1609: {
+      sortOrder: 2387,
       name: "Tecmo World Cup Soccer （J）",
       url: "/roms/动作游戏/Tecmo World Cup Soccer (J).nes",
       category: "动作游戏",
@@ -11099,6 +12486,7 @@ const config = {
       players: "1",
     },
     1610: {
+      sortOrder: 2388,
       name: "Tekken 2 （Unl）",
       url: "/roms/平台游戏/Tekken 2 (Unl).nes",
       category: "平台游戏",
@@ -11107,6 +12495,7 @@ const config = {
       players: "2",
     },
     1611: {
+      sortOrder: 2389,
       name: "ten",
       url: "/roms/平台游戏/ten.nes",
       category: "平台游戏",
@@ -11115,6 +12504,7 @@ const config = {
       players: "2",
     },
     1612: {
+      sortOrder: 2390,
       name: "Tenkaichi Bushi - Keru Naguuru （J）",
       url: "/roms/平台游戏/Tenkaichi Bushi - Keru Naguuru (J).nes",
       category: "平台游戏",
@@ -11123,6 +12513,7 @@ const config = {
       players: "2",
     },
     1615: {
+      sortOrder: 2391,
       name: "Terao No Dosukoi Oozumou （J）",
       url: "/roms/平台游戏/Terao No Dosukoi Oozumou (J).nes",
       category: "平台游戏",
@@ -11131,6 +12522,7 @@ const config = {
       players: "2",
     },
     1616: {
+      sortOrder: 2392,
       name: "Terra Cresta （J）",
       url: "/roms/平台游戏/Terra Cresta (J).nes",
       category: "平台游戏",
@@ -11139,6 +12531,7 @@ const config = {
       players: "2",
     },
     1617: {
+      sortOrder: 2393,
       name: "testnew",
       url: "/roms/平台游戏/testnew.nes",
       category: "平台游戏",
@@ -11147,6 +12540,7 @@ const config = {
       players: "2",
     },
     1618: {
+      sortOrder: 2394,
       name: "Tetrastar - The Fighter （J）",
       url: "/roms/平台游戏/Tetrastar - The Fighter (J).nes",
       category: "平台游戏",
@@ -11155,6 +12549,7 @@ const config = {
       players: "2",
     },
     1619: {
+      sortOrder: 2395,
       name: "Tetris Flash （J）",
       url: "/roms/益智游戏/Tetris Flash (J).nes",
       category: "益智游戏",
@@ -11163,6 +12558,7 @@ const config = {
       players: "2",
     },
     1620: {
+      sortOrder: 2396,
       name: "Tetsudou Ou （J）",
       url: "/roms/平台游戏/Tetsudou Ou (J).nes",
       category: "平台游戏",
@@ -11171,6 +12567,7 @@ const config = {
       players: "2",
     },
     1621: {
+      sortOrder: 2397,
       name: "Tetsuwan Atom （J）",
       url: "/roms/平台游戏/Tetsuwan Atom (J).nes",
       category: "平台游戏",
@@ -11179,6 +12576,7 @@ const config = {
       players: "2",
     },
     1622: {
+      sortOrder: 2398,
       name: "The Little Red Hood （72 pin Sachen cart）",
       url: "/roms/平台游戏/The Little Red Hood (72 pin Sachen cart).nes",
       category: "平台游戏",
@@ -11187,6 +12585,7 @@ const config = {
       players: "2",
     },
     1623: {
+      sortOrder: 2399,
       name: "TheLionKing",
       url: "/roms/平台游戏/TheLionKing.nes",
       category: "平台游戏",
@@ -11195,6 +12594,7 @@ const config = {
       players: "2",
     },
     1624: {
+      sortOrder: 2400,
       name: "Thunder & Lightning （U）",
       url: "/roms/平台游戏/Thunder & Lightning (U).nes",
       category: "平台游戏",
@@ -11203,6 +12603,7 @@ const config = {
       players: "2",
     },
     1625: {
+      sortOrder: 2401,
       name: "thunder",
       url: "/roms/平台游戏/thunder.nes",
       category: "平台游戏",
@@ -11211,6 +12612,7 @@ const config = {
       players: "2",
     },
     1626: {
+      sortOrder: 2402,
       name: "Thundercade （U）",
       url: "/roms/平台游戏/Thundercade (U).nes",
       category: "平台游戏",
@@ -11219,6 +12621,7 @@ const config = {
       players: "2",
     },
     1627: {
+      sortOrder: 2403,
       name: "ThunderWarrior",
       url: "/roms/平台游戏/ThunderWarrior.nes",
       category: "平台游戏",
@@ -11227,6 +12630,7 @@ const config = {
       players: "2",
     },
     1628: {
+      sortOrder: 2404,
       name: "Tiger-Heli （J）",
       url: "/roms/平台游戏/Tiger-Heli (J).nes",
       category: "平台游戏",
@@ -11235,6 +12639,7 @@ const config = {
       players: "2",
     },
     1630: {
+      sortOrder: 2405,
       name: "Time Conquest （Unl）",
       url: "/roms/动作游戏/Time Conquest (Unl).nes",
       category: "动作游戏",
@@ -11243,6 +12648,7 @@ const config = {
       players: "1",
     },
     1631: {
+      sortOrder: 2406,
       name: "Time Diver Avenger （C）",
       url: "/roms/动作游戏/Time Diver Avenger (C).nes",
       category: "动作游戏",
@@ -11251,6 +12657,7 @@ const config = {
       players: "1",
     },
     1632: {
+      sortOrder: 2407,
       name: "Time Lord （U）",
       url: "/roms/动作游戏/Time Lord (U).nes",
       category: "动作游戏",
@@ -11259,6 +12666,7 @@ const config = {
       players: "1",
     },
     1633: {
+      sortOrder: 2408,
       name: "Time Zone （J）",
       url: "/roms/射击游戏/Time Zone (J).nes",
       category: "射击游戏",
@@ -11267,6 +12675,7 @@ const config = {
       players: "1",
     },
     1634: {
+      sortOrder: 2409,
       name: "timedoor",
       url: "/roms/平台游戏/timedoor.nes",
       category: "平台游戏",
@@ -11275,6 +12684,7 @@ const config = {
       players: "2",
     },
     1636: {
+      sortOrder: 2410,
       name: "Tiny Toon Adventures （U）",
       url: "/roms/平台游戏/Tiny Toon Adventures (U).nes",
       category: "平台游戏",
@@ -11283,6 +12693,7 @@ const config = {
       players: "2",
     },
     1637: {
+      sortOrder: 2411,
       name: "Tiny Toon Adventures 2 （J）",
       url: "/roms/平台游戏/Tiny Toon Adventures 2 (J).nes",
       category: "平台游戏",
@@ -11291,6 +12702,7 @@ const config = {
       players: "2",
     },
     1638: {
+      sortOrder: 2412,
       name: "Tiny Toon Adventures Cartoon Workshop （U）",
       url: "/roms/平台游戏/Tiny Toon Adventures Cartoon Workshop (U).nes",
       category: "平台游戏",
@@ -11299,6 +12711,7 @@ const config = {
       players: "2",
     },
     1641: {
+      sortOrder: 2413,
       name: "Titan （J）",
       url: "/roms/平台游戏/Titan (J).nes",
       category: "平台游戏",
@@ -11307,6 +12720,7 @@ const config = {
       players: "2",
     },
     1642: {
+      sortOrder: 2414,
       name: "To The Earth （U）",
       url: "/roms/平台游戏/To The Earth (U).nes",
       category: "平台游戏",
@@ -11315,6 +12729,7 @@ const config = {
       players: "2",
     },
     1643: {
+      sortOrder: 2415,
       name: "Toki No Tabibito （J）",
       url: "/roms/平台游戏/Toki No Tabibito (J).nes",
       category: "平台游戏",
@@ -11323,6 +12738,7 @@ const config = {
       players: "2",
     },
     1644: {
+      sortOrder: 2416,
       name: "Tokoro San No Mamorumo Semerumo （J）",
       url: "/roms/平台游戏/Tokoro San No Mamorumo Semerumo (J).nes",
       category: "平台游戏",
@@ -11331,6 +12747,7 @@ const config = {
       players: "2",
     },
     1645: {
+      sortOrder: 2417,
       name: "Tom & Jerry （and Tuffy） （U）",
       url: "/roms/平台游戏/Tom & Jerry (and Tuffy) (U).nes",
       category: "平台游戏",
@@ -11339,6 +12756,7 @@ const config = {
       players: "2",
     },
     1646: {
+      sortOrder: 2418,
       name: "Tom&Jerry3",
       url: "/roms/平台游戏/Tom&Jerry3.nes",
       category: "平台游戏",
@@ -11347,6 +12765,7 @@ const config = {
       players: "2",
     },
     1647: {
+      sortOrder: 2419,
       name: "Tonjan! （J）",
       url: "/roms/平台游戏/Tonjan! (J).nes",
       category: "平台游戏",
@@ -11355,6 +12774,7 @@ const config = {
       players: "2",
     },
     1648: {
+      sortOrder: 2420,
       name: "Top Gun （JE）",
       url: "/roms/平台游戏/Top Gun (JE).nes",
       category: "平台游戏",
@@ -11363,6 +12783,7 @@ const config = {
       players: "2",
     },
     1649: {
+      sortOrder: 2421,
       name: "Top Gun 2 - Dual Fighters （J）",
       url: "/roms/平台游戏/Top Gun 2 - Dual Fighters (J).nes",
       category: "平台游戏",
@@ -11371,6 +12792,7 @@ const config = {
       players: "2",
     },
     1650: {
+      sortOrder: 2422,
       name: "Top Rider （J）",
       url: "/roms/平台游戏/Top Rider (J).nes",
       category: "平台游戏",
@@ -11379,6 +12801,7 @@ const config = {
       players: "2",
     },
     1651: {
+      sortOrder: 2423,
       name: "Top Striker （J）",
       url: "/roms/平台游戏/Top Striker (J).nes",
       category: "平台游戏",
@@ -11387,6 +12810,7 @@ const config = {
       players: "2",
     },
     1652: {
+      sortOrder: 2424,
       name: "Touch Down Fever （J）",
       url: "/roms/平台游戏/Touch Down Fever (J).nes",
       category: "平台游戏",
@@ -11395,6 +12819,7 @@ const config = {
       players: "2",
     },
     1653: {
+      sortOrder: 2425,
       name: "Touhou Kenbunroku （J）",
       url: "/roms/平台游戏/Touhou Kenbunroku (J).nes",
       category: "平台游戏",
@@ -11403,6 +12828,7 @@ const config = {
       players: "2",
     },
     1654: {
+      sortOrder: 2426,
       name: "Toukon Kurabu （J）",
       url: "/roms/平台游戏/Toukon Kurabu (J).nes",
       category: "平台游戏",
@@ -11411,6 +12837,7 @@ const config = {
       players: "2",
     },
     1655: {
+      sortOrder: 2427,
       name: "Toushou!! Ramen Man （J）",
       url: "/roms/平台游戏/Toushou!! Ramen Man (J).nes",
       category: "平台游戏",
@@ -11419,6 +12846,7 @@ const config = {
       players: "2",
     },
     1656: {
+      sortOrder: 2428,
       name: "Tower of Druaga, The （J）",
       url: "/roms/平台游戏/Tower of Druaga, The (J).nes",
       category: "平台游戏",
@@ -11427,6 +12855,7 @@ const config = {
       players: "2",
     },
     1658: {
+      sortOrder: 2429,
       name: "Track & Field （U）",
       url: "/roms/体育游戏/Track & Field (U).nes",
       category: "体育游戏",
@@ -11435,6 +12864,7 @@ const config = {
       players: "4",
     },
     1659: {
+      sortOrder: 2430,
       name: "Track & Field 2 （U）",
       url: "/roms/体育游戏/Track & Field 2 (U).nes",
       category: "体育游戏",
@@ -11443,6 +12873,7 @@ const config = {
       players: "4",
     },
     1660: {
+      sortOrder: 2431,
       name: "Transformers - Convoy No Nazo （J）",
       url: "/roms/平台游戏/Transformers - Convoy No Nazo (J).nes",
       category: "平台游戏",
@@ -11451,6 +12882,7 @@ const config = {
       players: "2",
     },
     1661: {
+      sortOrder: 2432,
       name: "Treasure Master （U）",
       url: "/roms/平台游戏/Treasure Master (U).nes",
       category: "平台游戏",
@@ -11459,6 +12891,7 @@ const config = {
       players: "2",
     },
     1662: {
+      sortOrder: 2433,
       name: "Triathron, The （J）",
       url: "/roms/体育游戏/Triathron, The (J).nes",
       category: "体育游戏",
@@ -11467,6 +12900,7 @@ const config = {
       players: "1",
     },
     1663: {
+      sortOrder: 2434,
       name: "Trolls in Crazyland （PAL）",
       url: "/roms/平台游戏/Trolls in Crazyland (PAL).nes",
       category: "平台游戏",
@@ -11475,6 +12909,7 @@ const config = {
       players: "2",
     },
     1664: {
+      sortOrder: 2435,
       name: "Tsuppari Wars （J）",
       url: "/roms/平台游戏/Tsuppari Wars (J).nes",
       category: "平台游戏",
@@ -11483,6 +12918,7 @@ const config = {
       players: "2",
     },
     1665: {
+      sortOrder: 2436,
       name: "Twin Eagle （Joy Van） （Unl）",
       url: "/roms/动作游戏/Twin Eagle (Joy Van) (Unl).nes",
       category: "动作游戏",
@@ -11491,6 +12927,7 @@ const config = {
       players: "2",
     },
     1666: {
+      sortOrder: 2437,
       name: "Twin Eagle - Revenge Joe's Brother （J）",
       url: "/roms/动作游戏/Twin Eagle - Revenge Joe's Brother (J).nes",
       category: "动作游戏",
@@ -11499,6 +12936,7 @@ const config = {
       players: "2",
     },
     1667: {
+      sortOrder: 2438,
       name: "Uchuu Keibitai SDF （J）",
       url: "/roms/平台游戏/Uchuu Keibitai SDF (J).nes",
       category: "平台游戏",
@@ -11507,6 +12945,7 @@ const config = {
       players: "2",
     },
     1668: {
+      sortOrder: 2439,
       name: "Uchuusen - Cosmo Carrier （J）",
       url: "/roms/平台游戏/Uchuusen - Cosmo Carrier (J).nes",
       category: "平台游戏",
@@ -11515,6 +12954,7 @@ const config = {
       players: "2",
     },
     1669: {
+      sortOrder: 2440,
       name: "uftest",
       url: "/roms/平台游戏/uftest.nes",
       category: "平台游戏",
@@ -11523,6 +12963,7 @@ const config = {
       players: "2",
     },
     1670: {
+      sortOrder: 2441,
       name: "Ultima - Kyoufu No Exodus （J）",
       url: "/roms/角色扮演/Ultima - Kyoufu No Exodus (J).nes",
       category: "角色扮演",
@@ -11531,6 +12972,7 @@ const config = {
       players: "1",
     },
     1671: {
+      sortOrder: 2442,
       name: "Ultima - Seija E No Michi （J）",
       url: "/roms/角色扮演/Ultima - Seija E No Michi (J).nes",
       category: "角色扮演",
@@ -11539,6 +12981,7 @@ const config = {
       players: "1",
     },
     1673: {
+      sortOrder: 2443,
       name: "Ultimate Air Combat （U）",
       url: "/roms/角色扮演/Ultimate Air Combat (U).nes",
       category: "角色扮演",
@@ -11547,6 +12990,7 @@ const config = {
       players: "1",
     },
     1674: {
+      sortOrder: 2444,
       name: "Ultimate Basketball （U）",
       url: "/roms/角色扮演/Ultimate Basketball (U).nes",
       category: "角色扮演",
@@ -11555,6 +12999,7 @@ const config = {
       players: "1",
     },
     1675: {
+      sortOrder: 2445,
       name: "Ultimate Stuntman （U）",
       url: "/roms/角色扮演/Ultimate Stuntman (U).nes",
       category: "角色扮演",
@@ -11563,6 +13008,7 @@ const config = {
       players: "1",
     },
     1676: {
+      sortOrder: 2446,
       name: "Ultraman Kurabu （J）",
       url: "/roms/平台游戏/Ultraman Kurabu (J).nes",
       category: "平台游戏",
@@ -11571,6 +13017,7 @@ const config = {
       players: "2",
     },
     1677: {
+      sortOrder: 2447,
       name: "Ultraman Kurabu 2 - Kaettekita Ultraman （J）",
       url: "/roms/平台游戏/Ultraman Kurabu 2 - Kaettekita Ultraman (J).nes",
       category: "平台游戏",
@@ -11579,6 +13026,7 @@ const config = {
       players: "2",
     },
     1678: {
+      sortOrder: 2448,
       name: "Ultraman Kurabu 3 （J）",
       url: "/roms/平台游戏/Ultraman Kurabu 3 (J).nes",
       category: "平台游戏",
@@ -11587,6 +13035,7 @@ const config = {
       players: "2",
     },
     1679: {
+      sortOrder: 2449,
       name: "Uncharted Waters （U）",
       url: "/roms/平台游戏/Uncharted Waters (U).nes",
       category: "平台游戏",
@@ -11595,6 +13044,7 @@ const config = {
       players: "2",
     },
     1680: {
+      sortOrder: 2450,
       name: "Untouchables, The （J）",
       url: "/roms/平台游戏/Untouchables, The (J).nes",
       category: "平台游戏",
@@ -11603,6 +13053,7 @@ const config = {
       players: "2",
     },
     1681: {
+      sortOrder: 2451,
       name: "Urusei Yatsura - Lum No Wedding Bell （J）",
       url: "/roms/平台游戏/Urusei Yatsura - Lum No Wedding Bell (J).nes",
       category: "平台游戏",
@@ -11611,6 +13062,7 @@ const config = {
       players: "2",
     },
     1682: {
+      sortOrder: 2452,
       name: "US Championship V'Ball （J）",
       url: "/roms/平台游戏/US Championship V'Ball (J).nes",
       category: "平台游戏",
@@ -11619,6 +13071,7 @@ const config = {
       players: "2",
     },
     1683: {
+      sortOrder: 2453,
       name: "Ushio To Tora - Shinen No Daiyou （J）",
       url: "/roms/平台游戏/Ushio To Tora - Shinen No Daiyou (J).nes",
       category: "平台游戏",
@@ -11627,6 +13080,7 @@ const config = {
       players: "2",
     },
     1684: {
+      sortOrder: 2454,
       name: "Utsurun Desu （J）",
       url: "/roms/平台游戏/Utsurun Desu (J).nes",
       category: "平台游戏",
@@ -11635,6 +13089,7 @@ const config = {
       players: "2",
     },
     1685: {
+      sortOrder: 2455,
       name: "Valis - The Fantastic Soldier （J）",
       url: "/roms/平台游戏/Valis - The Fantastic Soldier (J).nes",
       category: "平台游戏",
@@ -11643,6 +13098,7 @@ const config = {
       players: "2",
     },
     1686: {
+      sortOrder: 2456,
       name: "Valkyrie No Bouken - Toki No Kagi Densetsu （J）",
       url: "/roms/平台游戏/Valkyrie No Bouken - Toki No Kagi Densetsu (J).nes",
       category: "平台游戏",
@@ -11651,6 +13107,7 @@ const config = {
       players: "2",
     },
     1687: {
+      sortOrder: 2457,
       name: "Vegas Connection （J）",
       url: "/roms/平台游戏/Vegas Connection (J).nes",
       category: "平台游戏",
@@ -11659,6 +13116,7 @@ const config = {
       players: "2",
     },
     1688: {
+      sortOrder: 2458,
       name: "Venus Senki （J）",
       url: "/roms/平台游戏/Venus Senki (J).nes",
       category: "平台游戏",
@@ -11667,6 +13125,7 @@ const config = {
       players: "2",
     },
     1689: {
+      sortOrder: 2459,
       name: "Vindicators （U）",
       url: "/roms/平台游戏/Vindicators (U).nes",
       category: "平台游戏",
@@ -11675,6 +13134,7 @@ const config = {
       players: "2",
     },
     1691: {
+      sortOrder: 2460,
       name: "Volguard 2 （J）",
       url: "/roms/平台游戏/Volguard 2 (J).nes",
       category: "平台游戏",
@@ -11683,6 +13143,7 @@ const config = {
       players: "2",
     },
     1692: {
+      sortOrder: 2461,
       name: "vs slalom",
       url: "/roms/平台游戏/vs slalom.nes",
       category: "平台游戏",
@@ -11691,6 +13152,7 @@ const config = {
       players: "2",
     },
     1693: {
+      sortOrder: 2462,
       name: "vs soccer",
       url: "/roms/平台游戏/vs soccer.nes",
       category: "平台游戏",
@@ -11699,6 +13161,7 @@ const config = {
       players: "2",
     },
     1694: {
+      sortOrder: 2463,
       name: "wa",
       url: "/roms/平台游戏/wa.nes",
       category: "平台游戏",
@@ -11707,6 +13170,7 @@ const config = {
       players: "2",
     },
     1695: {
+      sortOrder: 2464,
       name: "wa2",
       url: "/roms/平台游戏/wa2.nes",
       category: "平台游戏",
@@ -11715,6 +13179,7 @@ const config = {
       players: "2",
     },
     1696: {
+      sortOrder: 2465,
       name: "Wai Wai World 2 - SOS!! Paseri Jou （J）",
       url: "/roms/平台游戏/Wai Wai World 2 - SOS!! Paseri Jou (J).nes",
       category: "平台游戏",
@@ -11723,6 +13188,7 @@ const config = {
       players: "2",
     },
     1697: {
+      sortOrder: 2466,
       name: "Wai Xin Zhan Shi",
       url: "/roms/平台游戏/Wai Xin Zhan Shi.nes",
       category: "平台游戏",
@@ -11731,6 +13197,7 @@ const config = {
       players: "2",
     },
     1698: {
+      sortOrder: 2467,
       name: "WaitAndSee",
       url: "/roms/平台游戏/WaitAndSee.nes",
       category: "平台游戏",
@@ -11739,6 +13206,7 @@ const config = {
       players: "2",
     },
     1699: {
+      sortOrder: 2468,
       name: "Wall Street Kid （U）",
       url: "/roms/平台游戏/Wall Street Kid (U).nes",
       category: "平台游戏",
@@ -11747,6 +13215,7 @@ const config = {
       players: "2",
     },
     1700: {
+      sortOrder: 2469,
       name: "Wally Bear and the No Gang （U）",
       url: "/roms/平台游戏/Wally Bear and the No Gang (U).nes",
       category: "平台游戏",
@@ -11755,6 +13224,7 @@ const config = {
       players: "2",
     },
     1701: {
+      sortOrder: 2470,
       name: "Wang Di",
       url: "/roms/平台游戏/Wang Di.nes",
       category: "平台游戏",
@@ -11763,6 +13233,7 @@ const config = {
       players: "2",
     },
     1702: {
+      sortOrder: 2471,
       name: "Wanpaku Duck Yume Bouken （J）",
       url: "/roms/平台游戏/Wanpaku Duck Yume Bouken (J).nes",
       category: "平台游戏",
@@ -11771,6 +13242,7 @@ const config = {
       players: "2",
     },
     1703: {
+      sortOrder: 2472,
       name: "warehn18",
       url: "/roms/平台游戏/warehn18.nes",
       category: "平台游戏",
@@ -11779,6 +13251,7 @@ const config = {
       players: "2",
     },
     1704: {
+      sortOrder: 2473,
       name: "Wario No Mori （J）",
       url: "/roms/平台游戏/Wario No Mori (J).nes",
       category: "平台游戏",
@@ -11787,6 +13260,7 @@ const config = {
       players: "1",
     },
     1705: {
+      sortOrder: 2474,
       name: "Warrior of Argos （J）",
       url: "/roms/平台游戏/Warrior of Argos (J).nes",
       category: "平台游戏",
@@ -11795,6 +13269,7 @@ const config = {
       players: "2",
     },
     1706: {
+      sortOrder: 2475,
       name: "wataru",
       url: "/roms/平台游戏/wataru.nes",
       category: "平台游戏",
@@ -11803,6 +13278,7 @@ const config = {
       players: "2",
     },
     1707: {
+      sortOrder: 2476,
       name: "Western Kids （J）",
       url: "/roms/平台游戏/Western Kids (J).nes",
       category: "平台游戏",
@@ -11811,6 +13287,7 @@ const config = {
       players: "2",
     },
     1708: {
+      sortOrder: 2477,
       name: "Wheel of Fortune （U）",
       url: "/roms/赛车游戏/Wheel of Fortune (U).nes",
       category: "赛车游戏",
@@ -11819,6 +13296,7 @@ const config = {
       players: "1",
     },
     1709: {
+      sortOrder: 2478,
       name: "Wheel of Fortune Family Edition （U）",
       url: "/roms/赛车游戏/Wheel of Fortune Family Edition (U).nes",
       category: "赛车游戏",
@@ -11827,6 +13305,7 @@ const config = {
       players: "1",
     },
     1710: {
+      sortOrder: 2479,
       name: "Wheel of Fortune Junior Edition （U）",
       url: "/roms/赛车游戏/Wheel of Fortune Junior Edition (U).nes",
       category: "赛车游戏",
@@ -11835,6 +13314,7 @@ const config = {
       players: "1",
     },
     1711: {
+      sortOrder: 2480,
       name: "Wheel of Fortune Starring Vanna White （U）",
       url: "/roms/赛车游戏/Wheel of Fortune Starring Vanna White (U).nes",
       category: "赛车游戏",
@@ -11843,6 +13323,7 @@ const config = {
       players: "1",
     },
     1712: {
+      sortOrder: 2481,
       name: "Where's Waldo （U）",
       url: "/roms/平台游戏/Where's Waldo (U).nes",
       category: "平台游戏",
@@ -11851,6 +13332,7 @@ const config = {
       players: "2",
     },
     1713: {
+      sortOrder: 2482,
       name: "White Lion Densetsu （J）",
       url: "/roms/平台游戏/White Lion Densetsu (J).nes",
       category: "平台游戏",
@@ -11859,6 +13341,7 @@ const config = {
       players: "2",
     },
     1714: {
+      sortOrder: 2483,
       name: "Whomp'Em （U）",
       url: "/roms/平台游戏/Whomp'Em (U).nes",
       category: "平台游戏",
@@ -11867,6 +13350,7 @@ const config = {
       players: "2",
     },
     1715: {
+      sortOrder: 2484,
       name: "Wild Gunman （JUE）",
       url: "/roms/动作游戏/Wild Gunman (JUE).nes",
       category: "动作游戏",
@@ -11875,6 +13359,7 @@ const config = {
       players: "1",
     },
     1716: {
+      sortOrder: 2485,
       name: "Willow （J）",
       url: "/roms/平台游戏/Willow (J).nes",
       category: "平台游戏",
@@ -11883,6 +13368,7 @@ const config = {
       players: "2",
     },
     1717: {
+      sortOrder: 2486,
       name: "Wily & Light No Rockboard - That's Paradise （J）",
       url: "/roms/平台游戏/Wily & Light No Rockboard - That's Paradise (J).nes",
       category: "平台游戏",
@@ -11891,6 +13377,7 @@ const config = {
       players: "2",
     },
     1718: {
+      sortOrder: 2487,
       name: "Win, Lose or Draw （U）",
       url: "/roms/平台游戏/Win, Lose or Draw (U).nes",
       category: "平台游戏",
@@ -11899,6 +13386,7 @@ const config = {
       players: "2",
     },
     1719: {
+      sortOrder: 2488,
       name: "Wing of Madoola, The （（J）",
       url: "/roms/平台游戏/Wing of Madoola, The ((J).nes",
       category: "平台游戏",
@@ -11907,6 +13395,7 @@ const config = {
       players: "2",
     },
     1720: {
+      sortOrder: 2489,
       name: "Wit's （J）",
       url: "/roms/平台游戏/Wit's (J).nes",
       category: "平台游戏",
@@ -11915,6 +13404,7 @@ const config = {
       players: "2",
     },
     1721: {
+      sortOrder: 2490,
       name: "Wizardry - Proving Grounds of the Mad Overlord （J）",
       url: "/roms/平台游戏/Wizardry - Proving Grounds of the Mad Overlord (J).nes",
       category: "平台游戏",
@@ -11923,6 +13413,7 @@ const config = {
       players: "2",
     },
     1722: {
+      sortOrder: 2491,
       name: "Wizardry 2 - Legacy of Llylgamyn （J）",
       url: "/roms/平台游戏/Wizardry 2 - Legacy of Llylgamyn (J).nes",
       category: "平台游戏",
@@ -11931,6 +13422,7 @@ const config = {
       players: "2",
     },
     1723: {
+      sortOrder: 2492,
       name: "Wizardry 3 - The Knight of Diamonds （J）",
       url: "/roms/平台游戏/Wizardry 3 - The Knight of Diamonds (J).nes",
       category: "平台游戏",
@@ -11939,6 +13431,7 @@ const config = {
       players: "2",
     },
     1724: {
+      sortOrder: 2493,
       name: "Wizards & Warriors （U）",
       url: "/roms/平台游戏/Wizards & Warriors (U).nes",
       category: "平台游戏",
@@ -11947,6 +13440,7 @@ const config = {
       players: "2",
     },
     1725: {
+      sortOrder: 2494,
       name: "Wizards & Warriors 3 （U）",
       url: "/roms/平台游戏/Wizards & Warriors 3 (U).nes",
       category: "平台游戏",
@@ -11955,6 +13449,7 @@ const config = {
       players: "2",
     },
     1726: {
+      sortOrder: 2495,
       name: "Wolverine （U）",
       url: "/roms/平台游戏/Wolverine (U).nes",
       category: "平台游戏",
@@ -11963,6 +13458,7 @@ const config = {
       players: "2",
     },
     1727: {
+      sortOrder: 2496,
       name: "Woody Poko （J）",
       url: "/roms/平台游戏/Woody Poko (J).nes",
       category: "平台游戏",
@@ -11971,6 +13467,7 @@ const config = {
       players: "2",
     },
     1728: {
+      sortOrder: 2497,
       name: "World Boxing （J）",
       url: "/roms/平台游戏/World Boxing (J).nes",
       category: "平台游戏",
@@ -11979,6 +13476,7 @@ const config = {
       players: "2",
     },
     1729: {
+      sortOrder: 2498,
       name: "World Champ （U）",
       url: "/roms/平台游戏/World Champ (U).nes",
       category: "平台游戏",
@@ -11987,6 +13485,7 @@ const config = {
       players: "2",
     },
     1730: {
+      sortOrder: 2499,
       name: "World Games （U）",
       url: "/roms/平台游戏/World Games (U).nes",
       category: "平台游戏",
@@ -11995,6 +13494,7 @@ const config = {
       players: "2",
     },
     1731: {
+      sortOrder: 2500,
       name: "World Grand-Prix - Pole To Finish （J）",
       url: "/roms/平台游戏/World Grand-Prix - Pole To Finish (J).nes",
       category: "平台游戏",
@@ -12003,6 +13503,7 @@ const config = {
       players: "2",
     },
     1732: {
+      sortOrder: 2501,
       name: "World Heroes 2 （UNL）",
       url: "/roms/平台游戏/World Heroes 2 (UNL).nes",
       category: "平台游戏",
@@ -12011,6 +13512,7 @@ const config = {
       players: "2",
     },
     1733: {
+      sortOrder: 2502,
       name: "World Super Tennis （J）",
       url: "/roms/体育游戏/World Super Tennis (J).nes",
       category: "体育游戏",
@@ -12019,6 +13521,7 @@ const config = {
       players: "2",
     },
     1734: {
+      sortOrder: 2503,
       name: "wrest",
       url: "/roms/平台游戏/wrest.nes",
       category: "平台游戏",
@@ -12027,6 +13530,7 @@ const config = {
       players: "2",
     },
     1735: {
+      sortOrder: 2504,
       name: "Xevious （J）",
       url: "/roms/射击游戏/Xevious (J).nes",
       category: "射击游戏",
@@ -12035,6 +13539,7 @@ const config = {
       players: "1",
     },
     1736: {
+      sortOrder: 2505,
       name: "Xexyz （U）",
       url: "/roms/平台游戏/Xexyz (U).nes",
       category: "平台游戏",
@@ -12043,6 +13548,7 @@ const config = {
       players: "2",
     },
     1737: {
+      sortOrder: 2506,
       name: "xmem",
       url: "/roms/平台游戏/xmem.nes",
       category: "平台游戏",
@@ -12051,6 +13557,7 @@ const config = {
       players: "2",
     },
     1738: {
+      sortOrder: 2507,
       name: "Yaji Kita Chin Douchuu （J）",
       url: "/roms/平台游戏/Yaji Kita Chin Douchuu (J).nes",
       category: "平台游戏",
@@ -12059,6 +13566,7 @@ const config = {
       players: "2",
     },
     1739: {
+      sortOrder: 2508,
       name: "Yamamura Misa Suspense - Kyouto Hana No Misshitsu Satsujin （",
       url: "/roms/平台游戏/Yamamura Misa Suspense - Kyouto Hana No Misshitsu Satsujin (.nes",
       category: "平台游戏",
@@ -12067,6 +13575,7 @@ const config = {
       players: "2",
     },
     1740: {
+      sortOrder: 2509,
       name: "Yamamura Misa Suspense - Kyouto Ryuu No Tera Satsujin （J）",
       url: "/roms/平台游戏/Yamamura Misa Suspense - Kyouto Ryuu No Tera Satsujin (J).nes",
       category: "平台游戏",
@@ -12075,6 +13584,7 @@ const config = {
       players: "2",
     },
     1741: {
+      sortOrder: 2510,
       name: "Yamamura Misa Suspense - Kyouto Zaiteku Satsujin Jiken （J）",
       url: "/roms/平台游戏/Yamamura Misa Suspense - Kyouto Zaiteku Satsujin Jiken (J).nes",
       category: "平台游戏",
@@ -12083,6 +13593,7 @@ const config = {
       players: "2",
     },
     1743: {
+      sortOrder: 2511,
       name: "ylqxz",
       url: "/roms/平台游戏/ylqxz.nes",
       category: "平台游戏",
@@ -12091,6 +13602,7 @@ const config = {
       players: "2",
     },
     1744: {
+      sortOrder: 2512,
       name: "Yokohama Renzoku Satsujin Jiken （J）",
       url: "/roms/平台游戏/Yokohama Renzoku Satsujin Jiken (J).nes",
       category: "平台游戏",
@@ -12099,6 +13611,7 @@ const config = {
       players: "2",
     },
     1745: {
+      sortOrder: 2513,
       name: "Yong Ze Do Re Long 6 （C）",
       url: "/roms/平台游戏/Yong Ze Do Re Long 6 (C).nes",
       category: "平台游戏",
@@ -12107,6 +13620,7 @@ const config = {
       players: "2",
     },
     1747: {
+      sortOrder: 2514,
       name: "Yoshi Hash Cookie （J）",
       url: "/roms/平台游戏/Yoshi Hash Cookie (J).nes",
       category: "平台游戏",
@@ -12115,6 +13629,7 @@ const config = {
       players: "1",
     },
     1748: {
+      sortOrder: 2515,
       name: "Yoshi No Cookie （J）",
       url: "/roms/平台游戏/Yoshi No Cookie (J).nes",
       category: "平台游戏",
@@ -12123,6 +13638,7 @@ const config = {
       players: "1",
     },
     1749: {
+      sortOrder: 2516,
       name: "Yoshi No Tamago （C）",
       url: "/roms/平台游戏/Yoshi No Tamago (C).nes",
       category: "平台游戏",
@@ -12131,6 +13647,7 @@ const config = {
       players: "1",
     },
     1750: {
+      sortOrder: 2517,
       name: "Yoshi No Tamago （J）",
       url: "/roms/平台游戏/Yoshi No Tamago (J).nes",
       category: "平台游戏",
@@ -12139,6 +13656,7 @@ const config = {
       players: "1",
     },
     1751: {
+      sortOrder: 2518,
       name: "Youkai Douchuuki （J）",
       url: "/roms/平台游戏/Youkai Douchuuki (J).nes",
       category: "平台游戏",
@@ -12147,6 +13665,7 @@ const config = {
       players: "2",
     },
     1752: {
+      sortOrder: 2519,
       name: "Youkai Kurabu （J）",
       url: "/roms/平台游戏/Youkai Kurabu (J).nes",
       category: "平台游戏",
@@ -12155,6 +13674,7 @@ const config = {
       players: "2",
     },
     1753: {
+      sortOrder: 2520,
       name: "Young Indiana Jones Chronicles, The （U）",
       url: "/roms/平台游戏/Young Indiana Jones Chronicles, The (U).nes",
       category: "平台游戏",
@@ -12163,6 +13683,7 @@ const config = {
       players: "2",
     },
     1754: {
+      sortOrder: 2521,
       name: "youyou_c",
       url: "/roms/平台游戏/youyou_c.nes",
       category: "平台游戏",
@@ -12171,6 +13692,7 @@ const config = {
       players: "2",
     },
     1755: {
+      sortOrder: 2522,
       name: "Ys （J）",
       url: "/roms/平台游戏/Ys (J).nes",
       category: "平台游戏",
@@ -12179,6 +13701,7 @@ const config = {
       players: "2",
     },
     1756: {
+      sortOrder: 2523,
       name: "Ys 2 - Ancient Ys Vanished （J）",
       url: "/roms/平台游戏/Ys 2 - Ancient Ys Vanished (J).nes",
       category: "平台游戏",
@@ -12187,6 +13710,7 @@ const config = {
       players: "2",
     },
     1757: {
+      sortOrder: 2524,
       name: "Ys 3 - Wanderers From Ys （J）",
       url: "/roms/平台游戏/Ys 3 - Wanderers From Ys (J).nes",
       category: "平台游戏",
@@ -12195,6 +13719,7 @@ const config = {
       players: "2",
     },
     1758: {
+      sortOrder: 2525,
       name: "Yume Penguin Monogatari （J）",
       url: "/roms/平台游戏/Yume Penguin Monogatari (J).nes",
       category: "平台游戏",
@@ -12203,6 +13728,7 @@ const config = {
       players: "2",
     },
     1759: {
+      sortOrder: 2526,
       name: "Yuu_Yuu",
       url: "/roms/平台游戏/Yuu_Yuu.nes",
       category: "平台游戏",
@@ -12211,6 +13737,7 @@ const config = {
       players: "2",
     },
     1763: {
+      sortOrder: 2527,
       name: "Zen Intergalactic Ninja （U）",
       url: "/roms/平台游戏/Zen Intergalactic Ninja (U).nes",
       category: "平台游戏",
@@ -12219,6 +13746,7 @@ const config = {
       players: "2",
     },
     1764: {
+      sortOrder: 2528,
       name: "Zenbei!! Pro Basketball （J）",
       url: "/roms/平台游戏/Zenbei!! Pro Basketball (J).nes",
       category: "平台游戏",
@@ -12227,6 +13755,7 @@ const config = {
       players: "2",
     },
     1765: {
+      sortOrder: 2529,
       name: "Zippy Race （J）",
       url: "/roms/平台游戏/Zippy Race (J).nes",
       category: "平台游戏",
@@ -12235,6 +13764,7 @@ const config = {
       players: "2",
     },
     1766: {
+      sortOrder: 2530,
       name: "三国志超级版",
       url: "/roms/平台游戏/三国志超级版.nes",
       category: "平台游戏",
@@ -12243,6 +13773,7 @@ const config = {
       players: "2",
     },
     1767: {
+      sortOrder: 2531,
       name: "侍魂",
       url: "/roms/平台游戏/侍魂.nes",
       category: "平台游戏",
@@ -12251,6 +13782,7 @@ const config = {
       players: "2",
     },
     1768: {
+      sortOrder: 2532,
       name: "侍魂III",
       url: "/roms/平台游戏/侍魂III.nes",
       category: "平台游戏",
@@ -12259,6 +13791,7 @@ const config = {
       players: "2",
     },
     1770: {
+      sortOrder: 2533,
       name: "侠客情-荆轲刺秦王",
       url: "/roms/平台游戏/侠客情-荆轲刺秦王.nes",
       category: "平台游戏",
@@ -12267,6 +13800,7 @@ const config = {
       players: "2",
     },
     1771: {
+      sortOrder: 2534,
       name: "假面忍者花丸",
       url: "/roms/平台游戏/假面忍者花丸.nes",
       category: "平台游戏",
@@ -12275,6 +13809,7 @@ const config = {
       players: "2",
     },
     1772: {
+      sortOrder: 2535,
       name: "兴奋自动二轮",
       url: "/roms/平台游戏/兴奋自动二轮.nes",
       category: "平台游戏",
@@ -12283,6 +13818,7 @@ const config = {
       players: "2",
     },
     1773: {
+      sortOrder: 2536,
       name: "兽王记",
       url: "/roms/平台游戏/兽王记.nes",
       category: "平台游戏",
@@ -12291,6 +13827,7 @@ const config = {
       players: "2",
     },
     1775: {
+      sortOrder: 2537,
       name: "勇者斗恶龙3（中文）",
       url: "/roms/角色扮演/勇者斗恶龙3(中文).nes",
       category: "角色扮演",
@@ -12299,6 +13836,7 @@ const config = {
       players: "1",
     },
     1776: {
+      sortOrder: 2538,
       name: "勇者斗恶龙4中文版",
       url: "/roms/角色扮演/勇者斗恶龙4中文版.nes",
       category: "角色扮演",
@@ -12307,6 +13845,7 @@ const config = {
       players: "1",
     },
     1778: {
+      sortOrder: 2539,
       name: "勇者斗恶龙6（中文）",
       url: "/roms/角色扮演/勇者斗恶龙6(中文).nes",
       category: "角色扮演",
@@ -12315,6 +13854,7 @@ const config = {
       players: "1",
     },
     1779: {
+      sortOrder: 2540,
       name: "勇者斗恶龙7（中文）",
       url: "/roms/角色扮演/勇者斗恶龙7(中文).nes",
       category: "角色扮演",
@@ -12323,6 +13863,7 @@ const config = {
       players: "1",
     },
     1780: {
+      sortOrder: 2541,
       name: "勇者斗恶龙8（中文）",
       url: "/roms/角色扮演/勇者斗恶龙8(中文).nes",
       category: "角色扮演",
@@ -12331,6 +13872,7 @@ const config = {
       players: "1",
     },
     1782: {
+      sortOrder: 2542,
       name: "印地安那琼斯-毁灭之庙",
       url: "/roms/平台游戏/印地安那琼斯-毁灭之庙.nes",
       category: "平台游戏",
@@ -12339,6 +13881,7 @@ const config = {
       players: "2",
     },
     1783: {
+      sortOrder: 2543,
       name: "口袋妖怪金",
       url: "/roms/角色扮演/口袋妖怪金.nes",
       category: "角色扮演",
@@ -12347,6 +13890,7 @@ const config = {
       players: "2",
     },
     1784: {
+      sortOrder: 2544,
       name: "吞食天地2",
       url: "/roms/平台游戏/吞食天地2.nes",
       category: "平台游戏",
@@ -12355,6 +13899,7 @@ const config = {
       players: "2",
     },
     1785: {
+      sortOrder: 2545,
       name: "吞食天地2简中小字体版（zymgundam转）",
       url: "/roms/平台游戏/吞食天地2简中小字体版(zymgundam转).nes",
       category: "平台游戏",
@@ -12363,6 +13908,7 @@ const config = {
       players: "2",
     },
     1786: {
+      sortOrder: 2546,
       name: "地道战",
       url: "/roms/平台游戏/地道战.nes",
       category: "平台游戏",
@@ -12371,6 +13917,7 @@ const config = {
       players: "2",
     },
     1787: {
+      sortOrder: 2547,
       name: "基督山恩仇记",
       url: "/roms/平台游戏/基督山恩仇记.nes",
       category: "平台游戏",
@@ -12379,6 +13926,7 @@ const config = {
       players: "2",
     },
     1788: {
+      sortOrder: 2548,
       name: "大战略",
       url: "/roms/平台游戏/大战略.nes",
       category: "平台游戏",
@@ -12387,6 +13935,7 @@ const config = {
       players: "2",
     },
     1789: {
+      sortOrder: 2549,
       name: "妈妈",
       url: "/roms/平台游戏/妈妈.nes",
       category: "平台游戏",
@@ -12395,6 +13944,7 @@ const config = {
       players: "2",
     },
     1790: {
+      sortOrder: 2550,
       name: "妖怪大魔境",
       url: "/roms/平台游戏/妖怪大魔境.nes",
       category: "平台游戏",
@@ -12403,6 +13953,7 @@ const config = {
       players: "2",
     },
     1792: {
+      sortOrder: 2551,
       name: "学习卡",
       url: "/roms/平台游戏/学习卡.nes",
       category: "平台游戏",
@@ -12411,6 +13962,7 @@ const config = {
       players: "2",
     },
     1794: {
+      sortOrder: 2552,
       name: "封神榜",
       url: "/roms/平台游戏/封神榜.nes",
       category: "平台游戏",
@@ -12419,6 +13971,7 @@ const config = {
       players: "2",
     },
     1795: {
+      sortOrder: 2553,
       name: "小偷抢银行",
       url: "/roms/平台游戏/小偷抢银行.nes",
       category: "平台游戏",
@@ -12427,6 +13980,7 @@ const config = {
       players: "2",
     },
     1797: {
+      sortOrder: 2554,
       name: "小飞侠",
       url: "/roms/平台游戏/小飞侠.nes",
       category: "平台游戏",
@@ -12435,6 +13989,7 @@ const config = {
       players: "2",
     },
     1798: {
+      sortOrder: 2555,
       name: "岳飞传",
       url: "/roms/平台游戏/岳飞传.nes",
       category: "平台游戏",
@@ -12443,6 +13998,7 @@ const config = {
       players: "2",
     },
     1799: {
+      sortOrder: 2556,
       name: "希特勒复活",
       url: "/roms/平台游戏/希特勒复活.nes",
       category: "平台游戏",
@@ -12451,6 +14007,7 @@ const config = {
       players: "2",
     },
     1800: {
+      sortOrder: 2557,
       name: "希魔复活",
       url: "/roms/平台游戏/希魔复活.nes",
       category: "平台游戏",
@@ -12459,6 +14016,7 @@ const config = {
       players: "2",
     },
     1801: {
+      sortOrder: 2558,
       name: "异形 中文",
       url: "/roms/动作游戏/异形 中文.nes",
       category: "动作游戏",
@@ -12467,6 +14025,7 @@ const config = {
       players: "1",
     },
     1802: {
+      sortOrder: 2559,
       name: "异形",
       url: "/roms/动作游戏/异形.nes",
       category: "动作游戏",
@@ -12475,6 +14034,7 @@ const config = {
       players: "1",
     },
     1803: {
+      sortOrder: 2560,
       name: "异形3",
       url: "/roms/动作游戏/异形3.nes",
       category: "动作游戏",
@@ -12483,6 +14043,7 @@ const config = {
       players: "1",
     },
     1804: {
+      sortOrder: 2561,
       name: "快打传说",
       url: "/roms/格斗游戏/快打传说.nes",
       category: "格斗游戏",
@@ -12491,6 +14052,7 @@ const config = {
       players: "2",
     },
     1806: {
+      sortOrder: 2562,
       name: "成龙之龙（中文）",
       url: "/roms/平台游戏/成龙之龙(中文).nes",
       category: "平台游戏",
@@ -12499,6 +14061,7 @@ const config = {
       players: "2",
     },
     1807: {
+      sortOrder: 2563,
       name: "打砖块",
       url: "/roms/平台游戏/打砖块.nes",
       category: "平台游戏",
@@ -12507,6 +14070,7 @@ const config = {
       players: "2",
     },
     1808: {
+      sortOrder: 2564,
       name: "数码暴龙水晶版",
       url: "/roms/平台游戏/数码暴龙水晶版.nes",
       category: "平台游戏",
@@ -12515,6 +14079,7 @@ const config = {
       players: "2",
     },
     1809: {
+      sortOrder: 2565,
       name: "新西兰故事",
       url: "/roms/平台游戏/新西兰故事.nes",
       category: "平台游戏",
@@ -12523,6 +14088,7 @@ const config = {
       players: "2",
     },
     1810: {
+      sortOrder: 2566,
       name: "星际坦克",
       url: "/roms/平台游戏/星际坦克.nes",
       category: "平台游戏",
@@ -12531,6 +14097,7 @@ const config = {
       players: "2",
     },
     1811: {
+      sortOrder: 2567,
       name: "星际战士",
       url: "/roms/平台游戏/星际战士.nes",
       category: "平台游戏",
@@ -12539,6 +14106,7 @@ const config = {
       players: "2",
     },
     1812: {
+      sortOrder: 2568,
       name: "星际战士中文版",
       url: "/roms/平台游戏/星际战士中文版.nes",
       category: "平台游戏",
@@ -12547,6 +14115,7 @@ const config = {
       players: "2",
     },
     1814: {
+      sortOrder: 2569,
       name: "星际旅行（英文版）",
       url: "/roms/平台游戏/星际旅行(英文版).nes",
       category: "平台游戏",
@@ -12555,6 +14124,7 @@ const config = {
       players: "2",
     },
     1855: {
+      sortOrder: 2570,
       name: "智力类 - 混沌世界",
       url: "/roms/平台游戏/智力类 - 混沌世界.nes",
       category: "平台游戏",
@@ -12563,6 +14133,7 @@ const config = {
       players: "2",
     },
     1870: {
+      sortOrder: 2571,
       name: "暗杀希特勒",
       url: "/roms/平台游戏/暗杀希特勒.nes",
       category: "平台游戏",
@@ -12571,6 +14142,7 @@ const config = {
       players: "2",
     },
     1871: {
+      sortOrder: 2572,
       name: "最终幻想2",
       url: "/roms/角色扮演/最终幻想2.nes",
       category: "角色扮演",
@@ -12579,6 +14151,7 @@ const config = {
       players: "1",
     },
     1872: {
+      sortOrder: 2573,
       name: "最终幻想3",
       url: "/roms/角色扮演/最终幻想3.nes",
       category: "角色扮演",
@@ -12587,6 +14160,7 @@ const config = {
       players: "1",
     },
     1873: {
+      sortOrder: 2574,
       name: "杀虫大战",
       url: "/roms/平台游戏/杀虫大战.nes",
       category: "平台游戏",
@@ -12595,6 +14169,7 @@ const config = {
       players: "2",
     },
     1894: {
+      sortOrder: 2575,
       name: "欧陆之战",
       url: "/roms/平台游戏/欧陆之战.nes",
       category: "平台游戏",
@@ -12603,6 +14178,7 @@ const config = {
       players: "2",
     },
     1895: {
+      sortOrder: 2576,
       name: "泰坦尼克号",
       url: "/roms/平台游戏/泰坦尼克号.nes",
       category: "平台游戏",
@@ -12611,6 +14187,7 @@ const config = {
       players: "2",
     },
     1896: {
+      sortOrder: 2577,
       name: "烈火",
       url: "/roms/平台游戏/烈火.nes",
       category: "平台游戏",
@@ -12619,6 +14196,7 @@ const config = {
       players: "2",
     },
     1897: {
+      sortOrder: 2578,
       name: "烟山90坦克",
       url: "/roms/平台游戏/烟山90坦克.nes",
       category: "平台游戏",
@@ -12627,6 +14205,7 @@ const config = {
       players: "2",
     },
     1898: {
+      sortOrder: 2579,
       name: "烟山坦克1990",
       url: "/roms/平台游戏/烟山坦克1990.nes",
       category: "平台游戏",
@@ -12635,6 +14214,7 @@ const config = {
       players: "2",
     },
     1900: {
+      sortOrder: 2580,
       name: "爆笑三国",
       url: "/roms/平台游戏/爆笑三国.nes",
       category: "平台游戏",
@@ -12643,6 +14223,7 @@ const config = {
       players: "2",
     },
     1902: {
+      sortOrder: 2581,
       name: "特救指令",
       url: "/roms/平台游戏/特救指令.nes",
       category: "平台游戏",
@@ -12651,6 +14232,7 @@ const config = {
       players: "2",
     },
     1903: {
+      sortOrder: 2582,
       name: "特救指令汉化版0.8",
       url: "/roms/平台游戏/特救指令汉化版0.8.nes",
       category: "平台游戏",
@@ -12659,6 +14241,7 @@ const config = {
       players: "2",
     },
     1904: {
+      sortOrder: 2583,
       name: "特种部队",
       url: "/roms/平台游戏/特种部队.nes",
       category: "平台游戏",
@@ -12667,6 +14250,7 @@ const config = {
       players: "2",
     },
     1905: {
+      sortOrder: 2584,
       name: "狮子王3",
       url: "/roms/平台游戏/狮子王3.nes",
       category: "平台游戏",
@@ -12675,6 +14259,7 @@ const config = {
       players: "2",
     },
     1906: {
+      sortOrder: 2585,
       name: "瓦里奥森林",
       url: "/roms/平台游戏/瓦里奥森林.nes",
       category: "平台游戏",
@@ -12683,6 +14268,7 @@ const config = {
       players: "2",
     },
     1907: {
+      sortOrder: 2586,
       name: "生化危机",
       url: "/roms/平台游戏/生化危机.nes",
       category: "平台游戏",
@@ -12691,6 +14277,7 @@ const config = {
       players: "2",
     },
     1908: {
+      sortOrder: 2587,
       name: "皮诺曹的复苏",
       url: "/roms/平台游戏/皮诺曹的复苏.nes",
       category: "平台游戏",
@@ -12699,6 +14286,7 @@ const config = {
       players: "2",
     },
     1911: {
+      sortOrder: 2588,
       name: "竞速类 -公路赛车",
       url: "/roms/平台游戏/竞速类 -公路赛车.nes",
       category: "平台游戏",
@@ -12707,6 +14295,7 @@ const config = {
       players: "2",
     },
     1912: {
+      sortOrder: 2589,
       name: "竞速类 -南极大冒险",
       url: "/roms/平台游戏/竞速类 -南极大冒险.nes",
       category: "平台游戏",
@@ -12715,6 +14304,7 @@ const config = {
       players: "2",
     },
     1914: {
+      sortOrder: 2590,
       name: "米老鼠7",
       url: "/roms/平台游戏/米老鼠7.nes",
       category: "平台游戏",
@@ -12723,6 +14313,7 @@ const config = {
       players: "2",
     },
     1915: {
+      sortOrder: 2591,
       name: "终东坦克大战",
       url: "/roms/平台游戏/终东坦克大战.nes",
       category: "平台游戏",
@@ -12731,6 +14322,7 @@ const config = {
       players: "2",
     },
     1917: {
+      sortOrder: 2592,
       name: "绿野仙踪",
       url: "/roms/平台游戏/绿野仙踪.nes",
       category: "平台游戏",
@@ -12739,6 +14331,7 @@ const config = {
       players: "2",
     },
     1918: {
+      sortOrder: 2593,
       name: "美女与野兽",
       url: "/roms/平台游戏/美女与野兽.nes",
       category: "平台游戏",
@@ -12747,6 +14340,7 @@ const config = {
       players: "2",
     },
     1919: {
+      sortOrder: 2594,
       name: "翼人",
       url: "/roms/平台游戏/翼人.nes",
       category: "平台游戏",
@@ -12755,6 +14349,7 @@ const config = {
       players: "2",
     },
     1920: {
+      sortOrder: 2595,
       name: "耀奇之神奇蛋仔",
       url: "/roms/平台游戏/耀奇之神奇蛋仔.nes",
       category: "平台游戏",
@@ -12763,6 +14358,7 @@ const config = {
       players: "2",
     },
     1922: {
+      sortOrder: 2596,
       name: "英雄传奇（中文）",
       url: "/roms/平台游戏/英雄传奇(中文) .nes",
       category: "平台游戏",
@@ -12771,6 +14367,7 @@ const config = {
       players: "2",
     },
     1924: {
+      sortOrder: 2597,
       name: "西天取经",
       url: "/roms/平台游戏/西天取经.nes",
       category: "平台游戏",
@@ -12779,6 +14376,7 @@ const config = {
       players: "2",
     },
     1928: {
+      sortOrder: 2598,
       name: "角色类 - 光之神话",
       url: "/roms/平台游戏/角色类 - 光之神话.nes",
       category: "平台游戏",
@@ -12787,6 +14385,7 @@ const config = {
       players: "2",
     },
     1929: {
+      sortOrder: 2599,
       name: "角色类 - 古墓丽影",
       url: "/roms/平台游戏/角色类 - 古墓丽影.nes",
       category: "平台游戏",
@@ -12795,6 +14394,7 @@ const config = {
       players: "2",
     },
     1930: {
+      sortOrder: 2600,
       name: "角色类 - 小美人鱼",
       url: "/roms/平台游戏/角色类 - 小美人鱼.nes",
       category: "平台游戏",
@@ -12803,6 +14403,7 @@ const config = {
       players: "2",
     },
     1944: {
+      sortOrder: 2601,
       name: "赌神",
       url: "/roms/平台游戏/赌神.nes",
       category: "平台游戏",
@@ -12811,6 +14412,7 @@ const config = {
       players: "2",
     },
     1945: {
+      sortOrder: 2602,
       name: "赛尔达传说",
       url: "/roms/平台游戏/赛尔达传说.nes",
       category: "平台游戏",
@@ -12819,6 +14421,7 @@ const config = {
       players: "2",
     },
     1946: {
+      sortOrder: 2603,
       name: "赛尔达传说2",
       url: "/roms/平台游戏/赛尔达传说2.nes",
       category: "平台游戏",
@@ -12827,6 +14430,7 @@ const config = {
       players: "2",
     },
     1951: {
+      sortOrder: 2604,
       name: "越野机车",
       url: "/roms/平台游戏/越野机车.nes",
       category: "平台游戏",
@@ -12835,6 +14439,7 @@ const config = {
       players: "2",
     },
     1953: {
+      sortOrder: 2605,
       name: "踢王",
       url: "/roms/平台游戏/踢王.nes",
       category: "平台游戏",
@@ -12843,6 +14448,7 @@ const config = {
       players: "2",
     },
     1955: {
+      sortOrder: 2606,
       name: "野狼突击队",
       url: "/roms/平台游戏/野狼突击队.nes",
       category: "平台游戏",
@@ -12851,6 +14457,7 @@ const config = {
       players: "2",
     },
     1956: {
+      sortOrder: 2607,
       name: "铁拳",
       url: "/roms/平台游戏/铁拳.nes",
       category: "平台游戏",
@@ -12859,6 +14466,7 @@ const config = {
       players: "2",
     },
     1957: {
+      sortOrder: 2608,
       name: "铁拳2（中文）",
       url: "/roms/平台游戏/铁拳2(中文).nes",
       category: "平台游戏",
@@ -12867,6 +14475,7 @@ const config = {
       players: "2",
     },
     1958: {
+      sortOrder: 2609,
       name: "铁拳3（中文）",
       url: "/roms/平台游戏/铁拳3(中文).nes",
       category: "平台游戏",
@@ -12875,6 +14484,7 @@ const config = {
       players: "2",
     },
     1960: {
+      sortOrder: 2610,
       name: "银河战士",
       url: "/roms/动作冒险/银河战士.nes",
       category: "动作冒险",
@@ -12883,6 +14493,7 @@ const config = {
       players: "1",
     },
     1961: {
+      sortOrder: 2611,
       name: "长枪手传奇",
       url: "/roms/平台游戏/长枪手传奇.nes",
       category: "平台游戏",
@@ -12891,6 +14502,7 @@ const config = {
       players: "2",
     },
     1962: {
+      sortOrder: 2612,
       name: "阿贝道X",
       url: "/roms/平台游戏/阿贝道X.nes",
       category: "平台游戏",
@@ -12899,6 +14511,7 @@ const config = {
       players: "2",
     },
     1964: {
+      sortOrder: 2613,
       name: "音速小子5 （经典）",
       url: "/roms/平台游戏/音速小子5 (经典） .nes",
       category: "平台游戏",
@@ -12907,6 +14520,7 @@ const config = {
       players: "2",
     },
     1965: {
+      sortOrder: 16,
       name: "音速小子（马里奥版）",
       url: "/roms/平台游戏/音速小子（马里奥版）.nes",
       category: "平台游戏",
@@ -12915,6 +14529,7 @@ const config = {
       players: "2",
     },
     1966: {
+      sortOrder: 2615,
       name: "马戏团",
       url: "/roms/平台游戏/马戏团.nes",
       category: "平台游戏",
@@ -12923,6 +14538,7 @@ const config = {
       players: "2",
     },
     1967: {
+      sortOrder: 2616,
       name: "魔导士阴谋",
       url: "/roms/平台游戏/魔导士阴谋.nes",
       category: "平台游戏",
@@ -12931,6 +14547,7 @@ const config = {
       players: "2",
     },
     1968: {
+      sortOrder: 2617,
       name: "魔法门之英雄无敌",
       url: "/roms/平台游戏/魔法门之英雄无敌.nes",
       category: "平台游戏",
@@ -12939,6 +14556,7 @@ const config = {
       players: "2",
     },
     1969: {
+      sortOrder: 2618,
       name: "魔神法师",
       url: "/roms/平台游戏/魔神法师.nes",
       category: "平台游戏",
@@ -12947,6 +14565,7 @@ const config = {
       players: "2",
     },
     1970: {
+      sortOrder: 2619,
       name: "魔神英雄传",
       url: "/roms/平台游戏/魔神英雄传.nes",
       category: "平台游戏",
@@ -12955,6 +14574,7 @@ const config = {
       players: "2",
     },
     1971: {
+      sortOrder: 2620,
       name: "黑暗之蛊",
       url: "/roms/平台游戏/黑暗之蛊.nes",
       category: "平台游戏",
@@ -12963,6 +14583,7 @@ const config = {
       players: "2",
     },
     1972: {
+      sortOrder: 2621,
       name: "龙牙",
       url: "/roms/平台游戏/龙牙.nes",
       category: "平台游戏",
@@ -12971,6 +14592,7 @@ const config = {
       players: "2",
     },
     1973: {
+      sortOrder: 2622,
       name: "龙珠Z",
       url: "/roms/平台游戏/龙珠Z.nes",
       category: "平台游戏",
@@ -12979,6 +14601,7 @@ const config = {
       players: "2",
     },
     1975: {
+      sortOrder: 2623,
       name: "龙珠Z3",
       url: "/roms/平台游戏/龙珠Z3.nes",
       category: "平台游戏",
@@ -12987,6 +14610,7 @@ const config = {
       players: "2",
     },
     1976: {
+      sortOrder: 2624,
       name: "龙珠Z外传",
       url: "/roms/平台游戏/龙珠Z外传.nes",
       category: "平台游戏",
@@ -12995,6 +14619,7 @@ const config = {
       players: "2",
     },
     1977: {
+      sortOrder: 2625,
       name: "龙珠Z天下第一比武大会",
       url: "/roms/平台游戏/龙珠Z天下第一比武大会.nes",
       category: "平台游戏",
@@ -13003,6 +14628,7 @@ const config = {
       players: "2",
     },
     1978: {
+      sortOrder: 2626,
       name: "龙珠英雄",
       url: "/roms/平台游戏/龙珠英雄.nes",
       category: "平台游戏",

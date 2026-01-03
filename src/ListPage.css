@@ -1,26 +1,48 @@
 .ListPage {
   padding-bottom: 1.5rem !important;
+  background: linear-gradient(135deg, #1a1a3e 0%, #3d3d7a 50%, #2d2d5a 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.ListPage .container {
+  background-color: rgba(40, 40, 70, 0.9);
+  border-radius: 1rem;
+  padding: 2rem;
+  border: 1px solid rgba(140, 140, 255, 0.4);
+}
+
+.ListPage header h1 {
+  color: #f0f0ff;
+  font-weight: 800;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 30px rgba(150, 150, 255, 0.6);
+  letter-spacing: 0.5px;
+  text-align: center;
 }
 
 .ListPage .search-box input {
-  background-color: #1a1a1a;
-  border: 1px solid #333;
-  color: #fff;
-  padding: 0.75rem 1rem;
-  font-size: 1rem;
-  border-radius: 0.25rem;
+  background-color: rgba(50, 50, 90, 0.9);
+  border: 2px solid rgba(140, 140, 255, 0.4);
+  color: #f0f0ff;
+  padding: 1rem 1.25rem;
+  font-size: 1.05rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  font-weight: 500;
 }
 
 .ListPage .search-box input:focus {
-  background-color: #2a2a2a;
-  border-color: #007bff;
+  background-color: rgba(60, 60, 100, 0.95);
+  border-color: #7c7cff;
   color: #fff;
   outline: none;
-  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  box-shadow: 0 0 0 0.3rem rgba(124, 124, 255, 0.3);
 }
 
 .ListPage .search-box input::placeholder {
-  color: #888;
+  color: #b0b0d0;
 }
 
 .ListPage .pagination-container {
@@ -28,56 +50,116 @@
 }
 
 .ListPage .pagination .page-item .page-link {
-  background-color: #1a1a1a;
-  border-color: #333;
-  color: #fff;
-  padding: 0.5rem 0.75rem;
-  margin: 0 0.1rem;
+  background-color: rgba(50, 50, 90, 0.9);
+  border-color: rgba(140, 140, 255, 0.4);
+  color: #f0f0ff;
+  padding: 0.5rem 1rem;
+  margin: 0 0.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
 }
 
 .ListPage .pagination .page-item .page-link:hover {
-  background-color: #2a2a2a;
-  border-color: #007bff;
+  background: linear-gradient(135deg, #7c7cff 0%, #a78bfa 100%);
+  border-color: #7c7cff;
   color: #fff;
+  transform: translateY(-2px);
 }
 
 .ListPage .pagination .page-item.active .page-link {
-  background-color: #007bff;
-  border-color: #007bff;
+  background: linear-gradient(135deg, #7c7cff 0%, #a78bfa 100%);
+  border-color: #7c7cff;
   color: #fff;
 }
 
 .ListPage .pagination .page-item.disabled .page-link {
-  background-color: #1a1a1a;
-  border-color: #333;
-  color: #666;
+  background-color: rgba(40, 40, 70, 0.6);
+  border-color: rgba(140, 140, 255, 0.2);
+  color: #7070a0;
   cursor: not-allowed;
 }
 
 .ListPage .pagination-info {
   margin-top: 1rem;
   font-size: 0.875rem;
+  color: #b0b0d0;
+}
+
+.ListPage .list-group {
+  border-radius: 0.5rem;
+  overflow: hidden;
 }
 
 .ListPage .list-group-item {
   position: relative;
   display: block;
-  padding: 0.75rem 1.25rem;
-  background-color: #000;
-  border: 1px solid #dee2e6;
+  padding: 1rem 1.5rem;
+  background-color: rgba(50, 50, 90, 0.7);
+  border: none;
+  border-bottom: 1px solid rgba(140, 140, 255, 0.2);
+  color: #f0f0ff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.ListPage .list-group-item:hover {
+  background: linear-gradient(135deg, #7c7cff 0%, #a78bfa 100%);
+  color: #fff;
+  transform: translateX(8px);
+  border-color: transparent;
+  font-weight: 700;
+}
+
+.ListPage .list-group-item:last-child {
+  border-bottom: none;
 }
 
 .ListPage .list-group-item .delete {
-  color: red;
+  color: #ff6b6b;
   margin-left: 0.8em;
   font-size: 1.5em;
   line-height: 1em;
   position: relative;
   top: 2px;
+  transition: all 0.3s ease;
+  font-weight: 700;
 }
 
 .ListPage .list-group-item .delete:hover {
-  color: darkred;
+  color: #ff4757;
+  transform: scale(1.2);
+}
+
+.ListPage .list-group-item .float-end {
+  font-size: 1.5rem;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.ListPage .list-group-item:hover .float-end {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.ListPage .author-text {
+  color: #b0b0d0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin: 0;
+  padding: 0.5rem;
+  border-top: 1px solid rgba(140, 140, 255, 0.2);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.ListPage .author-text:hover {
+  color: #7c7cff;
+  text-decoration: none;
 }
 
 .drop-zone {
