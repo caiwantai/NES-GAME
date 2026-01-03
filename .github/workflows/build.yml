@@ -59,3 +59,7 @@ jobs:
           tauriScript: npm run tauri:build
           includeDebug: false
           includeRelease: true
+          tagName: ${{ github.ref_name }}
+          releaseName: 'NES-GAME v__VERSION__'
+          releaseBody: 'See the assets to download and install this version of NES-GAME.'
+          releaseDraft: false
