@@ -57,3 +57,5 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           tauriScript: npm run tauri:build
+          includeDebug: false
+          includeRelease: true

@@ -237,7 +237,7 @@ node normalize-game-names.js
 
 ## 跨平台构建
 
-本项目使用 GitHub Actions 进行自动化跨平台构建。
+本项目使用 GitHub Actions 进行自动化跨平台构建，支持 Windows、macOS 和 Linux 平台。
 
 ### 自动构建
 
@@ -246,15 +246,66 @@ node normalize-game-names.js
 - 创建新标签（例如 `v1.0.0`）
 - 通过 GitHub Actions UI 手动触发
 
+### 支持的平台和架构
+
+| 平台 | 架构 | 构建产物 |
+|------|------|----------|
+| Windows | x86_64 | `.exe` 安装程序 (NSIS) |
+| macOS | x86_64 | `.dmg` 磁盘映像 |
+| macOS | aarch64 (Apple Silicon) | `.dmg` 磁盘映像 |
+| Linux | x86_64 | `.deb` 包, `.AppImage` |
+
 ### 手动构建
 
 1. 转到 GitHub 仓库的 Actions 标签
 2. 选择 "Build Tauri App" 工作流
 3. 点击 "Run workflow"
+4. 选择要构建的分支
+5. 点击 "Run workflow" 按钮
 
-构建产物将作为以下方式提供：
-- GitHub Releases（用于标签构建）
-- Workflow artifacts（用于所有构建）
+### 下载构建产物
+
+构建完成后，可以通过以下方式下载安装包：
+
+#### 方式一：从 GitHub Releases 下载（推荐）
+
+当推送标签（如 `v1.0.0`）时，构建产物会自动发布到 GitHub Releases：
+
+1. 访问 https://github.com/caiwantai/NES-GAME/releases
+2. 选择对应的版本
+3. 下载适合您系统的安装包：
+   - **Windows**: `NES-GAME_1.0.0_x64-setup.exe`
+   - **macOS (Intel)**: `NES-GAME_1.0.0_x64.dmg`
+   - **macOS (Apple Silicon)**: `NES-GAME_1.0.0_aarch64.dmg`
+   - **Linux (Debian/Ubuntu)**: `NES-GAME_1.0.0_amd64.deb`
+   - **Linux (通用)**: `NES-GAME_1.0.0_amd64.AppImage`
+
+#### 方式二：从 GitHub Actions 下载
+
+对于非标签构建，可以从 Actions 页面下载：
+
+1. 访问 https://github.com/caiwantai/NES-GAME/actions
+2. 选择最近的构建工作流
+3. 滚动到页面底部的 "Artifacts" 部分
+4. 点击下载对应的平台构建产物
+
+### 本地构建
+
+如果需要在本地构建特定平台的安装包：
+
+```bash
+# 克隆仓库
+git clone https://github.com/caiwantai/NES-GAME.git
+cd NES-GAME
+
+# 安装依赖
+npm install
+
+# 构建当前平台的桌面应用
+npm run tauri:build
+```
+
+构建产物位于 `src-tauri/target/release/bundle/` 目录。
 
 ## 技术栈
 
